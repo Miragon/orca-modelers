@@ -75,8 +75,8 @@ publish-orca:
         client-id: ${{ vars.RELEASE_PLEASE_APP_CLIENT_ID }}
         private-key: ${{ secrets.RELEASE_PLEASE_APP_PRIVATE_KEY }}
         owner: miragon
-        repositories: orca-plugins
-    - uses: Miragon/orca-plugin-kit/actions/publish-plugin@<sha> # v2.0.0
+        repositories: orca-modelers
+    - uses: Miragon/orca-plugin-kit/actions/publish-plugin@<sha> # v3.0.0
       with:
         token: ${{ steps.app.outputs.token }}
         plugins-dir: orca-plugins
