@@ -8,7 +8,7 @@
       "id": "miragon.value-chain-modeler",
       "source": {
         "kind": "git",
-        "url": "https://github.com/miragon/orca-plugins.git",
+        "url": "https://github.com/miragon/orca-modelers.git",
         "ref": "main",
         "path": "plugins/value-chain-modeler"
       },
@@ -679,7 +679,7 @@
       "id": "miragon.wardley-maps-modeler",
       "source": {
         "kind": "git",
-        "url": "https://github.com/miragon/orca-plugins.git",
+        "url": "https://github.com/miragon/orca-modelers.git",
         "ref": "main",
         "path": "plugins/wardley-maps-modeler"
       },
@@ -1372,7 +1372,7 @@
       "id": "miragon.event-storming-modeler",
       "source": {
         "kind": "git",
-        "url": "https://github.com/miragon/orca-plugins.git",
+        "url": "https://github.com/miragon/orca-modelers.git",
         "ref": "main",
         "path": "plugins/event-storming-modeler"
       },
@@ -2043,7 +2043,7 @@
       "id": "miragon.team-topologies-modeler",
       "source": {
         "kind": "git",
-        "url": "https://github.com/miragon/orca-plugins.git",
+        "url": "https://github.com/miragon/orca-modelers.git",
         "ref": "main",
         "path": "plugins/team-topologies-modeler"
       },
@@ -2703,7 +2703,7 @@
       "id": "miragon.context-maps-modeler",
       "source": {
         "kind": "git",
-        "url": "https://github.com/miragon/orca-plugins.git",
+        "url": "https://github.com/miragon/orca-modelers.git",
         "ref": "main",
         "path": "plugins/context-maps-modeler"
       },
@@ -3374,7 +3374,7 @@
       "id": "miragon.bpmn-modeler",
       "source": {
         "kind": "git",
-        "url": "https://github.com/miragon/orca-plugins.git",
+        "url": "https://github.com/miragon/orca-modelers.git",
         "ref": "main",
         "path": "plugins/bpmn-modeler"
       },
@@ -4234,7 +4234,7 @@
       "id": "miragon.business-model-canvas-modeler",
       "source": {
         "kind": "git",
-        "url": "https://github.com/miragon/orca-plugins.git",
+        "url": "https://github.com/miragon/orca-modelers.git",
         "ref": "main",
         "path": "plugins/business-model-canvas-modeler"
       },
