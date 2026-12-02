@@ -1,32 +1,19 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["../shared/lint-DsccugCZ.js","../shared/rolldown-runtime-DQp2zzRu.js","../shared/editorLayout-CIvAyzRC.js","../shared/src-BMjhMR6_.js","../shared/editorLayout-3p6pELEt.css","../shared/EscapeUtil-B1jzPlMc.js","../shared/ModelUtil-BGe9jbj7.js","../shared/moddle-utils-CKD1iZGs.js","../shared/dist-BWHN8Och.js","../shared/executionPlatformAttributes-ub_cH4Lg.js","../shared/lint-DoI7vgqE.css","../shared/viewer-VR61mcJV.js","../shared/createSurface-Dmq0QE2s.js","../shared/jsxRuntime.module-BqOdqqmT.js","../shared/index.esm-CNb8OxsT.js","../shared/provider-D1BM5n6p.js","../shared/index.esm-SjnojCF6.js","../shared/design-CS3jpbGM.js","../shared/reporting-pBZTmtBJ.js","../shared/clipboard-CB2-G70S.js","../shared/reporting-B1SMpZVh.css","../shared/lib-CFIIVJWT.js","../shared/design-5oiqdf5k.css","../shared/src-CV8cZyx0.js","../shared/src-CU_wPvE9.css"])))=>i.map(i=>d[i]);
-import { _ as i18n, a as openOrcaSession, d as isBlankDocument, h as extras, i as followOrcaTheme, n as syncDocument, o as orcaLanguage, r as currentOrcaTheme, s as applyPageThemeScope, t as mountEditorLayout } from "../shared/editorLayout-CIvAyzRC.js";
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["../shared/lint-BPy36xLc.js","../shared/rolldown-runtime-DQp2zzRu.js","../shared/editorLayout-BgVSzneL.js","../shared/src-BMjhMR6_.js","../shared/editorLayout-B6XCd1fi.css","../shared/EscapeUtil-B1jzPlMc.js","../shared/domain-CMW0tGk2.js","../shared/dist-b5TRn15K.js","../shared/lintNames-BUkBW___.js","../shared/lint-DoI7vgqE.css","../shared/viewFeatures-DDPnss2-.js","../shared/callerFeature-Cmed8iHq.js","../shared/preact.module-BkzK_Y2e.js","../shared/neutralPanelFeature-BBA0tUAF.js","../shared/index.esm-wDi0KdHD.js","../shared/flushableDebounceInput-Ddyzo7KR.js","../shared/designFeatures-DEq-z2Pp.js","../shared/lintFeature-0X5bFdLs.js","../shared/clipboard-DbZmZsjX.js","../shared/lintFeature-CXXJGwBE.css","../shared/designFeatures-5oiqdf5k.css","../shared/implementFeatures-DAPy-ZU8.js"])))=>i.map(i=>d[i]);
+import { _ as i18n, a as openOrcaSession, d as isBlankDocument, h as extras, i as followOrcaTheme, n as syncDocument, o as orcaLanguage, r as currentOrcaTheme, s as applyPageThemeScope, t as mountEditorLayout } from "../shared/editorLayout-BgVSzneL.js";
 import "../shared/src-BMjhMR6_.js";
 // ../../libs/modeler-types/src/engine/domain/engine.ts
 var ENGINES = ["c7", "c8"];
 function isEngine(value) {
 	return ENGINES.includes(value);
 }
+var ENGINE_LABEL = {
+	c7: "Camunda 7",
+	c8: "Camunda 8"
+};
 var ENGINE_EXECUTION_PLATFORM = {
 	c7: "Camunda Platform",
 	c8: "Camunda Cloud"
 };
-var ENGINE_CAPABILITIES = {
-	c7: {
-		verifiesDeployments: true,
-		inlineScripting: true,
-		transactionBoundaries: true,
-		formReferenceStatus: false
-	},
-	c8: {
-		verifiesDeployments: false,
-		inlineScripting: false,
-		transactionBoundaries: false,
-		formReferenceStatus: true
-	}
-};
-function engineSupports(engine, capability) {
-	return engine !== void 0 && ENGINE_CAPABILITIES[engine][capability];
-}
 var MODELER_NAMESPACE_URI = "http://camunda.org/schema/modeler/1.0";
 var MODELER_DEFAULT_PREFIX = "modeler";
 var BYTE_ORDER_MARK = "﻿";
@@ -41,6 +28,16 @@ function detectEngine(xml) {
 	const versionMatch = (attributes.find((attribute) => attribute.name === names.version)?.value)?.match(/^([78])\./);
 	if (versionMatch) return versionMatch[1] === "7" ? "c7" : "c8";
 }
+var ENGINE_NAMESPACE = {
+	c7: {
+		prefix: "camunda",
+		uri: "http://camunda.org/schema/1.0/bpmn"
+	},
+	c8: {
+		prefix: "zeebe",
+		uri: "http://camunda.org/schema/zeebe/1.0"
+	}
+};
 function executionPlatformAttributeNames(attributes) {
 	const binding = attributes.find(({ name, value }) => name.startsWith("xmlns:") && value === "http://camunda.org/schema/modeler/1.0");
 	const prefix = binding ? binding.name.slice(6) : MODELER_DEFAULT_PREFIX;
@@ -150,6 +147,8 @@ var SURFACE_MODES = [
 	"design",
 	"implement"
 ];
+var SURFACE_MODE_CHANGED = "surface.mode.changed";
+var SURFACE_MODE_SERVICE = "surfaceMode";
 var ENGINE_NEUTRAL = {
 	engineProperties: false,
 	elementTemplates: false,
@@ -190,43 +189,52 @@ function planTransition(from, to, engine) {
 	return "recreate";
 }
 // ../../packages/bpmn-modeler/src/modeSession/service/surfaceCapabilities.ts
-function isModelerSurface(handle) {
+function isEditableSurface(handle) {
+	return editsDiagram(handle);
+}
+function togglesMode(handle) {
 	return "setMode" in handle;
 }
-function isEditableSurface(handle) {
+function editsDiagram(handle) {
 	return "newDiagram" in handle;
 }
 function holdsPendingSave(handle) {
 	return "flushContentSaved" in handle;
 }
 // ../../packages/bpmn-modeler/src/modeSession/domain/servingSurfaces.ts
-function servingSurfaces(surfaces, engine) {
-	const { view, design, implement } = surfaces;
-	const onModeler = (mode) => engine !== void 0 && implement !== void 0 ? (context) => implement({
-		...context,
+function servingSurfaces(offered, engine) {
+	const onModeler = (mode) => engine !== void 0 && offered.includes("implement") ? {
+		kind: "modeler",
 		engine,
 		mode
-	}) : void 0;
+	} : void 0;
+	const ownFactory = (factory) => offered.includes(factory) ? {
+		kind: "own",
+		factory
+	} : void 0;
 	return {
-		view,
-		design: onModeler("design") ?? design,
+		view: ownFactory("view"),
+		design: onModeler("design") ?? ownFactory("design"),
 		implement: onModeler("implement")
 	};
 }
 // ../../packages/bpmn-modeler/src/modeSession/service/modeSession.ts
 async function createModeSession(options) {
+	return openModeSession(options, "createModeSession");
+}
+async function openModeSession(options, entryName) {
 	const { container, engine, surfaces } = options;
 	let theme = options.theme ?? "automatic";
-	const serving = servingSurfaces(surfaces, engine);
+	const serving = servingSurfaces(SURFACE_MODES.filter((mode) => surfaces[mode] !== void 0), engine);
 	const available = SURFACE_MODES.filter((mode) => isModeAvailable(mode, engine) && serving[mode] !== void 0);
-	if (available.length === 0) throw new Error("createModeSession: no surface factory is available for this engine — supply at least one of view / design / implement.");
+	if (available.length === 0) throw new Error(`${entryName}: no surface factory is available for this engine — supply at least one of view / design / implement.`);
 	let busy = false;
 	let disposed = false;
 	const contentListeners = new Set();
 	let stopForwardingEdits = () => void 0;
 	function forwardEdits(surface) {
 		stopForwardingEdits();
-		stopForwardingEdits = isEditableSurface(surface) ? surface.onCommandStackChanged(() => {
+		stopForwardingEdits = editsDiagram(surface) ? surface.onCommandStackChanged(() => {
 			if (!disposed) contentListeners.forEach((listener) => listener());
 		}) : () => void 0;
 	}
@@ -252,11 +260,18 @@ async function createModeSession(options) {
 		}
 	}
 	function buildSurface(mode) {
-		return serving[mode]({
+		const servedBy = serving[mode];
+		const context = {
 			container,
 			engine,
 			theme
+		};
+		if (servedBy.kind === "modeler") return surfaces.implement({
+			...context,
+			engine: servedBy.engine,
+			mode: servedBy.mode
 		});
+		return surfaces[servedBy.factory](context);
 	}
 	function isAvailable(mode) {
 		return available.includes(mode);
@@ -265,7 +280,7 @@ async function createModeSession(options) {
 		if (disposed || !isAvailable(target) || busy) return;
 		const kind = planTransition(currentMode, target, engine);
 		if (kind === "none") return;
-		if (kind === "toggle" && isModelerSurface(handle)) {
+		if (kind === "toggle" && togglesMode(handle)) {
 			handle.setMode(target);
 			currentMode = handle.getMode();
 			options.onModeChanged?.(currentMode, "toggle");
@@ -290,7 +305,7 @@ async function createModeSession(options) {
 		let snapshot;
 		let xml;
 		try {
-			if (isEditableSurface(original)) original.flushPendingInput();
+			if (editsDiagram(original)) original.flushPendingInput();
 			snapshot = original.captureViewState();
 			xml = await original.exportDiagram();
 			if (disposed) {
@@ -373,7 +388,7 @@ async function createModeSession(options) {
 		isAvailable,
 		requestMode,
 		flushPendingInput: () => {
-			if (!disposed && isEditableSurface(handle)) handle.flushPendingInput();
+			if (!disposed && editsDiagram(handle)) handle.flushPendingInput();
 		},
 		onContentChanged: (listener) => {
 			contentListeners.add(listener);
@@ -503,24 +518,24 @@ var __vitePreload = function preload(baseModule, deps, importerUrl) {
 };
 // src/adapter/out/bpmnCanvas.ts
 function surfaceFactories(panelParent, clipboard) {
-	const linting = async () => ({ linting: { module: await __vitePreload(() => import("../shared/lint-DsccugCZ.js"), __vite__mapDeps([0,1,2,3,4,5,6,7,8,9,10]), import.meta.url) } });
+	const linting = async () => ({ linting: { module: await __vitePreload(() => import("../shared/lint-BPy36xLc.js"), __vite__mapDeps([0,1,2,3,4,5,6,7,8,9]), import.meta.url) } });
 	return {
 		view: async ({ container, theme }) => {
-			const { createViewer } = await __vitePreload(async () => {
-				const { createViewer } = await import("../shared/viewer-VR61mcJV.js");
-				return { createViewer };
-			}, __vite__mapDeps([11,3,1,12,2,4,13,5,6,14,15,16,8]), import.meta.url);
-			return createViewer(container, {
+			const { createViewModeler } = await __vitePreload(async () => {
+				const { createViewModeler } = await import("../shared/viewFeatures-DDPnss2-.js");
+				return { createViewModeler };
+			}, __vite__mapDeps([10,11,1,2,3,4,12,5,6,13,14,7,15]), import.meta.url);
+			return createViewModeler(container, {
 				theme,
 				propertiesPanel: { parent: panelParent }
 			});
 		},
 		design: async ({ container, theme }) => {
-			const { createDesigner } = await __vitePreload(async () => {
-				const { createDesigner } = await import("../shared/design-CS3jpbGM.js");
-				return { createDesigner };
-			}, __vite__mapDeps([17,2,3,1,4,18,12,13,5,6,19,20,15,16,8,21,14,22]), import.meta.url);
-			return createDesigner(container, {
+			const { createDesignModeler } = await __vitePreload(async () => {
+				const { createDesignModeler } = await import("../shared/designFeatures-DEq-z2Pp.js");
+				return { createDesignModeler };
+			}, __vite__mapDeps([16,17,1,2,3,4,12,5,11,6,18,8,19,13,14,7,15,20]), import.meta.url);
+			return createDesignModeler(container, {
 				theme,
 				clipboard,
 				propertiesPanel: { parent: panelParent },
@@ -528,11 +543,11 @@ function surfaceFactories(panelParent, clipboard) {
 			});
 		},
 		implement: async ({ container, theme, mode, engine }) => {
-			const { createModeler } = await __vitePreload(async () => {
-				const { createModeler } = await import("../shared/src-CV8cZyx0.js");
-				return { createModeler };
-			}, __vite__mapDeps([23,2,3,1,4,18,12,13,5,6,19,20,9,24]), import.meta.url);
-			return createModeler(container, {
+			const { createImplementModeler } = await __vitePreload(async () => {
+				const { createImplementModeler } = await import("../shared/implementFeatures-DAPy-ZU8.js");
+				return { createImplementModeler };
+			}, __vite__mapDeps([21,3,1,5,17,2,4,12,11,6,18,8,19]), import.meta.url);
+			return createImplementModeler(container, {
 				engine,
 				mode,
 				theme,
@@ -625,6 +640,4 @@ async function startBpmnEditor(root) {
 }
 // src/bpmn.ts
 startBpmnEditor(document.getElementById("app"));
-export { surfaceModeSupports as a, engineSupports as c, parseEditableMode as i, executionPlatformAttributeNames as l, isEditableSurface as n, ENGINE_EXECUTION_PLATFORM as o, isModelerSurface as r, MODELER_NAMESPACE_URI as s, __vitePreload as t, isEngine as u };
-
-//# sourceMappingURL=main.js.map
+export { surfaceModeSupports as a, ENGINE_NAMESPACE as c, executionPlatformAttributeNames as d, isEngine as f, parseEditableMode as i, MODELER_NAMESPACE_URI as l, SURFACE_MODE_CHANGED as n, ENGINE_EXECUTION_PLATFORM as o, SURFACE_MODE_SERVICE as r, ENGINE_LABEL as s, __vitePreload as t, detectEngine as u };
