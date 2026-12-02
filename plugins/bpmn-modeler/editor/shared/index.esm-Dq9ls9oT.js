@@ -1,7 +1,7 @@
-import { a as __toESM, t as __commonJSMin } from "./rolldown-runtime-DQp2zzRu.js";
-import { Gt as query, Vt as closest, a as S, c as X$1, i as R$1, l as k$2, n as F$2, o as U$1, r as M$1, s as W$1, t as C$3, u as l$1 } from "./preact.module-BkzK_Y2e.js";
-import { C as isObject, M as set, S as isNumber, _ as init_dist, b as isFunction, g as has, i as assign, m as get$1, o as debounce, r as domify, v as isArray, w as isString, x as isNil, y as isDefined } from "./EscapeUtil-B1jzPlMc.js";
-import { S as parseMixed, _ as NodeType, b as TreeFragment, c as Tag, d as styleTags, f as tagHighlighter, g as NodeSet, h as NodeProp, i as init_dist$3, l as highlightTree, m as IterMode, n as ExternalTokenizer, o as init_dist$4, p as tags, r as LRParser, s as isCompatible, t as ContextTracker, u as init_dist$2, v as Parser, x as init_dist$1, y as Tree } from "./dist-b5TRn15K.js";
+import { a as __toESM, t as __commonJSMin } from "./rolldown-runtime-IU03mCrw.js";
+import { Gt as query, Vt as closest, a as S, c as X$1, i as R$1, l as k$2, n as F$2, o as U$1, r as M$1, s as W$1, t as C$3, u as l$1 } from "./preact.module-DP5l_C-O.js";
+import { C as isObject, M as set, S as isNumber, _ as init_dist, b as isFunction, g as has, i as assign, m as get$1, o as debounce, r as domify, v as isArray, w as isString, x as isNil, y as isDefined } from "./EscapeUtil-CIBlLsG4.js";
+import { S as parseMixed, _ as NodeType, b as TreeFragment, c as Tag, d as styleTags, f as tagHighlighter, g as NodeSet, h as NodeProp, i as init_dist$3, l as highlightTree, m as IterMode, n as ExternalTokenizer, o as init_dist$4, p as tags, r as LRParser, s as isCompatible, t as ContextTracker, u as init_dist$2, v as Parser, x as init_dist$1, y as Tree } from "./dist-BNGNf8ae.js";
 // ../../node_modules/@marijn/find-cluster-break/src/index.js
 init_dist();
 var rangeFrom = [];
@@ -12794,7 +12794,7 @@ var FuzzyMatcher = class {
 		if (direct > -1) return this.ret(-700 - word.length, [direct, direct + this.pattern.length]);
 		if (adjacentTo == len) return this.ret(-900 - word.length, [adjacentStart, adjacentEnd]);
 		if (byWordTo == len) return this.result(-100 + (byWordFolded ? -200 : 0) + -700 + (wordAdjacent ? 0 : -1100), byWord, word);
-		return chars.length == 2 ? null : this.result((any[0] ? -700 : 0) + -200 + -1100, any, word);
+		return chars.length == 2 ? null : this.result((any[0] ? -700 : 0) - 1300, any, word);
 	}
 	result(score, positions, word) {
 		let result = [], i = 0;
@@ -15851,7 +15851,7 @@ var DiagnosticWidget = class extends WidgetType {
 var PanelItem = class {
 	constructor(view, diagnostic) {
 		this.diagnostic = diagnostic;
-		this.id = "item_" + Math.floor(Math.random() * 4294967295).toString(16);
+		this.id = "item_" + Math.floor(Math.random() * 0xffffffff).toString(16);
 		this.dom = renderDiagnostic(view, diagnostic, true);
 		this.dom.id = this.id;
 		this.dom.setAttribute("role", "option");
@@ -16665,8 +16665,7 @@ var identifiers = new ExternalTokenizer((input, stack) => {
 }, { contextual: true });
 var propertyIdentifiers = new ExternalTokenizer((input, stack) => {
 	LOG_PARSE_DEBUG && console.log("%s: T <propertyIdentifier>", input.pos);
-	const start = stack.context.tokens;
-	const match = parseIdentifier(input, 0, start.length > 0);
+	const match = parseIdentifier(input, 0, stack.context.tokens.length > 0);
 	if (match) {
 		input.advance(match.offset);
 		input.acceptToken(propertyIdentifier);
@@ -16771,8 +16770,7 @@ var VariableContext = class {
 		return constructor.of(result);
 	}
 	set(key, value) {
-		const constructor = this.constructor;
-		return new constructor({
+		return new this.constructor({
 			...this.value,
 			[key]: value
 		});
@@ -19969,6 +19967,7 @@ http://jedwatson.github.io/classnames
 */
 // ../../node_modules/@lezer/json/dist/index.js
 var import_classnames = __toESM(__commonJSMin(((exports, module) => {
+	var define;
 	(function() {
 		"use strict";
 		var hasOwn = {}.hasOwnProperty;
@@ -24195,7 +24194,7 @@ function DiagnosticMessage(props) {
 	const { action, message, severity } = diagnostic;
 	return u("div", {
 		class: SEVERITY_CLASS[severity],
-		children: [u("span", {
+		children: [message && u("span", {
 			class: (0, import_classnames.default)("bio-properties-panel-error-message", "bio-properties-panel-diagnostic-message"),
 			children: [severity === "info" && u(Info, {
 				class: "bio-properties-panel-diagnostic-icon",
@@ -24527,7 +24526,7 @@ var useBufferedFocus$1 = function(editor, ref) {
 	ref.current = T$1(() => ({ focus: (offset) => {
 		if (editor) editor.focus(offset);
 		else {
-			if (typeof offset === "undefined") offset = Infinity;
+			if (typeof offset === "undefined") offset = 1e400;
 			setBuffer(offset);
 		}
 	} }), [editor]);
@@ -24601,7 +24600,7 @@ var useBufferedFocus = function(editor, ref) {
 	ref.current = T$1(() => ({ focus: (offset) => {
 		if (editor) editor.focus(offset);
 		else {
-			if (typeof offset === "undefined") offset = Infinity;
+			if (typeof offset === "undefined") offset = 1e400;
 			setBuffer(offset);
 		}
 	} }), [editor]);
@@ -24879,7 +24878,7 @@ function FeelTextfield(props) {
 	const { eventBus } = x$1(EventContext);
 	const [isPopupOpen, setIsPopupOpen] = d(false);
 	const setFocus = (offset = 0) => {
-		const position = containerRef.current.contains(document.activeElement) ? document.activeElement.selectionStart : Infinity;
+		const position = containerRef.current.contains(document.activeElement) ? document.activeElement.selectionStart : 1e400;
 		_setFocus(position + offset);
 	};
 	const handleInput = useDebounce(onInput, debounce);
@@ -24917,7 +24916,7 @@ function FeelTextfield(props) {
 		if (e.key === "=" && !isCommand && !feelActive && isFeelOptional(feel) && !disabled && e.target.type === "number" && !e.target.value) {
 			e.preventDefault();
 			handleFeelToggle();
-			_setFocus(Infinity);
+			_setFocus(1e400);
 			return;
 		}
 		if (isCmdWithChar(e)) handleInput.flush?.();

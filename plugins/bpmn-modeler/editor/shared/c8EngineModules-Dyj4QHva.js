@@ -1,9 +1,9 @@
-import { i as isAny, r as is, t as getBusinessObject } from "./domain-CMW0tGk2.js";
-import { Ft as Ids, g as CommandInterceptor } from "./preact.module-BkzK_Y2e.js";
-import { B as without, C as isObject, P as some, T as isUndefined, _ as init_dist, g as has, u as find, y as isDefined } from "./EscapeUtil-B1jzPlMc.js";
-import { a as VariableProvider, d as useService, f as DeleteParticipantBehaviour, i as ZeebeVariableResolverModule, l as index$1, m as removeExtensionElements, n as colors_default, p as getExtensionElementsList, s as TooltipProvider$1, t as UpstreamPropertiesPanelModule, u as index$2 } from "./upstreamPanel-uwCCJbIx.js";
-import { U as m } from "./clipboard-DbZmZsjX.js";
-import { T as isEdited$8, l as JsonEditorEntry, s as Group } from "./index.esm-wDi0KdHD.js";
+import { i as isAny, r as is, t as getBusinessObject } from "./domain-Cbf77LyR.js";
+import { Ft as Ids, g as CommandInterceptor } from "./preact.module-DP5l_C-O.js";
+import { B as without, C as isObject, P as some, T as isUndefined, _ as init_dist, g as has, u as find, y as isDefined } from "./EscapeUtil-CIBlLsG4.js";
+import { a as VariableProvider, d as useService, f as DeleteParticipantBehaviour, i as ZeebeVariableResolverModule, l as index$1, m as removeExtensionElements, n as colors_default, p as getExtensionElementsList, s as TooltipProvider$1, t as UpstreamPropertiesPanelModule, u as index$2 } from "./upstreamPanel-COBkCHIC.js";
+import { U as m } from "./clipboard-BA2qr31w.js";
+import { T as isEdited$8, l as JsonEditorEntry, s as Group } from "./index.esm-Dq9ls9oT.js";
 var zeebe_default = {
 	name: "zeebe",
 	prefix: "zeebe",
@@ -890,8 +890,7 @@ var CleanUpTaskListenersBehavior = class extends CommandInterceptor {
 	constructor(eventBus, modeling) {
 		super(eventBus);
 		this.postExecuted("shape.replace", function(event) {
-			const element = event.context.newShape;
-			updateListeners(element, modeling);
+			updateListeners(event.context.newShape, modeling);
 		});
 		this.postExecuted("element.updateModdleProperties", function(event) {
 			const element = event.context.element;

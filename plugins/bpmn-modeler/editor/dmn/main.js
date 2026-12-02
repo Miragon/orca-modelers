@@ -1,10 +1,9 @@
-import { a as __toESM, t as __commonJSMin } from "../shared/rolldown-runtime-DQp2zzRu.js";
-import { _ as i18n, a as openOrcaSession, d as isBlankDocument, g as TranslateModule, h as extras, i as followOrcaTheme, n as syncDocument, o as orcaLanguage, r as currentOrcaTheme, s as applyPageThemeScope, t as mountEditorLayout, u as fitCanvasToContent, v as _defineProperty$3 } from "../shared/editorLayout-BgVSzneL.js";
-import { r as createFlushableDebounceInput } from "../shared/src-BMjhMR6_.js";
-import { A as pick, C as isObject$1, D as map, E as keys, F as sortBy, I as throttle, P as some, S as isNumber$4, _ as init_dist, b as isFunction$2, c as every, d as findIndex, g as has$1, h as groupBy, i as assign, j as reduce, l as filter$1, o as debounce, p as forEach, r as domify, u as find, v as isArray$3, w as isString$3, x as isNil$1, y as isDefined } from "../shared/EscapeUtil-B1jzPlMc.js";
-import { $ as getOrientation, $t as observeCanvasSize, A as selection_default$1, At as innerSVG, B as Diagram, Ct as append, Dt as clear, Ft as Ids, G as ElementFactory$3, Gt as query, Ht as delegate, It as all, Jt as Writer, Kt as remove$1, M as hasPrimaryModifier, Mt as BaseRenderer, Nt as Injector$1, O as overlays_default, Ot as clone, P as isPrimaryButton, Pt as e, Q as getMid, Qt as installFitViewportButton, R as translate_default, Rt as attr$1, T as zoomscroll_default, Tt as attr, U as translate, Ut as event, Vt as closest, Wt as matches$1, Xt as EventBus, Y as asTRBL, Yt as Moddle, Zt as ThemeController, _ as isCmd$5, b as isUndo, c as X, d as outline_default$1, en as DisposableStore, f as change_support_default, ft as remove$2, g as CommandInterceptor, h as KeyboardBindings$1, i as R, kt as create$1, l as k, m as keyboard_default$4, p as keyboard_move_default, q as Refs, qt as Reader, rn as NoModelerError, tn as MutableDisposable, ut as add$1, x as movecanvas_default, xt as createLine, y as isRedo, z as Text, zt as classes } from "../shared/preact.module-BkzK_Y2e.js";
-import { A as editor_actions_default$5, D as keyboard_move_selection_default, E as CommandStack, F as popup_menu_default$1, J as create_default, M as distribute_elements_default$1, N as connection_preview_default, O as grid_snapping_default, P as replace_default$1, Q as bendpoints_default, T as command_default, X as connect_default, Z as context_pad_default$1, _ as Modeling$5, _t as getConnectedDistance, c as hand_tool_default, ct as auto_scroll_default, dt as RuleProvider, f as palette_default$1, ft as rules_default$3, g as BaseLayouter, gt as generateGetNextPosition, h as CroppingConnectionDocking, ht as findFreePosition, i as resize_default, j as EditorActions$3, l as lasso_tool_default, lt as dragging_default, m as move_default, mt as auto_place_default$1, n as snapping_default$1, p as OrderingProvider, pt as AutoResize, t as clipboard_default, ut as AutoResizeProvider, vt as align_elements_default, w as lib_default$1, yt as search_pad_default } from "../shared/clipboard-DbZmZsjX.js";
-import { A as u, F as x, I as FeelEditor$3, M as d, N as h, P as q, U as EditorView, b as isEdited, f as PropertiesPanel, g as TextfieldEntry, h as TextAreaEntry, j as T, p as SelectEntry, s as Group, v as index, x as isEdited$1, y as index$1$1 } from "../shared/index.esm-wDi0KdHD.js";
+import { a as __toESM, t as __commonJSMin } from "../shared/rolldown-runtime-IU03mCrw.js";
+import { _ as extras, a as openOrcaSession, b as _defineProperty$3, d as isBlankDocument, h as createFlushableDebounceInput, i as followOrcaTheme, n as syncDocument, o as orcaLanguage, r as currentOrcaTheme, s as applyPageThemeScope, t as mountEditorLayout, u as fitCanvasToContent, v as TranslateModule, y as i18n } from "../shared/editorLayout-CJBzAE-M.js";
+import { A as pick, C as isObject$1, D as map, E as keys, F as sortBy, I as throttle, P as some, S as isNumber$4, _ as init_dist, b as isFunction$2, c as every, d as findIndex, g as has$1, h as groupBy, i as assign, j as reduce, l as filter$1, o as debounce, p as forEach, r as domify, u as find, v as isArray$3, w as isString$3, x as isNil$1, y as isDefined } from "../shared/EscapeUtil-CIBlLsG4.js";
+import { $ as getOrientation, $t as observeCanvasSize, A as selection_default$1, At as innerSVG, B as Diagram, Ct as append, Dt as clear, Ft as Ids, G as ElementFactory$3, Gt as query, Ht as delegate, It as all, Jt as Writer, Kt as remove$1, M as hasPrimaryModifier, Mt as BaseRenderer, Nt as Injector$1, O as overlays_default, Ot as clone, P as isPrimaryButton, Pt as e, Q as getMid, Qt as installFitViewportButton, R as translate_default, Rt as attr$1, T as zoomscroll_default, Tt as attr, U as translate, Ut as event, Vt as closest, Wt as matches$1, Xt as EventBus, Y as asTRBL, Yt as Moddle, Zt as ThemeController, _ as isCmd$5, b as isUndo, c as X, d as outline_default$1, en as DisposableStore, f as change_support_default, ft as remove$2, g as CommandInterceptor, h as KeyboardBindings$1, i as R, kt as create$1, l as k, m as keyboard_default$4, p as keyboard_move_default, q as Refs, qt as Reader, rn as NoModelerError, tn as MutableDisposable, ut as add$1, x as movecanvas_default, xt as createLine, y as isRedo, z as Text, zt as classes } from "../shared/preact.module-DP5l_C-O.js";
+import { A as editor_actions_default$5, D as keyboard_move_selection_default, E as CommandStack, F as popup_menu_default$1, J as create_default, M as distribute_elements_default$1, N as connection_preview_default, O as grid_snapping_default, P as replace_default$1, Q as bendpoints_default, T as command_default, X as connect_default, Z as context_pad_default$1, _ as Modeling$5, _t as getConnectedDistance, c as hand_tool_default, ct as auto_scroll_default, dt as RuleProvider, f as palette_default$1, ft as rules_default$3, g as BaseLayouter, gt as generateGetNextPosition, h as CroppingConnectionDocking, ht as findFreePosition, i as resize_default, j as EditorActions$3, l as lasso_tool_default, lt as dragging_default, m as move_default, mt as auto_place_default$1, n as snapping_default$1, p as OrderingProvider, pt as AutoResize, t as clipboard_default, ut as AutoResizeProvider, vt as align_elements_default, w as lib_default$1, yt as search_pad_default } from "../shared/clipboard-BA2qr31w.js";
+import { A as u, F as x, I as FeelEditor$3, M as d, N as h, P as q, U as EditorView, b as isEdited, f as PropertiesPanel, g as TextfieldEntry, h as TextAreaEntry, j as T, p as SelectEntry, s as Group, v as index, x as isEdited$1, y as index$1$1 } from "../shared/index.esm-Dq9ls9oT.js";
 // ../../libs/modeler-types/src/documents/domain/emptyDmn.ts
 var EMPTY_DMN_DIAGRAM = `<?xml version="1.0" encoding="UTF-8"?>
 <definitions xmlns="https://www.omg.org/spec/DMN/20191111/MODEL/" xmlns:dmndi="https://www.omg.org/spec/DMN/20191111/DMNDI/" xmlns:dc="http://www.omg.org/spec/DMN/20180521/DC/" id="Definitions_1y42u6n" name="DRD" namespace="http://camunda.org/schema/1.0/dmn" xmlns:modeler="http://camunda.org/schema/modeler/1.0" exporter="Camunda Modeler" exporterVersion="5.8.0" modeler:executionPlatform="Camunda Platform" modeler:executionPlatformVersion="7.18.0">
@@ -1367,8 +1366,7 @@ function wrapForCompatibility(api) {
 			console.warn(new Error("Passing callbacks to " + replaceBoundPrefix(api.name) + " is deprecated and will be removed in a future major release. Please switch to promises: https://bpmn.io/l/moving-to-promises.html"));
 			var argsWithoutCallback = Array.prototype.slice.call(arguments, 0, -1);
 			api.apply(this, argsWithoutCallback).then(function(result) {
-				var firstKey = Object.keys(result)[0];
-				return callback(null, result[firstKey]);
+				return callback(null, result[Object.keys(result)[0]]);
 			}, function(err) {
 				return callback(err, err.warnings);
 			});
@@ -1554,8 +1552,7 @@ var Manager = class {
 	}
 	destroy() {
 		Object.keys(this._viewers).forEach((viewerId) => {
-			var viewer = this._viewers[viewerId];
-			safeExecute(viewer, "destroy");
+			safeExecute(this._viewers[viewerId], "destroy");
 		});
 		remove$1(this._container);
 	}
@@ -3384,8 +3381,7 @@ function applyState(component, force, callback) {
 	if (force || !component.$BR) {
 		component.$PSS = false;
 		var pendingState = component.$PS;
-		var prevState = component.state;
-		var nextState = combineFrom(prevState, pendingState);
+		var nextState = combineFrom(component.state, pendingState);
 		var props = component.props;
 		var context = component.context;
 		component.$PS = null;
@@ -4667,8 +4663,8 @@ function generateGetNextDRGElementPosition(source) {
 // ../../node_modules/dmn-js-drd/lib/features/auto-place/DmnAutoPlace.js
 function AutoPlace(eventBus) {
 	eventBus.on("autoPlace", function(context) {
-		var shape = context.shape, source = context.source;
-		return getNewShapePosition(source, shape);
+		var shape = context.shape;
+		return getNewShapePosition(context.source, shape);
 	});
 }
 AutoPlace.$inject = ["eventBus"];
@@ -4692,12 +4688,11 @@ e(DrdRules, RuleProvider);
 DrdRules.$inject = ["injector"];
 DrdRules.prototype.init = function() {
 	this.addRule("connection.create", function(context) {
-		var source = context.source, target = context.target;
-		return canConnect(source, target);
+		return canConnect(context.source, context.target);
 	});
 	this.addRule("connection.reconnect", function(context) {
-		var connection = context.connection, source = context.source, target = context.target;
-		return canConnect(source, target, connection);
+		var connection = context.connection;
+		return canConnect(context.source, context.target, connection);
 	});
 	this.addRule("connection.updateWaypoints", function(context) {
 		const connection = context.connection;
@@ -4707,16 +4702,14 @@ DrdRules.prototype.init = function() {
 		};
 	});
 	this.addRule("elements.move", function(context) {
-		var target = context.target, shapes = context.shapes, position = context.position;
-		return canMove(shapes, target, position);
+		var target = context.target;
+		return canMove(context.shapes, target, context.position);
 	});
 	this.addRule("shape.create", function(context) {
-		var shape = context.shape, target = context.target;
-		return canCreate(shape, target);
+		return canCreate(context.shape, context.target);
 	});
 	this.addRule("shape.resize", function(context) {
-		var shape = context.shape;
-		return isAny$1(shape, ["dmn:TextAnnotation", "dmn:DecisionService"]);
+		return isAny$1(context.shape, ["dmn:TextAnnotation", "dmn:DecisionService"]);
 	});
 };
 DrdRules.prototype.canConnect = canConnect;
@@ -6647,8 +6640,7 @@ function DrdUpdater(connectionDocking, decisionServiceBehavior, definitionProper
 		if (isAny$1(shape, ["dmn:Decision", "dmn:InputData"])) self.removeElementFromAllDecisionServices(shape);
 	}, true);
 	this.reverted("shape.delete", function(context) {
-		var shape = context.shape;
-		if (isAny$1(shape, ["dmn:Decision", "dmn:InputData"])) self.updateAllDecisionServices();
+		if (isAny$1(context.shape, ["dmn:Decision", "dmn:InputData"])) self.updateAllDecisionServices();
 	}, true);
 	this.executed("element.updateProperties", function(context) {
 		definitionPropertiesView.update();
@@ -7310,8 +7302,7 @@ function getConnectionEnd(target, orientation) {
 	return connectionEnd;
 }
 function snapToSource(event, orientation) {
-	var source = event.context.source;
-	var connectionStart = getConnectionStart(source, orientation);
+	var connectionStart = getConnectionStart(event.context.source, orientation);
 	var dx = event.x - connectionStart.x, dy = event.y - connectionStart.y;
 	event.x -= dx;
 	event.y -= dy;
@@ -7319,8 +7310,7 @@ function snapToSource(event, orientation) {
 	event.dy -= dy;
 }
 function snapToTarget(event, orientation) {
-	var target = event.context.target;
-	var connectionEnd = getConnectionEnd(target, orientation);
+	var connectionEnd = getConnectionEnd(event.context.target, orientation);
 	var dx = 0, dy = 0;
 	if (orientation.includes("top") || orientation.includes("bottom")) dy = event.y - connectionEnd.y;
 	else dx = event.x - connectionEnd.x;
@@ -8708,8 +8698,7 @@ function classNames(...args) {
 }
 // ../../node_modules/table-js/lib/components/utils/inject.js
 function inject(component) {
-	const Type = component.constructor;
-	return injectType(Type, component);
+	return injectType(component.constructor, component);
 }
 function injectType(Type, component) {
 	const annotation = Type.$inject;
@@ -9781,6 +9770,7 @@ var interaction_events_default = {
 /*! https://mths.be/cssescape v1.5.1 by @mathias | MIT license */
 // ../../node_modules/selection-ranges/dist/index.js
 var import_css_escape = __toESM(__commonJSMin(((exports, module, this$1) => {
+	var define;
 	(function(root, factory) {
 		if (typeof exports == "object") module.exports = factory(root);
 		else if (typeof define == "function" && define.amd) define([], factory.bind(root, root));
@@ -18927,8 +18917,7 @@ var Wrapper = class extends Component {
 		this._eventBus.off("elements.changed", this.onChange);
 	}
 	render() {
-		const WrappedComponent = this.props._component;
-		return normalizeProps(createComponentVNode(2, WrappedComponent, { ...this.props }));
+		return normalizeProps(createComponentVNode(2, this.props._component, { ...this.props }));
 	}
 };
 // ../../node_modules/dmn-js-boxed-expression/lib/features/literal-expression/components/LiteralExpressionEditorComponent.js
@@ -19804,8 +19793,7 @@ function DmnPropertiesPanel(props) {
 	}, []);
 	h(() => {
 		const onElementsChanged = (e) => {
-			const elements = e.elements;
-			const updatedElement = findElement(elements, selectedElement);
+			const updatedElement = findElement(e.elements, selectedElement);
 			if (updatedElement && elementExists(updatedElement, elementRegistry)) _update(updatedElement);
 		};
 		eventBus.on("elements.changed", onElementsChanged);
@@ -22172,7 +22160,7 @@ function validateDurationFields(fields) {
 	return validateDurationTimeUnit(Number(bigNano / bigNanoInSec)), fields;
 }
 function validateDurationCalendarUnit(unit, value) {
-	return clampEntity(unit, value, -4294967295, 4294967295, 1);
+	return clampEntity(unit, value, -0xffffffff, 0xffffffff, 1);
 }
 function validateDurationTimeUnit(n) {
 	Number.isSafeInteger(n) || throwRangeError("Out-of-bounds duration");
@@ -27125,8 +27113,7 @@ var identifiers = new ExternalTokenizer((input, stack) => {
 }, { contextual: true });
 var propertyIdentifiers = new ExternalTokenizer((input, stack) => {
 	LOG_PARSE_DEBUG && console.log("%s: T <propertyIdentifier>", input.pos);
-	const start = stack.context.tokens;
-	const match = parseIdentifier(input, 0, start.length > 0);
+	const match = parseIdentifier(input, 0, stack.context.tokens.length > 0);
 	if (match) {
 		input.advance(match.offset);
 		input.acceptToken(propertyIdentifier);
@@ -27231,8 +27218,7 @@ var VariableContext = class {
 		return constructor.of(result);
 	}
 	set(key, value) {
-		const constructor = this.constructor;
-		return new constructor({
+		return new this.constructor({
 			...this.value,
 			[key]: value
 		});
@@ -29717,10 +29703,7 @@ function evalNode(node, args, interpreterContext) {
 			return compareValue(operator()(right), left);
 		}, "test");
 		case "QuantifiedExpression": return tag((context) => {
-			const testFn = args[0](context);
-			const contexts = args[1];
-			const condition = args[3];
-			return testFn(contexts, condition);
+			return args[0](context)(args[1], args[3]);
 		}, "test");
 		case "ForExpression": return (context) => {
 			const extractor = args[args.length - 1];
@@ -30067,6 +30050,21 @@ function evaluateExpression(text, context) {
 		return null;
 	}
 }
+function listedStrings(unaryTests) {
+	const tree = parseUnaryTests(unaryTests, {}, void 0);
+	let isValid = true;
+	tree.iterate({ enter: (node) => {
+		if (node.type.isError) isValid = false;
+	} });
+	const root = tree.topNode;
+	if (!isValid || root.getChild("not")) return [];
+	return (root.getChild("PositiveUnaryTests")?.getChildren("PositiveUnaryTest") ?? []).flatMap((test) => {
+		const literal = test.firstChild;
+		if (!(literal?.name === "StringLiteral" && literal.nextSibling === null)) return [];
+		const value = evaluateExpression(unaryTests.slice(literal.from, literal.to), {});
+		return typeof value === "string" ? [value] : [];
+	});
+}
 function temporalToIso(value) {
 	return value instanceof FeelDate || value instanceof FeelDateTime || value instanceof FeelTime || value instanceof FeelDuration ? value.toString() : null;
 }
@@ -30222,12 +30220,8 @@ function parseOutputValueList(text) {
 	return text.split(",").map((part) => part.trim().replace(/^"(.*)"$/, "$1")).filter((part) => part.length > 0);
 }
 function collectColumnOptions(inputEntryTexts) {
-	const options = [];
-	for (const cell of inputEntryTexts) {
-		const match = /^"(.*)"$/.exec((cell ?? "").trim());
-		if (match && !options.includes(match[1])) options.push(match[1]);
-	}
-	return options;
+	const options = inputEntryTexts.flatMap((cell) => listedStrings(cell ?? ""));
+	return [...new Set(options)];
 }
 function comparableKey(value) {
 	if (typeof value === "number" && Number.isFinite(value)) return value;
@@ -31005,6 +30999,14 @@ var DecisionRequirementsDiagramStore = class extends Observable {
 		this.clearResult();
 		this.notify();
 	}
+	updateModel(model) {
+		if (this.sameModel(model)) return;
+		const keptIds = new Set(model?.inputData.map((input) => input.id));
+		this.model = model;
+		this.values = Object.fromEntries(Object.entries(this.values).filter(([inputId]) => keptIds.has(inputId)));
+		this.clearResult();
+		this.notify();
+	}
 	setValue(inputId, value) {
 		this.values = {
 			...this.values,
@@ -31035,6 +31037,9 @@ var DecisionRequirementsDiagramStore = class extends Observable {
 	clearResult() {
 		this.result = null;
 		this.bridge?.clear();
+	}
+	sameModel(model) {
+		return JSON.stringify(model) === JSON.stringify(this.model);
 	}
 };
 var DecisionRequirementsDiagramPanel = class extends Component {
@@ -31125,19 +31130,34 @@ var DecisionRequirementsDiagramSimulation = class {
 		this.translate = injector.get("translate", false) ?? void 0;
 		this.store = new DecisionRequirementsDiagramStore(ModelerBridge.forParent(this.parent));
 		const resultOverlays = new DecisionResultOverlays(canvas, elementRegistry, overlays);
-		const unsubscribe = this.store.subscribe(() => resultOverlays.show(this.store));
-		const onImportDone = () => this.refresh();
+		const drawLastRun = () => resultOverlays.show(this.store);
+		const unsubscribe = this.store.subscribe(drawLastRun);
+		const onImportDone = () => {
+			const definitions = this.parent?.getDefinitions?.();
+			if (!!definitions && definitions === this.lastImportedDefinitions) this.store.updateModel(this.readModel(definitions));
+			else this.store.setModel(this.readModel(definitions));
+			this.lastImportedDefinitions = definitions;
+			drawLastRun();
+			this.syncPanel();
+		};
+		const onElementsChanged = () => {
+			this.store.updateModel(this.readModel(this.parent?.getDefinitions?.()));
+			this.syncPanel();
+		};
 		eventBus.on("import.done", onImportDone);
+		eventBus.on("elements.changed", onElementsChanged);
 		eventBus.on("diagram.destroy", () => {
 			eventBus.off("import.done", onImportDone);
+			eventBus.off("elements.changed", onElementsChanged);
 			this.store.setModel(null);
 			unsubscribe();
 			this.unmountPanel();
 		});
 	}
-	refresh() {
-		const definitions = this.parent?.getDefinitions?.();
-		this.store.setModel(definitions ? this.reader.readDecisionRequirementsDiagram(definitions) : null);
+	readModel(definitions) {
+		return definitions ? this.reader.readDecisionRequirementsDiagram(definitions) : null;
+	}
+	syncPanel() {
 		if (this.store.isSimulatable()) this.mountPanel();
 		else this.unmountPanel();
 	}

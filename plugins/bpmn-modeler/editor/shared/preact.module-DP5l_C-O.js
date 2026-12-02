@@ -1,4 +1,4 @@
-import { A as pick, C as isObject, F as sortBy, M as set$2, O as matchPattern, S as isNumber, T as isUndefined$1, _ as init_dist, a as bind$1, b as isFunction, c as every, d as findIndex, g as has, h as groupBy, i as assign$1, j as reduce, l as filter, o as debounce, p as forEach, r as domify, u as find, v as isArray$2, w as isString, x as isNil, y as isDefined } from "./EscapeUtil-B1jzPlMc.js";
+import { A as pick, C as isObject, F as sortBy, M as set$2, O as matchPattern, S as isNumber, T as isUndefined$1, _ as init_dist, a as bind$1, b as isFunction, c as every, d as findIndex, g as has, h as groupBy, i as assign$1, j as reduce, l as filter, o as debounce, p as forEach, r as domify, u as find, v as isArray$2, w as isString, x as isNil, y as isDefined } from "./EscapeUtil-CIBlLsG4.js";
 // ../../libs/modeler-types/src/surface/domain/errors.ts
 var NoModelerError = class extends Error {
 	constructor() {
@@ -1445,8 +1445,7 @@ ElementHandler.prototype.addReference = function(reference) {
 	this.context.addReference(reference);
 };
 ElementHandler.prototype.handleText = function(text) {
-	var element = this.element;
-	if (!getModdleDescriptor(element).bodyProperty) throw error("unexpected body text <" + text + ">");
+	if (!getModdleDescriptor(this.element).bodyProperty) throw error("unexpected body text <" + text + ">");
 	BodyHandler.prototype.handleText.call(this, text);
 };
 ElementHandler.prototype.handleEnd = function() {
@@ -1494,8 +1493,7 @@ ElementHandler.prototype.createElement = function(node) {
 	return instance;
 };
 ElementHandler.prototype.getPropertyForNode = function(node) {
-	var name = node.name;
-	var nameNs = parseName(name);
+	var nameNs = parseName(node.name);
 	var type = this.type, model = this.model, descriptor = getModdleDescriptor(type);
 	var propertyName = nameNs.name, property = descriptor.propertiesByName[propertyName];
 	if (property && !property.isAttr) {
@@ -2445,7 +2443,7 @@ function requireHat() {
 		if (bits === void 0) bits = 128;
 		if (bits <= 0) return "0";
 		var digits = Math.log(Math.pow(2, bits)) / Math.log(base);
-		for (var i = 2; digits === Infinity; i *= 2) digits = Math.log(Math.pow(2, bits / i)) / Math.log(base) * i;
+		for (var i = 2; digits === 1e400; i *= 2) digits = Math.log(Math.pow(2, bits / i)) / Math.log(base) * i;
 		var rem = digits - Math.floor(digits);
 		var res = "";
 		for (var i = 0; i < Math.floor(digits); i++) {
@@ -2457,7 +2455,7 @@ function requireHat() {
 			res = x + res;
 		}
 		var parsed = parseInt(res, base);
-		if (parsed !== Infinity && parsed >= Math.pow(2, bits)) return hat(bits, base);
+		if (parsed !== 1e400 && parsed >= Math.pow(2, bits)) return hat(bits, base);
 		else return res;
 	};
 	hat.rack = function(bits, base, expandBy) {
@@ -4839,8 +4837,8 @@ ElementRegistry.prototype.filter = function(fn) {
 ElementRegistry.prototype.find = function(fn) {
 	var map = this._elements, keys = Object.keys(map);
 	for (var i = 0; i < keys.length; i++) {
-		var container = map[keys[i]], element = container.element, gfx = container.gfx;
-		if (fn(element, gfx)) return element;
+		var container = map[keys[i]], element = container.element;
+		if (fn(element, container.gfx)) return element;
 	}
 };
 ElementRegistry.prototype.getAll = function() {
@@ -4851,8 +4849,8 @@ ElementRegistry.prototype.getAll = function() {
 ElementRegistry.prototype.forEach = function(fn) {
 	var map = this._elements;
 	Object.keys(map).forEach(function(id) {
-		var container = map[id], element = container.element, gfx = container.gfx;
-		return fn(element, gfx);
+		var container = map[id];
+		return fn(container.element, container.gfx);
 	});
 };
 ElementRegistry.prototype.getGraphics = function(filter, secondary) {
@@ -6493,43 +6491,37 @@ KeyboardBindings.prototype.registerBindings = function(keyboard, editorActions) 
 		if (editorActions.isRegistered(action)) keyboard.addListener(fn);
 	}
 	addListener("undo", function(context) {
-		var event = context.keyEvent;
-		if (isUndo(event)) {
+		if (isUndo(context.keyEvent)) {
 			editorActions.trigger("undo");
 			return true;
 		}
 	});
 	addListener("redo", function(context) {
-		var event = context.keyEvent;
-		if (isRedo(event)) {
+		if (isRedo(context.keyEvent)) {
 			editorActions.trigger("redo");
 			return true;
 		}
 	});
 	addListener("copy", function(context) {
-		var event = context.keyEvent;
-		if (isCopy(event)) {
+		if (isCopy(context.keyEvent)) {
 			editorActions.trigger("copy");
 			return true;
 		}
 	});
 	addListener("paste", function(context) {
-		var event = context.keyEvent;
-		if (isPaste(event)) {
+		if (isPaste(context.keyEvent)) {
 			editorActions.trigger("paste");
 			return true;
 		}
 	});
 	addListener("duplicate", function(context) {
-		var event = context.keyEvent;
-		if (isDuplicate(event)) {
+		if (isDuplicate(context.keyEvent)) {
 			editorActions.trigger("duplicate");
 			return true;
 		}
 	});
 	addListener("cut", function(context) {
-		var event = context.keyEvent;
-		if (isCut(event)) {
+		if (isCut(context.keyEvent)) {
 			editorActions.trigger("cut");
 			return true;
 		}
@@ -6556,8 +6548,7 @@ KeyboardBindings.prototype.registerBindings = function(keyboard, editorActions) 
 		}
 	});
 	addListener("removeSelection", function(context) {
-		var event = context.keyEvent;
-		if (isKey(["Backspace", "Delete"], event)) {
+		if (isKey(["Backspace", "Delete"], context.keyEvent)) {
 			editorActions.trigger("removeSelection");
 			return true;
 		}
@@ -6695,8 +6686,8 @@ function Outline(eventBus, styles, elementRegistry) {
 		forEach(event.newSelection, createElementOutline);
 	});
 	eventBus.on(["shape.changed", "connection.changed"], LOW_PRIORITY, function(event) {
-		var element = event.element, gfx = event.gfx;
-		var outline = query(".djs-outline", gfx);
+		var element = event.element;
+		var outline = query(".djs-outline", event.gfx);
 		if (outline) self.updateOutline(element, outline);
 	});
 }

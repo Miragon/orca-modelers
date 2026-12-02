@@ -1,4 +1,4 @@
-import { n as __esmMin, r as __exportAll } from "./rolldown-runtime-DQp2zzRu.js";
+import { n as __esmMin, r as __exportAll } from "./rolldown-runtime-IU03mCrw.js";
 // ../../node_modules/@lezer/common/dist/index.js
 function checkSide(side, pos, from, to) {
 	switch (side) {
@@ -1896,7 +1896,7 @@ function requireConstants() {
 		MAX_LENGTH: 256,
 		MAX_SAFE_COMPONENT_LENGTH: 16,
 		MAX_SAFE_BUILD_LENGTH: 250,
-		MAX_SAFE_INTEGER: Number.MAX_SAFE_INTEGER || 9007199254740991,
+		MAX_SAFE_INTEGER: Number.MAX_SAFE_INTEGER || 0x1fffffffffffff,
 		RELEASE_TYPES: [
 			"major",
 			"premajor",
@@ -3413,6 +3413,11 @@ function pushStackDedup(stack, newStacks) {
 	}
 	newStacks.push(stack);
 }
+function wrapContextOp(op) {
+	if (!op) return id;
+	if (op.length < 3) return op;
+	return (context, arg, stack, input, pos) => op(context, arg, stack, input.reset(pos));
+}
 function pair(data, off) {
 	return data[off] | data[off + 1] << 16;
 }
@@ -3567,7 +3572,7 @@ var init_dist = __esmMin((() => {
 			let end = this.reducePos = this.pos = start + value.length;
 			this.pushState(next, start);
 			this.buffer.push(index, start, end, -1);
-			if (this.curContext) this.updateContext(this.curContext.tracker.reuse(this.curContext.context, value, this, this.p.stream.reset(this.pos - value.length)));
+			if (this.curContext) this.updateContext(this.curContext.tracker.reuse(this.curContext.context, value, this, this.p.stream, this.pos - value.length));
 		}
 		split() {
 			let parent = this;
@@ -3688,10 +3693,10 @@ var init_dist = __esmMin((() => {
 			return this.p.parser.dialect.flags[dialectID];
 		}
 		shiftContext(term, start) {
-			if (this.curContext) this.updateContext(this.curContext.tracker.shift(this.curContext.context, term, this, this.p.stream.reset(start)));
+			if (this.curContext) this.updateContext(this.curContext.tracker.shift(this.curContext.context, term, this, this.p.stream, start));
 		}
 		reduceContext(term, start) {
-			if (this.curContext) this.updateContext(this.curContext.tracker.reduce(this.curContext.context, term, this, this.p.stream.reset(start)));
+			if (this.curContext) this.updateContext(this.curContext.tracker.reduce(this.curContext.context, term, this, this.p.stream, start));
 		}
 		emitContext() {
 			let last = this.buffer.length - 1;
@@ -4391,9 +4396,9 @@ var init_dist = __esmMin((() => {
 	ContextTracker = class {
 		constructor(spec) {
 			this.start = spec.start;
-			this.shift = spec.shift || id;
-			this.reduce = spec.reduce || id;
-			this.reuse = spec.reuse || id;
+			this.shift = wrapContextOp(spec.shift);
+			this.reduce = wrapContextOp(spec.reduce);
+			this.reuse = wrapContextOp(spec.reuse);
 			this.hash = spec.hash || (() => 0);
 			this.strict = spec.strict !== false;
 		}

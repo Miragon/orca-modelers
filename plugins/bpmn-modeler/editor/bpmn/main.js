@@ -1,6 +1,5 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["../shared/lint-BPy36xLc.js","../shared/rolldown-runtime-DQp2zzRu.js","../shared/editorLayout-BgVSzneL.js","../shared/src-BMjhMR6_.js","../shared/editorLayout-B6XCd1fi.css","../shared/EscapeUtil-B1jzPlMc.js","../shared/domain-CMW0tGk2.js","../shared/dist-b5TRn15K.js","../shared/lintNames-BUkBW___.js","../shared/lint-DoI7vgqE.css","../shared/viewFeatures-DDPnss2-.js","../shared/callerFeature-Cmed8iHq.js","../shared/preact.module-BkzK_Y2e.js","../shared/neutralPanelFeature-BBA0tUAF.js","../shared/index.esm-wDi0KdHD.js","../shared/flushableDebounceInput-Ddyzo7KR.js","../shared/designFeatures-DEq-z2Pp.js","../shared/lintFeature-0X5bFdLs.js","../shared/clipboard-DbZmZsjX.js","../shared/lintFeature-CXXJGwBE.css","../shared/designFeatures-5oiqdf5k.css","../shared/implementFeatures-DAPy-ZU8.js"])))=>i.map(i=>d[i]);
-import { _ as i18n, a as openOrcaSession, d as isBlankDocument, h as extras, i as followOrcaTheme, n as syncDocument, o as orcaLanguage, r as currentOrcaTheme, s as applyPageThemeScope, t as mountEditorLayout } from "../shared/editorLayout-BgVSzneL.js";
-import "../shared/src-BMjhMR6_.js";
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["../shared/lint-BGcxZYG-.js","../shared/rolldown-runtime-IU03mCrw.js","../shared/editorLayout-CJBzAE-M.js","../shared/editorLayout-B6XCd1fi.css","../shared/EscapeUtil-CIBlLsG4.js","../shared/domain-Cbf77LyR.js","../shared/dist-BNGNf8ae.js","../shared/lintNames-BUkBW___.js","../shared/lint-DoI7vgqE.css","../shared/viewFeatures-CPm5PXh2.js","../shared/callerFeature-C9l203KY.js","../shared/preact.module-DP5l_C-O.js","../shared/neutralPanelFeature-DCwrciuR.js","../shared/index.esm-Dq9ls9oT.js","../shared/flushableDebounceInput-cRNPRBLS.js","../shared/designFeatures-BBVZXq46.js","../shared/lintFeature-nPrtTvX8.js","../shared/clipboard-BA2qr31w.js","../shared/lintFeature-CXXJGwBE.css","../shared/designFeatures-D1RNuUMy.css","../shared/implementFeatures-B733VTRV.js"])))=>i.map(i=>d[i]);
+import { _ as extras, a as openOrcaSession, d as isBlankDocument, i as followOrcaTheme, n as syncDocument, o as orcaLanguage, r as currentOrcaTheme, s as applyPageThemeScope, t as mountEditorLayout, y as i18n } from "../shared/editorLayout-CJBzAE-M.js";
 // ../../libs/modeler-types/src/engine/domain/engine.ts
 var ENGINES = ["c7", "c8"];
 function isEngine(value) {
@@ -426,6 +425,7 @@ var assetsURL = function(dep, importerUrl) {
 	return new URL(dep, importerUrl).href;
 };
 var seen = {};
+var failedCssLinks = {};
 var isCssPreloadUrl = function isCssPreloadUrl(url) {
 	return url.pathname.endsWith(".css");
 };
@@ -439,7 +439,7 @@ var preloadOnce = function preloadOnce(seen, href, preload) {
 	const preloadPromise = promise.then(() => {
 		seen[href] = void 0;
 	}, (err) => {
-		seen[href] = void 0;
+		delete seen[href];
 		throw err;
 	});
 	seen[href] = preloadPromise;
@@ -481,20 +481,26 @@ var __vitePreload = function preload(baseModule, deps, importerUrl) {
 						if (link.rel === "stylesheet") preloadedHrefs.styles.add(link.href);
 					}
 				}
-				if ((isCss ? preloadedHrefs.styles : preloadedHrefs.all).has(dep.href)) return;
+				const preloadedHrefSet = isCss ? preloadedHrefs.styles : preloadedHrefs.all;
+				const failedCssLink = isCss ? failedCssLinks[dep.href] : void 0;
+				if (!failedCssLink && preloadedHrefSet.has(dep.href)) return;
 				const link = document.createElement("link");
 				link.rel = isCss ? "stylesheet" : scriptRel;
 				if (!isCss) link.as = "script";
 				link.crossOrigin = "";
 				link.href = dep.href;
 				if (cspNonce) link.setAttribute("nonce", cspNonce);
-				document.head.appendChild(link);
+				if (failedCssLink) delete failedCssLinks[dep.href];
+				if (failedCssLink?.isConnected) failedCssLink.replaceWith(link);
+				else document.head.appendChild(link);
 				if (isCss) return new Promise((res, rej) => {
 					const handleSettle = (e) => {
 						link.removeEventListener("load", handleSettle);
 						link.removeEventListener("error", handleSettle);
-						if (e.type === "error") rej(new Error(`Unable to preload CSS for ${dep}`));
-						else res(e);
+						if (e.type === "error") {
+							failedCssLinks[dep.href] = link;
+							rej(new Error(`Unable to preload CSS for ${dep}`));
+						} else res(e);
 					};
 					link.addEventListener("load", handleSettle);
 					link.addEventListener("error", handleSettle);
@@ -518,13 +524,13 @@ var __vitePreload = function preload(baseModule, deps, importerUrl) {
 };
 // src/adapter/out/bpmnCanvas.ts
 function surfaceFactories(panelParent, clipboard) {
-	const linting = async () => ({ linting: { module: await __vitePreload(() => import("../shared/lint-BPy36xLc.js"), __vite__mapDeps([0,1,2,3,4,5,6,7,8,9]), import.meta.url) } });
+	const linting = async () => ({ linting: { module: await __vitePreload(() => import("../shared/lint-BGcxZYG-.js"), __vite__mapDeps([0,1,2,3,4,5,6,7,8]), import.meta.url) } });
 	return {
 		view: async ({ container, theme }) => {
 			const { createViewModeler } = await __vitePreload(async () => {
-				const { createViewModeler } = await import("../shared/viewFeatures-DDPnss2-.js");
+				const { createViewModeler } = await import("../shared/viewFeatures-CPm5PXh2.js");
 				return { createViewModeler };
-			}, __vite__mapDeps([10,11,1,2,3,4,12,5,6,13,14,7,15]), import.meta.url);
+			}, __vite__mapDeps([9,10,1,2,3,11,4,5,12,13,6,14]), import.meta.url);
 			return createViewModeler(container, {
 				theme,
 				propertiesPanel: { parent: panelParent }
@@ -532,9 +538,9 @@ function surfaceFactories(panelParent, clipboard) {
 		},
 		design: async ({ container, theme }) => {
 			const { createDesignModeler } = await __vitePreload(async () => {
-				const { createDesignModeler } = await import("../shared/designFeatures-DEq-z2Pp.js");
+				const { createDesignModeler } = await import("../shared/designFeatures-BBVZXq46.js");
 				return { createDesignModeler };
-			}, __vite__mapDeps([16,17,1,2,3,4,12,5,11,6,18,8,19,13,14,7,15,20]), import.meta.url);
+			}, __vite__mapDeps([15,16,1,2,3,11,4,10,5,17,7,18,12,13,6,14,19]), import.meta.url);
 			return createDesignModeler(container, {
 				theme,
 				clipboard,
@@ -544,9 +550,9 @@ function surfaceFactories(panelParent, clipboard) {
 		},
 		implement: async ({ container, theme, mode, engine }) => {
 			const { createImplementModeler } = await __vitePreload(async () => {
-				const { createImplementModeler } = await import("../shared/implementFeatures-DAPy-ZU8.js");
+				const { createImplementModeler } = await import("../shared/implementFeatures-B733VTRV.js");
 				return { createImplementModeler };
-			}, __vite__mapDeps([21,3,1,5,17,2,4,12,11,6,18,8,19]), import.meta.url);
+			}, __vite__mapDeps([20,2,1,3,4,16,11,10,5,17,7,18]), import.meta.url);
 			return createImplementModeler(container, {
 				engine,
 				mode,

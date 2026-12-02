@@ -1,9 +1,8 @@
-import { a as __toESM, i as __toCommonJS, n as __esmMin, r as __exportAll, t as __commonJSMin } from "./rolldown-runtime-DQp2zzRu.js";
-import { v as _defineProperty } from "./editorLayout-BgVSzneL.js";
-import { D as map, T as isUndefined, _ as init_dist$2, g as has, h as groupBy, i as assign, j as reduce, n as escapeHTML, r as domify, s as dist_exports$2, w as isString, x as isNil } from "./EscapeUtil-B1jzPlMc.js";
-import { r as is$1 } from "./domain-CMW0tGk2.js";
-import { a as dist_exports$3, d as styleTags, i as init_dist$3, n as ExternalTokenizer, o as init_dist$5, p as tags, r as LRParser, t as ContextTracker, u as init_dist$4 } from "./dist-b5TRn15K.js";
-import "./src-BMjhMR6_.js";
+import { a as __toESM, i as __toCommonJS, n as __esmMin, r as __exportAll, t as __commonJSMin } from "./rolldown-runtime-IU03mCrw.js";
+import { b as _defineProperty } from "./editorLayout-CJBzAE-M.js";
+import { D as map, T as isUndefined, _ as init_dist$2, g as has, h as groupBy, i as assign, j as reduce, n as escapeHTML, r as domify, s as dist_exports$2, w as isString, x as isNil } from "./EscapeUtil-CIBlLsG4.js";
+import { r as is$1 } from "./domain-Cbf77LyR.js";
+import { a as dist_exports$3, d as styleTags, i as init_dist$3, n as ExternalTokenizer, o as init_dist$5, p as tags, r as LRParser, t as ContextTracker, u as init_dist$4 } from "./dist-BNGNf8ae.js";
 import { i as LINT_TIER, n as LINT_RULES, r as LINT_SERVICE, t as LINT_CALLBACKS } from "./lintNames-BUkBW___.js";
 import { a as surfaceModeSupports, d as executionPlatformAttributeNames, l as MODELER_NAMESPACE_URI, n as SURFACE_MODE_CHANGED } from "../bpmn/main.js";
 // ../../libs/modeler-types/src/engine/domain/executionPlatformAttributes.ts
@@ -98,10 +97,10 @@ var bboxOfPoints = (points) => points.reduce((box, point) => ({
 	maxX: Math.max(box.maxX, point.x),
 	maxY: Math.max(box.maxY, point.y)
 }), {
-	minX: Infinity,
-	minY: Infinity,
-	maxX: -Infinity,
-	maxY: -Infinity
+	minX: 1e400,
+	minY: 1e400,
+	maxX: -1e400,
+	maxY: -1e400
 });
 var bboxOfRect = (rect) => ({
 	minX: rect.x,
@@ -116,7 +115,7 @@ var insetRect = (rect, inset) => ({
 	height: rect.height - 2 * inset
 });
 var bboxDisjoint = (first, second) => first.maxX < second.minX || second.maxX < first.minX || first.maxY < second.minY || second.maxY < first.minY;
-var isFiniteSpan = (low, high) => high - low >= 0 && high - low < Infinity;
+var isFiniteSpan = (low, high) => high - low >= 0 && high - low < 1e400;
 var isWellFormedBbox = (box) => isFiniteSpan(box.minX, box.maxX) && isFiniteSpan(box.minY, box.maxY);
 var sideOutside = (inner, outer) => {
 	const sharesX = inner.x < outer.x + outer.width && outer.x < inner.x + inner.width;
@@ -238,7 +237,7 @@ function gatewayTipSide(point, rect, tolerance = 5) {
 		}
 	};
 	let best = null;
-	let bestDist = Infinity;
+	let bestDist = 1e400;
 	for (const side of Object.keys(tips)) {
 		const tip = tips[side];
 		const dist = Math.hypot(point.x - tip.x, point.y - tip.y);
@@ -688,9 +687,7 @@ function isAny(node, types) {
 		return is(node, type);
 	});
 }
-var init_index_esm = __esmMin((() => {}));
-// ../../node_modules/@miragon/bpmnlint-plugin-rules/dist/chunk-MNLBFPUB.js
-init_index_esm();
+__esmMin((() => {}));
 var CASES = Object.freeze({
 	PascalCase: Object.freeze({
 		pattern: /^[A-Z][A-Za-z0-9]*$/,
@@ -956,8 +953,6 @@ var ExternalTask = class {
 		return EXTERNAL_TASK_NAMESPACES.find((namespace) => implementation.get(`${namespace}:type`) === "external");
 	}
 };
-// ../../node_modules/@miragon/bpmnlint-plugin-rules/dist/chunk-YKCIE2YB.js
-init_index_esm();
 var EXECUTION_PLATFORMS = {
 	"Camunda Platform": "c7",
 	"Camunda Cloud": "c8"
@@ -1295,8 +1290,6 @@ var async_continuations_default = defineRule({
 	kind: "engine-specific",
 	targetEngine: "c7"
 }, AsyncContinuations);
-// ../../node_modules/@miragon/bpmnlint-plugin-rules/dist/chunk-YBFDMMNG.js
-init_index_esm();
 var EXTERNAL_TASK_TYPES = [
 	"bpmn:ServiceTask",
 	"bpmn:BusinessRuleTask",
@@ -1373,8 +1366,6 @@ var text_annotation_fit_default = defineRule({
 	ruleName: "text-annotation-fit",
 	kind: "cosmetic"
 }, TextAnnotationFit);
-// ../../node_modules/@miragon/bpmnlint-plugin-rules/dist/chunk-TWPWWK7G.js
-init_index_esm();
 var CHECKED = [
 	"bpmn:FlowNode",
 	"bpmn:SequenceFlow",
@@ -1392,8 +1383,6 @@ var no_generated_ids_default = defineRule({
 	ruleName: "no-generated-ids",
 	kind: "convention"
 }, NoGeneratedIds);
-// ../../node_modules/@miragon/bpmnlint-plugin-rules/dist/chunk-OBEBWMVK.js
-init_index_esm();
 var MessageNameNaming = class {
 	constructor(config) {
 		_defineProperty(this, "scheme", void 0);
@@ -2465,8 +2454,7 @@ var require_no_bpmndi = __commonJSMin(((exports, module) => {
 }));
 // ../../node_modules/bpmnlint/rules/no-complex-gateway.js
 var require_no_complex_gateway = __commonJSMin(((exports, module) => {
-	var checkDiscouragedNodeType = require_helper$1().checkDiscouragedNodeType;
-	module.exports = checkDiscouragedNodeType("bpmn:ComplexGateway", "no-complex-gateway");
+	module.exports = (0, require_helper$1().checkDiscouragedNodeType)("bpmn:ComplexGateway", "no-complex-gateway");
 }));
 // ../../node_modules/bpmnlint/rules/no-disconnected.js
 var require_no_disconnected = __commonJSMin(((exports, module) => {
@@ -2649,8 +2637,7 @@ var require_no_implicit_start = __commonJSMin(((exports, module) => {
 }));
 // ../../node_modules/bpmnlint/rules/no-inclusive-gateway.js
 var require_no_inclusive_gateway = __commonJSMin(((exports, module) => {
-	var checkDiscouragedNodeType = require_helper$1().checkDiscouragedNodeType;
-	module.exports = checkDiscouragedNodeType("bpmn:InclusiveGateway", "no-inclusive-gateway");
+	module.exports = (0, require_helper$1().checkDiscouragedNodeType)("bpmn:InclusiveGateway", "no-inclusive-gateway");
 }));
 // ../../node_modules/bpmnlint/rules/no-multi-instance-termination.js
 var require_no_multi_instance_termination = __commonJSMin(((exports, module) => {
@@ -4192,8 +4179,7 @@ var init_dist$1 = __esmMin((() => {
 	}, { contextual: true });
 	propertyIdentifiers = new ExternalTokenizer((input, stack) => {
 		LOG_PARSE_DEBUG && console.log("%s: T <propertyIdentifier>", input.pos);
-		const start = stack.context.tokens;
-		const match = parseIdentifier(input, 0, start.length > 0);
+		const match = parseIdentifier(input, 0, stack.context.tokens.length > 0);
 		if (match) {
 			input.advance(match.offset);
 			input.acceptToken(propertyIdentifier);
@@ -4273,8 +4259,7 @@ var init_dist$1 = __esmMin((() => {
 			return constructor.of(result);
 		}
 		set(key, value) {
-			const constructor = this.constructor;
-			return new constructor({
+			return new this.constructor({
 				...this.value,
 				[key]: value
 			});
