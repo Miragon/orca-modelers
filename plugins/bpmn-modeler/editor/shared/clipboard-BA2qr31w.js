@@ -1,5 +1,5 @@
-import { $ as getOrientation, A as selection_default, Bt as clear, C as set, Ct as append, D as delta, Dt as clear$1, E as center, Et as classes$1, F as getOriginal$1, Gt as query, H as transform, Ht as delegate, I as stopPropagation$1, It as all, J as asBounds, K as isModelElement, Kt as remove$1, L as toPoint, M as hasPrimaryModifier, N as hasSecondaryModifier, O as overlays_default, Ot as clone, P as isPrimaryButton, Pt as e$2, Q as getMid, R as translate_default, Rt as attr, S as install, Tt as attr$1, U as translate, Ut as event, V as rotate, Vt as closest, W as getVisual, Wt as matches, X as filterRedundantWaypoints, Y as asTRBL, Z as getElementLineIntersection, _ as isCmd, _t as getParents, at as getMidPoint, ct as pointsAligned, d as outline_default, dt as indexOf, et as roundBounds, ft as remove$2, g as CommandInterceptor, gt as getEnclosedElements, ht as getClosure, it as findPathIntersections, j as interaction_events_default, jt as remove, k as IdGenerator, kt as create, lt as pointsOnLine, m as keyboard_default, mt as getBBox, nt as isConnection, ot as pointDistance, rt as isLabel, tt as roundPoint, ut as add, v as isKey, vt as selfAndAllChildren, w as unset, xt as createLine, zt as classes } from "./preact.module-BkzK_Y2e.js";
-import { A as pick, C as isObject, D as map, F as sortBy, N as size, O as matchPattern, P as some, R as uniqueBy, S as isNumber, _ as init_dist, a as bind, b as isFunction, c as every, f as flatten, h as groupBy, i as assign, j as reduce, k as omit, l as filter, n as escapeHTML, o as debounce, p as forEach, r as domify, t as escapeCSS, u as find, v as isArray, w as isString, x as isNil, y as isDefined, z as values } from "./EscapeUtil-B1jzPlMc.js";
+import { $ as getOrientation, A as selection_default, Bt as clear, C as set, Ct as append, D as delta, Dt as clear$1, E as center, Et as classes$1, F as getOriginal$1, Gt as query, H as transform, Ht as delegate, I as stopPropagation$1, It as all, J as asBounds, K as isModelElement, Kt as remove$1, L as toPoint, M as hasPrimaryModifier, N as hasSecondaryModifier, O as overlays_default, Ot as clone, P as isPrimaryButton, Pt as e$2, Q as getMid, R as translate_default, Rt as attr, S as install, Tt as attr$1, U as translate, Ut as event, V as rotate, Vt as closest, W as getVisual, Wt as matches, X as filterRedundantWaypoints, Y as asTRBL, Z as getElementLineIntersection, _ as isCmd, _t as getParents, at as getMidPoint, ct as pointsAligned, d as outline_default, dt as indexOf, et as roundBounds, ft as remove$2, g as CommandInterceptor, gt as getEnclosedElements, ht as getClosure, it as findPathIntersections, j as interaction_events_default, jt as remove, k as IdGenerator, kt as create, lt as pointsOnLine, m as keyboard_default, mt as getBBox, nt as isConnection, ot as pointDistance, rt as isLabel, tt as roundPoint, ut as add, v as isKey, vt as selfAndAllChildren, w as unset, xt as createLine, zt as classes } from "./preact.module-DP5l_C-O.js";
+import { A as pick, C as isObject, D as map, F as sortBy, N as size, O as matchPattern, P as some, R as uniqueBy, S as isNumber, _ as init_dist, a as bind, b as isFunction, c as every, f as flatten, h as groupBy, i as assign, j as reduce, k as omit, l as filter, n as escapeHTML, o as debounce, p as forEach, r as domify, t as escapeCSS, u as find, v as isArray, w as isString, x as isNil, y as isDefined, z as values } from "./EscapeUtil-CIBlLsG4.js";
 // ../../node_modules/diagram-js/lib/features/search-pad/SearchPad.js
 var SCROLL_TO_ELEMENT_PADDING = 300;
 function SearchPad(canvas, eventBus, selection, translate) {
@@ -469,8 +469,8 @@ function noneFilter() {
 var LOW_PRIORITY$8 = 100;
 function AutoPlace(eventBus, modeling, canvas) {
 	eventBus.on("autoPlace", LOW_PRIORITY$8, function(context) {
-		var shape = context.shape, source = context.source;
-		return getNewShapePosition(source, shape);
+		var shape = context.shape;
+		return getNewShapePosition(context.source, shape);
 	});
 	eventBus.on("autoPlace.end", function(event) {
 		canvas.scrollToElement(event.shape);
@@ -1295,9 +1295,9 @@ function calculateHitWidth(segmentStart, segmentEnd, alignment) {
 }
 function getClosestSegment(position, connection) {
 	var waypoints = connection.waypoints;
-	var minDistance = Infinity, segmentIndex;
+	var minDistance = 1e400, segmentIndex;
 	for (var i = 0; i < waypoints.length - 1; i++) {
-		var start = waypoints[i], end = waypoints[i + 1], distance = getDistancePointLine(position, [start, end]);
+		var distance = getDistancePointLine(position, [waypoints[i], waypoints[i + 1]]);
 		if (distance < minDistance) {
 			minDistance = distance;
 			segmentIndex = i;
@@ -1807,8 +1807,8 @@ function ConnectionSegmentMove(injector, eventBus, canvas, dragging, graphicsFac
 		graphicsFactory.update("connection", data.connection, data.connectionGfx);
 	}
 	function updateDragger(context, segmentOffset, event) {
-		var newWaypoints = context.newWaypoints, segmentStart = newWaypoints[context.segmentStartIndex + segmentOffset], segmentEnd = newWaypoints[context.segmentEndIndex + segmentOffset];
-		var draggerPosition = axisFenced(event, segmentStart, segmentEnd, flipAxis(context.axis));
+		var newWaypoints = context.newWaypoints;
+		var draggerPosition = axisFenced(event, newWaypoints[context.segmentStartIndex + segmentOffset], newWaypoints[context.segmentEndIndex + segmentOffset], flipAxis(context.axis));
 		translate(context.draggerGfx, draggerPosition.x, draggerPosition.y);
 	}
 	function filterRedundantWaypoints(waypoints, segmentStartIndex) {
@@ -1893,7 +1893,7 @@ function ConnectionSegmentMove(injector, eventBus, canvas, dragging, graphicsFac
 			};
 		});
 		var filtered = filterRedundantWaypoints(newWaypoints, newSegmentStartIndex);
-		var filteredWaypoints = filtered.waypoints, croppedWaypoints = cropConnection(connection, filteredWaypoints), segmentOffset = filtered.segmentOffset;
+		var croppedWaypoints = cropConnection(connection, filtered.waypoints), segmentOffset = filtered.segmentOffset;
 		var hints = { segmentMove: {
 			segmentStartIndex: context.segmentStartIndex,
 			newSegmentStartIndex: newSegmentStartIndex + segmentOffset
@@ -2433,10 +2433,10 @@ ContextPad.prototype._getTargetBounds = function(target) {
 		bounds.height = bounds.bottom - bounds.top;
 		return bounds;
 	}, {
-		top: Infinity,
-		right: -Infinity,
-		bottom: -Infinity,
-		left: Infinity
+		top: 1e400,
+		right: -1e400,
+		bottom: -1e400,
+		left: 1e400
 	});
 };
 function addClasses$1(element, classNames) {
@@ -5608,7 +5608,7 @@ TextBox.prototype.autoResize = function() {
 TextBox.prototype.resizable = function() {
 	var self = this;
 	var parent = this.parent, resizeHandle = this.resizeHandle;
-	var minWidth = parseInt(this.style.minWidth) || 0, minHeight = parseInt(this.style.minHeight) || 0, maxWidth = parseInt(this.style.maxWidth) || Infinity, maxHeight = parseInt(this.style.maxHeight) || Infinity;
+	var minWidth = parseInt(this.style.minWidth) || 0, minHeight = parseInt(this.style.minHeight) || 0, maxWidth = parseInt(this.style.maxWidth) || 1e400, maxHeight = parseInt(this.style.maxHeight) || 1e400;
 	if (!resizeHandle) {
 		resizeHandle = this.resizeHandle = domify("<div class=\"djs-direct-editing-resize-handle\"></div>");
 		var startX, startY, startWidth, startHeight;
@@ -6514,8 +6514,7 @@ ReplaceShapeHandler.prototype.preExecute = function(context) {
 	}
 	var incoming = oldShape.incoming.slice(), outgoing = oldShape.outgoing.slice();
 	forEach(incoming, function(connection) {
-		var source = connection.source;
-		if (canReconnect(source, newShape, connection)) self.reconnectEnd(connection, newShape, getResizedTargetAnchor(connection, newShape, oldBounds), hints);
+		if (canReconnect(connection.source, newShape, connection)) self.reconnectEnd(connection, newShape, getResizedTargetAnchor(connection, newShape, oldBounds), hints);
 	});
 	forEach(outgoing, function(connection) {
 		var target = connection.target;
@@ -6752,8 +6751,7 @@ ToggleShapeCollapseHandler.prototype.execute = function(context) {
 };
 ToggleShapeCollapseHandler.prototype.revert = function(context) {
 	var shape = context.shape, oldChildrenVisibility = context.oldChildrenVisibility;
-	var children = shape.children;
-	var result = restoreVisibilityRecursive(children, oldChildrenVisibility);
+	var result = restoreVisibilityRecursive(shape.children, oldChildrenVisibility);
 	shape.collapsed = !shape.collapsed;
 	return [shape].concat(result);
 };
@@ -7194,8 +7192,8 @@ function MoveEvents(eventBus, dragging, modeling, selection, rules) {
 		});
 	});
 	eventBus.on("shape.move.start", MEDIUM_PRIORITY, function(event) {
-		var context = event.context, validatedShapes = context.validatedShapes;
-		if (!(context.canExecute = canMove(validatedShapes))) return false;
+		var context = event.context;
+		if (!(context.canExecute = canMove(context.validatedShapes))) return false;
 	});
 	eventBus.on("shape.move.move", LOW_PRIORITY$3, function(event) {
 		var context = event.context, validatedShapes = context.validatedShapes, hover = event.hover, delta = {
@@ -8262,8 +8260,8 @@ Resize.prototype.activate = function(event, shape, contextOrDirection) {
 	});
 };
 Resize.prototype.computeMinResizeBox = function(context) {
-	var shape = context.shape, direction = context.direction;
-	return getMinResizeBounds(direction, shape, context.minDimensions || {
+	var shape = context.shape;
+	return getMinResizeBounds(context.direction, shape, context.minDimensions || {
 		width: DEFAULT_MIN_WIDTH,
 		height: DEFAULT_MIN_WIDTH
 	}, computeChildrenBBox(shape, context.childrenBoxPadding));

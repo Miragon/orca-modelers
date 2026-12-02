@@ -1,13 +1,12 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./callerFeature-Cmed8iHq.js","./rolldown-runtime-DQp2zzRu.js","./editorLayout-BgVSzneL.js","./src-BMjhMR6_.js","./editorLayout-B6XCd1fi.css","./preact.module-BkzK_Y2e.js","./EscapeUtil-B1jzPlMc.js","../bpmn/main.js","./bpmn-nsym8ws0.css","./domain-CMW0tGk2.js","./dist-BVkllr6c.js"])))=>i.map(i=>d[i]);
-import { r as __exportAll } from "./rolldown-runtime-DQp2zzRu.js";
-import { _ as i18n$1, c as isTextEditingSurface, g as TranslateModule, h as extras, v as _defineProperty } from "./editorLayout-BgVSzneL.js";
-import { i as asyncDebounce } from "./src-BMjhMR6_.js";
-import { $ as getOrientation, A as selection_default, C as set, Ct as append, D as delta, Dt as clear, Et as classes, Ft as Ids, G as ElementFactory$1, Gt as query$1, Ht as delegate, It as all, Kt as remove$2, Lt as assign$1, M as hasPrimaryModifier, N as hasSecondaryModifier, Pt as e$1, Q as getMid, R as translate_default, Rt as attr$1, St as updateLine, T as zoomscroll_default, Tt as attr, U as translate, Ut as event, W as getVisual, Y as asTRBL, Z as getElementLineIntersection, _ as isCmd$1, _t as getParents$1, ct as pointsAligned, d as outline_default, dt as indexOf, en as DisposableStore, et as roundBounds, f as change_support_default, ft as remove, g as CommandInterceptor$1, gt as getEnclosedElements, h as KeyboardBindings$2, ht as getClosure, jt as remove$1, k as IdGenerator, kt as create, l as k, lt as pointsOnLine, m as keyboard_default$1, mt as getBBox, nn as subscribe, nt as isConnection$1, ot as pointDistance, p as keyboard_move_default, pt as eachElement, rt as isLabel$1, st as pointInRect, tt as roundPoint, ut as add, vt as selfAndAllChildren, x as movecanvas_default, xt as createLine, yt as selfAndChildren, zt as classes$1 } from "./preact.module-BkzK_Y2e.js";
-import { A as getExternalLabelMid, B as isExpanded$1, C as isPlane, D as collectElementsAnnotations, E as getRoundRectPath, F as hasCompensateEventDefinition, H as isInterrupting, I as hasErrorEventDefinition, K as installForDiagramLifetime, L as hasEscalationEventDefinition, M as hasExternalLabel, N as isLabelExternal, O as getElementAnnotations, P as setLabel, R as hasEventDefinition$3, S as getShapeIdFromPlane, T as getCirclePath, U as BaseViewer, V as isHorizontal$1, _ as outline_default$1, a as TOGGLE_MODE_EVENT, b as Viewer, h as SURFACE_ROOTS, i as ToggleOnIcon, j as getLabel, k as DEFAULT_LABEL_SIZE, n as base_default, o as behaviors_default$1, r as ToggleOffIcon, s as behaviors_default, v as NavigatedViewer, w as toPlaneId, x as getPlaneIdFromShape, y as keep_selection_visible_default, z as isEventSubProcess } from "./callerFeature-Cmed8iHq.js";
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./callerFeature-C9l203KY.js","./rolldown-runtime-IU03mCrw.js","./editorLayout-CJBzAE-M.js","./editorLayout-B6XCd1fi.css","../bpmn/main.js","./bpmn-C4TpD5F2.css","./preact.module-DP5l_C-O.js","./EscapeUtil-CIBlLsG4.js","./domain-Cbf77LyR.js","./dist-ZIQ_pH-B.js"])))=>i.map(i=>d[i]);
+import { r as __exportAll } from "./rolldown-runtime-IU03mCrw.js";
+import { _ as extras, b as _defineProperty, c as isTextEditingSurface, g as asyncDebounce, v as TranslateModule, y as i18n$1 } from "./editorLayout-CJBzAE-M.js";
 import { t as __vitePreload } from "../bpmn/main.js";
-import { A as pick, B as without, C as isObject$1, D as map, E as keys, F as sortBy, L as unionBy, O as matchPattern, P as some$1, S as isNumber$1, T as isUndefined$3, _ as init_dist, c as every, d as findIndex, f as flatten, g as has$3, h as groupBy, i as assign$2, j as reduce, k as omit, l as filter, p as forEach$3, r as domify, t as escapeCSS, u as find$2, v as isArray$3, w as isString, x as isNil$3, y as isDefined, z as values } from "./EscapeUtil-B1jzPlMc.js";
-import { $ as bottomRight, A as editor_actions_default$2, B as d, C as saveClear, D as keyboard_move_selection_default, F as popup_menu_default$1, G as S, H as q, I as search_default$1, J as create_default, K as k$1, L as A, M as distribute_elements_default$1, N as connection_preview_default, O as grid_snapping_default$1, P as replace_default$1, Q as bendpoints_default, R as T, S as getNewAttachShapeDelta, T as command_default, V as h, W as R, X as connect_default, Y as preview_support_default, Z as context_pad_default$1, _ as Modeling$1, _t as getConnectedDistance, a as computeChildrenBBox, at as getDistancePointPoint, b as getResizedTargetAnchor, c as hand_tool_default, ct as auto_scroll_default, d as tool_manager_default, dt as RuleProvider$1, et as isSnapped, f as palette_default$1, ft as rules_default$1, g as BaseLayouter, gt as generateGetNextPosition, h as CroppingConnectionDocking, ht as findFreePosition, i as resize_default, it as getAngle, j as EditorActions$1, l as lasso_tool_default, lt as dragging_default, m as move_default, mt as auto_place_default$1, n as snapping_default$1, nt as setSnapped, o as resizeTRBL, ot as rotateVector, p as OrderingProvider, pt as AutoResize, q as l, r as CreateMoveSnapping, rt as topLeft, s as substractTRBL, st as getApproxIntersection, t as clipboard_default, tt as mid$1, u as mouse_default, ut as AutoResizeProvider, v as getDirection, vt as align_elements_default$1, w as lib_default$2, x as getNewAttachPoint, y as getResizedSourceAnchor, yt as search_pad_default, z as _ } from "./clipboard-DbZmZsjX.js";
-import { i as isAny$1, n as getDi$1, r as is$1, t as getBusinessObject$1 } from "./domain-CMW0tGk2.js";
+import { $ as getOrientation, A as selection_default, C as set, Ct as append, D as delta, Dt as clear, Et as classes, Ft as Ids, G as ElementFactory$1, Gt as query$1, Ht as delegate, It as all, Kt as remove$2, Lt as assign$1, M as hasPrimaryModifier, N as hasSecondaryModifier, Pt as e$1, Q as getMid, R as translate_default, Rt as attr$1, St as updateLine, T as zoomscroll_default, Tt as attr, U as translate, Ut as event, W as getVisual, Y as asTRBL, Z as getElementLineIntersection, _ as isCmd$1, _t as getParents$1, ct as pointsAligned, d as outline_default, dt as indexOf, en as DisposableStore, et as roundBounds, f as change_support_default, ft as remove, g as CommandInterceptor$1, gt as getEnclosedElements, h as KeyboardBindings$2, ht as getClosure, jt as remove$1, k as IdGenerator, kt as create, l as k, lt as pointsOnLine, m as keyboard_default$1, mt as getBBox, nn as subscribe, nt as isConnection$1, ot as pointDistance, p as keyboard_move_default, pt as eachElement, rt as isLabel$1, st as pointInRect, tt as roundPoint, ut as add, vt as selfAndAllChildren, x as movecanvas_default, xt as createLine, yt as selfAndChildren, zt as classes$1 } from "./preact.module-DP5l_C-O.js";
+import { A as getExternalLabelMid, B as isExpanded$1, C as isPlane, D as collectElementsAnnotations, E as getRoundRectPath, F as hasCompensateEventDefinition, H as isInterrupting, I as hasErrorEventDefinition, K as installForDiagramLifetime, L as hasEscalationEventDefinition, M as hasExternalLabel, N as isLabelExternal, O as getElementAnnotations, P as setLabel, R as hasEventDefinition$3, S as getShapeIdFromPlane, T as getCirclePath, U as BaseViewer, V as isHorizontal$1, _ as outline_default$1, a as TOGGLE_MODE_EVENT, b as Viewer, h as SURFACE_ROOTS, i as ToggleOnIcon, j as getLabel, k as DEFAULT_LABEL_SIZE, n as base_default, o as behaviors_default$1, r as ToggleOffIcon, s as behaviors_default, v as NavigatedViewer, w as toPlaneId, x as getPlaneIdFromShape, y as keep_selection_visible_default, z as isEventSubProcess } from "./callerFeature-C9l203KY.js";
+import { A as pick, B as without, C as isObject$1, D as map, E as keys, F as sortBy, L as unionBy, O as matchPattern, P as some$1, S as isNumber$1, T as isUndefined$3, _ as init_dist, c as every, d as findIndex, f as flatten, g as has$3, h as groupBy, i as assign$2, j as reduce, k as omit, l as filter, p as forEach$3, r as domify, t as escapeCSS, u as find$2, v as isArray$3, w as isString, x as isNil$3, y as isDefined, z as values } from "./EscapeUtil-CIBlLsG4.js";
+import { $ as bottomRight, A as editor_actions_default$2, B as d, C as saveClear, D as keyboard_move_selection_default, F as popup_menu_default$1, G as S, H as q, I as search_default$1, J as create_default, K as k$1, L as A, M as distribute_elements_default$1, N as connection_preview_default, O as grid_snapping_default$1, P as replace_default$1, Q as bendpoints_default, R as T, S as getNewAttachShapeDelta, T as command_default, V as h, W as R, X as connect_default, Y as preview_support_default, Z as context_pad_default$1, _ as Modeling$1, _t as getConnectedDistance, a as computeChildrenBBox, at as getDistancePointPoint, b as getResizedTargetAnchor, c as hand_tool_default, ct as auto_scroll_default, d as tool_manager_default, dt as RuleProvider$1, et as isSnapped, f as palette_default$1, ft as rules_default$1, g as BaseLayouter, gt as generateGetNextPosition, h as CroppingConnectionDocking, ht as findFreePosition, i as resize_default, it as getAngle, j as EditorActions$1, l as lasso_tool_default, lt as dragging_default, m as move_default, mt as auto_place_default$1, n as snapping_default$1, nt as setSnapped, o as resizeTRBL, ot as rotateVector, p as OrderingProvider, pt as AutoResize, q as l, r as CreateMoveSnapping, rt as topLeft, s as substractTRBL, st as getApproxIntersection, t as clipboard_default, tt as mid$1, u as mouse_default, ut as AutoResizeProvider, v as getDirection, vt as align_elements_default$1, w as lib_default$2, x as getNewAttachPoint, y as getResizedSourceAnchor, yt as search_pad_default, z as _ } from "./clipboard-BA2qr31w.js";
+import { i as isAny$1, n as getDi$1, r as is$1, t as getBusinessObject$1 } from "./domain-Cbf77LyR.js";
 import { r as LINT_SERVICE } from "./lintNames-BUkBW___.js";
 // ../../libs/modeler-types/src/elements/domain/elementIds.ts
 function elementIdSettingsOf(settings) {
@@ -382,8 +381,8 @@ function getDataElementPosition(source, element, placeHorizontally) {
 // ../../node_modules/bpmn-js/lib/features/auto-place/BpmnAutoPlace.js
 function AutoPlace(eventBus, elementRegistry) {
 	eventBus.on("autoPlace", function(context) {
-		var shape = context.shape, source = context.source;
-		return getNewShapePosition(source, shape, elementRegistry);
+		var shape = context.shape;
+		return getNewShapePosition(context.source, shape, elementRegistry);
 	});
 }
 AutoPlace.$inject = ["eventBus", "elementRegistry"];
@@ -705,8 +704,7 @@ function AttachEventBehavior(bpmnReplace, injector) {
 	this.postExecuted("elements.create", LOW_PRIORITY$15, function(context) {
 		var elements = context.elements;
 		elements = elements.filter(function(shape) {
-			var host = shape.host;
-			return shouldReplace$1(shape, host);
+			return shouldReplace$1(shape, shape.host);
 		});
 		if (elements.length !== 1) return;
 		elements.map(function(element) {
@@ -1411,8 +1409,7 @@ function DetachEventBehavior(bpmnReplace, injector) {
 	this.postExecuted("elements.create", LOW_PRIORITY$12, function(context) {
 		var elements = context.elements;
 		elements.filter(function(shape) {
-			var host = shape.host;
-			return shouldReplace(shape, host);
+			return shouldReplace(shape, shape.host);
 		}).map(function(shape) {
 			return elements.indexOf(shape);
 		}).forEach(function(index) {
@@ -1476,10 +1473,14 @@ function DropOnFlowBehavior(eventBus, bpmnRules, modeling) {
 			if (!incomingConnection) {
 				modeling.reconnectStart(targetFlow, shape, waypointsAfter || mid);
 				outgoingConnection = targetFlow;
-			} else outgoingConnection = modeling.connect(shape, target, {
-				type: targetFlow.type,
-				waypoints: waypointsAfter
-			});
+			} else {
+				outgoingConnection = modeling.connect(shape, target, {
+					type: targetFlow.type,
+					waypoints: waypointsAfter
+				});
+				var di = getDi$1(targetFlow), stroke = di && (di.get("color:border-color") || di.get("bioc:stroke"));
+				if (stroke) modeling.setColor([outgoingConnection], { stroke });
+			}
 		}
 		var duplicateConnections = [].concat(incomingConnection && filter(oldIncoming, function(connection) {
 			return connection.source === incomingConnection.source;
@@ -2175,14 +2176,12 @@ function LayoutConnectionBehavior(eventBus, modeling) {
 	this.postExecute(["connection.layout", "connection.updateWaypoints"], function(event) {
 		var connection = event.context.connection, outgoing = connection.outgoing;
 		connection.incoming.forEach(function(connection) {
-			var endPoint = connection.waypoints[connection.waypoints.length - 1];
-			var newEndpoint = getnewAnchorPoint(event, endPoint);
+			var newEndpoint = getnewAnchorPoint(event, connection.waypoints[connection.waypoints.length - 1]);
 			var newWaypoints = [].concat(connection.waypoints.slice(0, -1), [newEndpoint]);
 			modeling.updateWaypoints(connection, newWaypoints);
 		});
 		outgoing.forEach(function(connection) {
-			var startpoint = connection.waypoints[0];
-			var newStartpoint = getnewAnchorPoint(event, startpoint);
+			var newStartpoint = getnewAnchorPoint(event, connection.waypoints[0]);
 			var newWaypoints = [].concat([newStartpoint], connection.waypoints.slice(1));
 			modeling.updateWaypoints(connection, newWaypoints);
 		});
@@ -2792,8 +2791,7 @@ function SubProcessPlaneBehavior(canvas, eventBus, modeling, elementFactory, bpm
 		canvas.removeRootElement(rootElement);
 	}
 	this.executed("shape.create", function(context) {
-		var shape = context.shape;
-		if (!isCollapsedSubProcess(shape)) return;
+		if (!isCollapsedSubProcess(context.shape)) return;
 		createRoot(context);
 	}, true);
 	this.postExecuted("elements.create", function(context) {
@@ -2808,8 +2806,7 @@ function SubProcessPlaneBehavior(canvas, eventBus, modeling, elementFactory, bpm
 		});
 	}, true);
 	this.reverted("shape.create", function(context) {
-		var shape = context.shape;
-		if (!isCollapsedSubProcess(shape)) return;
+		if (!isCollapsedSubProcess(context.shape)) return;
 		removeRoot(context);
 	}, true);
 	this.preExecute("shape.delete", function(context) {
@@ -2827,13 +2824,11 @@ function SubProcessPlaneBehavior(canvas, eventBus, modeling, elementFactory, bpm
 		modeling.removeElements(attachedRoot.children.slice());
 	}, true);
 	this.executed("shape.delete", function(context) {
-		var shape = context.shape;
-		if (!isCollapsedSubProcess(shape)) return;
+		if (!isCollapsedSubProcess(context.shape)) return;
 		removeRoot(context);
 	}, true);
 	this.reverted("shape.delete", function(context) {
-		var shape = context.shape;
-		if (!isCollapsedSubProcess(shape)) return;
+		if (!isCollapsedSubProcess(context.shape)) return;
 		createRoot(context);
 	}, true);
 	this.preExecuted("shape.replace", function(context) {
@@ -3524,8 +3519,7 @@ e$1(BpmnRules, RuleProvider$1);
 BpmnRules.$inject = ["eventBus"];
 BpmnRules.prototype.init = function() {
 	this.addRule("connection.start", function(context) {
-		var source = context.source;
-		return canStartConnection(source);
+		return canStartConnection(context.source);
 	});
 	this.addRule("connection.create", function(context) {
 		var source = context.source, target = context.target, hints = context.hints || {}, targetParent = hints.targetParent;
@@ -3538,15 +3532,14 @@ BpmnRules.prototype.init = function() {
 		}
 	});
 	this.addRule("connection.reconnect", function(context) {
-		var connection = context.connection, source = context.source, target = context.target;
-		return canConnect(source, target, connection);
+		var connection = context.connection;
+		return canConnect(context.source, context.target, connection);
 	});
 	this.addRule("connection.updateWaypoints", function(context) {
 		return { type: context.connection.type };
 	});
 	this.addRule("shape.resize", function(context) {
-		var shape = context.shape, newBounds = context.newBounds, direction = context.direction;
-		return canResize(shape, newBounds, direction);
+		return canResize(context.shape, context.newBounds, context.direction);
 	});
 	this.addRule("elements.create", function(context) {
 		var elements = context.elements, position = context.position, target = context.target;
@@ -3573,8 +3566,8 @@ BpmnRules.prototype.init = function() {
 		return canAttach(context.shape, context.target, null, context.position);
 	});
 	this.addRule("element.copy", function(context) {
-		var element = context.element, elements = context.elements;
-		return canCopy(elements, element);
+		var element = context.element;
+		return canCopy(context.elements, element);
 	});
 };
 BpmnRules.prototype.canConnectMessageFlow = canConnectMessageFlow;
@@ -4440,8 +4433,8 @@ function BpmnCopyPaste(bpmnFactory, eventBus, moddleCopy) {
 		});
 	});
 	eventBus.on("copyPaste.pasteElement", LOW_PRIORITY$6, function(context) {
-		var cache = context.cache, descriptor = context.descriptor;
-		setReferences(cache, resolveReferences(descriptor, cache, getReferences(cache)));
+		var cache = context.cache;
+		setReferences(cache, resolveReferences(context.descriptor, cache, getReferences(cache)));
 	});
 }
 BpmnCopyPaste.$inject = [
@@ -4977,16 +4970,16 @@ function getSpaceToolConstraints(elements, axis, direction, start, minDimensions
 				nonMovingAttachersConstraint = nonMovingAttachersBBox[DIRECTION_TO_TRBL[direction]] - (resizingShapeBBox[DIRECTION_TO_TRBL[direction]] - start);
 			}
 			if (direction === "n") {
-				minOrMax = Math.min(movingAttachersConstraint || Infinity, nonMovingAttachersConstraint || Infinity);
+				minOrMax = Math.min(movingAttachersConstraint || 1e400, nonMovingAttachersConstraint || 1e400);
 				spaceToolConstraints.bottom = max = isNumber$1(max) ? Math.min(max, minOrMax) : minOrMax;
 			} else if (direction === "w") {
-				minOrMax = Math.min(movingAttachersConstraint || Infinity, nonMovingAttachersConstraint || Infinity);
+				minOrMax = Math.min(movingAttachersConstraint || 1e400, nonMovingAttachersConstraint || 1e400);
 				spaceToolConstraints.right = max = isNumber$1(max) ? Math.min(max, minOrMax) : minOrMax;
 			} else if (direction === "s") {
-				minOrMax = Math.max(movingAttachersConstraint || -Infinity, nonMovingAttachersConstraint || -Infinity);
+				minOrMax = Math.max(movingAttachersConstraint || -1e400, nonMovingAttachersConstraint || -1e400);
 				spaceToolConstraints.top = min = isNumber$1(min) ? Math.max(min, minOrMax) : minOrMax;
 			} else if (direction === "e") {
-				minOrMax = Math.max(movingAttachersConstraint || -Infinity, nonMovingAttachersConstraint || -Infinity);
+				minOrMax = Math.max(movingAttachersConstraint || -1e400, nonMovingAttachersConstraint || -1e400);
 				spaceToolConstraints.left = min = isNumber$1(min) ? Math.max(min, minOrMax) : minOrMax;
 			}
 		}
@@ -5285,7 +5278,7 @@ function AttachSupport(injector, eventBus, canvas, rules, modeling) {
 		context.validatedShapes = removeAttached(validatedShapes);
 	});
 	movePreview && eventBus.on("shape.move.start", LOW_PRIORITY$3, function(e) {
-		var context = e.context, shapes = context.shapes, attachers = getAttachers(shapes);
+		var context = e.context, attachers = getAttachers(context.shapes);
 		forEach$3(attachers, function(attacher) {
 			movePreview.makeDraggable(context, attacher, true);
 			forEach$3(attacher.labels, function(label) {
@@ -5305,7 +5298,7 @@ function AttachSupport(injector, eventBus, canvas, rules, modeling) {
 		}
 	});
 	this.preExecuted("elements.move", HIGH_PRIORITY$5, function(e) {
-		var context = e.context, closure = context.closure, shapes = context.shapes, attachers = getAttachers(shapes);
+		var context = e.context, closure = context.closure, attachers = getAttachers(context.shapes);
 		forEach$3(attachers, function(attacher) {
 			closure.add(attacher, closure.topLevel[attacher.host.id]);
 		});
@@ -9896,8 +9889,8 @@ Tooltips.prototype._addTooltip = function(tooltip) {
 	this._updateTooltip(tooltip);
 };
 Tooltips.prototype._updateTooltip = function(tooltip) {
-	var position = tooltip.position, htmlContainer = tooltip.htmlContainer;
-	setPosition(htmlContainer, position.x, position.y);
+	var position = tooltip.position;
+	setPosition(tooltip.htmlContainer, position.x, position.y);
 };
 Tooltips.prototype._updateTooltipVisibilty = function(viewbox) {
 	forEach$3(this._tooltips, function(tooltip) {
@@ -11375,7 +11368,7 @@ function resolveBpmnModdleFactory(module) {
 }
 // ../../libs/bpmn-diff/src/moddle/service/loadBpmnModdle.ts
 async function loadBpmnModdle() {
-	return resolveBpmnModdleFactory(await __vitePreload(() => import("./callerFeature-Cmed8iHq.js").then((n) => n.G), __vite__mapDeps([0,1,2,3,4,5,6,7,8,9]), import.meta.url));
+	return resolveBpmnModdleFactory(await __vitePreload(() => import("./callerFeature-C9l203KY.js").then((n) => n.G), __vite__mapDeps([0,1,2,3,4,5,6,7,8]), import.meta.url));
 }
 // ../../libs/bpmn-layout/src/port.ts
 var LayoutEngineError = class extends Error {
@@ -11455,7 +11448,7 @@ var BpmnAutoLayoutEngine = class {
 	async computeLayout(xml) {
 		let laidOutXml;
 		let diagnostics;
-		const autoLayout = await __vitePreload(() => import("./dist-BVkllr6c.js"), __vite__mapDeps([10,0,1,2,3,4,5,6,7,8,9]), import.meta.url).catch((error) => {
+		const autoLayout = await __vitePreload(() => import("./dist-ZIQ_pH-B.js"), __vite__mapDeps([9,0,1,2,3,4,5,6,7,8]), import.meta.url).catch((error) => {
 			throw new LayoutEngineError(`Could not load the layout engine: ${messageOf(error)}`, error);
 		});
 		try {
@@ -15277,43 +15270,37 @@ KeyboardBindings$1.prototype.registerBindings = function(keyboard, editorActions
 		if (editorActions.isRegistered(action)) keyboard.addListener(fn);
 	}
 	addListener("undo", function(context) {
-		var event = context.keyEvent;
-		if (isUndo(event)) {
+		if (isUndo(context.keyEvent)) {
 			editorActions.trigger("undo");
 			return true;
 		}
 	});
 	addListener("redo", function(context) {
-		var event = context.keyEvent;
-		if (isRedo(event)) {
+		if (isRedo(context.keyEvent)) {
 			editorActions.trigger("redo");
 			return true;
 		}
 	});
 	addListener("copy", function(context) {
-		var event = context.keyEvent;
-		if (isCopy(event)) {
+		if (isCopy(context.keyEvent)) {
 			editorActions.trigger("copy");
 			return true;
 		}
 	});
 	addListener("paste", function(context) {
-		var event = context.keyEvent;
-		if (isPaste(event)) {
+		if (isPaste(context.keyEvent)) {
 			editorActions.trigger("paste");
 			return true;
 		}
 	});
 	addListener("duplicate", function(context) {
-		var event = context.keyEvent;
-		if (isDuplicate(event)) {
+		if (isDuplicate(context.keyEvent)) {
 			editorActions.trigger("duplicate");
 			return true;
 		}
 	});
 	addListener("cut", function(context) {
-		var event = context.keyEvent;
-		if (isCut(event)) {
+		if (isCut(context.keyEvent)) {
 			editorActions.trigger("cut");
 			return true;
 		}
@@ -15344,12 +15331,11 @@ KeyboardBindings$1.prototype.registerBindings = function(keyboard, editorActions
 		}
 	});
 	addListener("removeSelection", function(context) {
-		var event = context.keyEvent;
 		if (isKey$1([
 			"Backspace",
 			"Delete",
 			"Del"
-		], event)) {
+		], context.keyEvent)) {
 			editorActions.trigger("removeSelection");
 			return true;
 		}
@@ -16922,8 +16908,7 @@ function KeyboardBindings(eventBus, injector) {
 	}
 	eventBus.on("keyboard.init", function() {
 		keyboard.addListener(VERY_HIGH_PRIORITY, function(event) {
-			var keyEvent = event.keyEvent;
-			return handleKeyEvent(keyEvent);
+			return handleKeyEvent(event.keyEvent);
 		});
 	});
 	eventBus.on(TOGGLE_MODE_EVENT, function(context) {

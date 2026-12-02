@@ -1,10 +1,9 @@
-import { a as __toESM, r as __exportAll, t as __commonJSMin } from "./rolldown-runtime-DQp2zzRu.js";
-import { l as focusCanvasFromKeystroke, m as isUsableViewbox, p as isCanvasSized, u as fitCanvasToContent, v as _defineProperty } from "./editorLayout-BgVSzneL.js";
-import "./src-BMjhMR6_.js";
-import { $t as observeCanvasSize, A as selection_default, At as innerSVG, B as Diagram, Bt as clear$1, Ct as append, Dt as clear, Et as classes$1, Ft as Ids, Gt as query, H as transform, Ht as delegate, It as all, J as asBounds, Jt as Writer, Kt as remove, Lt as assign, Mt as BaseRenderer, O as overlays_default, Ot as clone, Pt as e, Q as getMid, Qt as installFitViewportButton, R as translate_default, Rt as attr$1, T as zoomscroll_default, Tt as attr, U as translate, Ut as event, V as rotate, W as getVisual, Y as asTRBL, Yt as Moddle, Zt as ThemeController, bt as componentsToPath, d as outline_default$1, en as DisposableStore, f as change_support_default, g as CommandInterceptor, jt as remove$1, k as IdGenerator, kt as create, mt as getBBox, nn as subscribe, p as keyboard_move_default, qt as Reader, rn as NoModelerError, rt as isLabel$3, tn as MutableDisposable, wt as appendTo, x as movecanvas_default, xt as createLine, yt as selfAndChildren, z as Text, zt as classes } from "./preact.module-BkzK_Y2e.js";
+import { a as __toESM, r as __exportAll, t as __commonJSMin } from "./rolldown-runtime-IU03mCrw.js";
+import { b as _defineProperty, l as focusCanvasFromKeystroke, m as isUsableViewbox, p as isCanvasSized, u as fitCanvasToContent } from "./editorLayout-CJBzAE-M.js";
 import { a as surfaceModeSupports, c as ENGINE_NAMESPACE, i as parseEditableMode, n as SURFACE_MODE_CHANGED, r as SURFACE_MODE_SERVICE, s as ENGINE_LABEL, u as detectEngine } from "../bpmn/main.js";
-import { C as isObject, D as map$1, P as some, S as isNumber, _ as init_dist, c as every, g as has, i as assign$1, k as omit, l as filter, n as escapeHTML, o as debounce, p as forEach, r as domify, t as escapeCSS, u as find, w as isString } from "./EscapeUtil-B1jzPlMc.js";
-import { i as isAny$1, n as getDi, r as is$1, t as getBusinessObject } from "./domain-CMW0tGk2.js";
+import { $t as observeCanvasSize, A as selection_default, At as innerSVG, B as Diagram, Bt as clear$1, Ct as append, Dt as clear, Et as classes$1, Ft as Ids, Gt as query, H as transform, Ht as delegate, It as all, J as asBounds, Jt as Writer, Kt as remove, Lt as assign, Mt as BaseRenderer, O as overlays_default, Ot as clone, Pt as e, Q as getMid, Qt as installFitViewportButton, R as translate_default, Rt as attr$1, T as zoomscroll_default, Tt as attr, U as translate, Ut as event, V as rotate, W as getVisual, Y as asTRBL, Yt as Moddle, Zt as ThemeController, bt as componentsToPath, d as outline_default$1, en as DisposableStore, f as change_support_default, g as CommandInterceptor, jt as remove$1, k as IdGenerator, kt as create, mt as getBBox, nn as subscribe, p as keyboard_move_default, qt as Reader, rn as NoModelerError, rt as isLabel$3, tn as MutableDisposable, wt as appendTo, x as movecanvas_default, xt as createLine, yt as selfAndChildren, z as Text, zt as classes } from "./preact.module-DP5l_C-O.js";
+import { C as isObject, D as map$1, P as some, S as isNumber, _ as init_dist, c as every, g as has, i as assign$1, k as omit, l as filter, n as escapeHTML, o as debounce, p as forEach, r as domify, t as escapeCSS, u as find, w as isString } from "./EscapeUtil-CIBlLsG4.js";
+import { i as isAny$1, n as getDi, r as is$1, t as getBusinessObject } from "./domain-Cbf77LyR.js";
 // ../../libs/modeler-browser/src/diagramLifetime.ts
 var AFTER_EVERY_MODULE = -1e3;
 var BEFORE_THE_CANVAS = 1500;
@@ -3951,6 +3950,7 @@ function getHeight(bounds, overrides = {}) {
 init_dist();
 var markerIds = new Ids();
 var ELEMENT_LABEL_DISTANCE = 10;
+var MESSAGE_FLOW_MARKER_HEIGHT = 14;
 var INNER_OUTER_DIST = 3;
 var PARTICIPANT_STROKE_WIDTH = 1.5;
 var TASK_BORDER_RADIUS = 10;
@@ -5116,14 +5116,16 @@ function BpmnRenderer(config, eventBus, styles, pathMap, canvas, textRenderer, p
 					messageAttrs.fill = stroke;
 					messageAttrs.stroke = fill;
 				}
-				var message = drawPath(parentGfx, markerPathData, messageAttrs);
-				var label = renderLabel(parentGfx, semantic.get("messageRef").get("name"), {
+				drawPath(parentGfx, markerPathData, messageAttrs);
+				var name = semantic.get("messageRef").get("name") || "";
+				var labelAttrs = {
 					align: "center-top",
 					fitBox: true,
 					style: { fill: stroke }
-				});
-				var messageBounds = message.getBBox(), labelBounds = label.getBBox();
-				var translateX = midPoint.x - labelBounds.width / 2, translateY = midPoint.y + messageBounds.height / 2 + ELEMENT_LABEL_DISTANCE;
+				};
+				var label = renderLabel(parentGfx, name, labelAttrs);
+				var labelWidth = textRenderer.getDimensions(name, labelAttrs).width;
+				var translateX = midPoint.x - labelWidth / 2, translateY = midPoint.y + MESSAGE_FLOW_MARKER_HEIGHT / 2 + ELEMENT_LABEL_DISTANCE;
 				transform(label, translateX, translateY, 0);
 			}
 			return path;
@@ -6030,8 +6032,7 @@ var root_elements_default = {
 // ../../node_modules/bpmn-js/lib/util/DrilldownUtil.js
 var planeSuffix = "_plane";
 function getShapeIdFromPlane(element) {
-	var id = element.id;
-	return removePlaneSuffix(id);
+	return removePlaneSuffix(element.id);
 }
 function getPlaneIdFromShape(element) {
 	var id = element.id;
@@ -6278,10 +6279,10 @@ function findRootDiagram(element) {
 }
 function getPlaneBounds(plane) {
 	var planeTrbl = {
-		top: Infinity,
-		right: -Infinity,
-		bottom: -Infinity,
-		left: Infinity
+		top: 1e400,
+		right: -1e400,
+		bottom: -1e400,
+		left: 1e400
 	};
 	plane.planeElement.forEach(function(element) {
 		if (!element.bounds) return;
@@ -9894,8 +9895,7 @@ EventBehaviors.prototype.get = function(element) {
 			const { element, scope } = context;
 			const link = getLinkDefinition(element);
 			const parentScope = scope.parent;
-			const parentElement = parentScope.element;
-			const linkTargets = getChildren(parentElement, this._elementRegistry).filter((element) => isLinkCatch(element) && getLinkDefinition(element).name === link.name);
+			const linkTargets = getChildren(parentScope.element, this._elementRegistry).filter((element) => isLinkCatch(element) && getLinkDefinition(element).name === link.name);
 			for (const linkTarget of linkTargets) this._simulator.signal({
 				element: linkTarget,
 				parentScope,
@@ -10526,6 +10526,7 @@ var animation_default = {
 };
 // ../../node_modules/bpmn-js-token-simulation/lib/features/colored-scopes/ColoredScopes.js
 var import_randomColor = __toESM(__commonJSMin(((exports, module, this$1) => {
+	var define;
 	(function(root, factory) {
 		if (typeof exports === "object") {
 			var randomColor = factory();
@@ -10872,10 +10873,7 @@ var import_randomColor = __toESM(__commonJSMin(((exports, module, this$1) => {
 				if (colorDictionary[colorHue]) {
 					var color = colorDictionary[colorHue];
 					if (color.hueRange) return color.hueRange;
-				} else if (colorHue.match(/^#?([0-9A-F]{3}|[0-9A-F]{6})$/i)) {
-					var hue = HexToHSB(colorHue)[0];
-					return getColorInfo(hue).hueRange;
-				}
+				} else if (colorHue.match(/^#?([0-9A-F]{3}|[0-9A-F]{6})$/i)) return getColorInfo(HexToHSB(colorHue)[0]).hueRange;
 			}
 			return [0, 360];
 		}

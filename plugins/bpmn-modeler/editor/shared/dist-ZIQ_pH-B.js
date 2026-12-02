@@ -1,5 +1,5 @@
-import { W as SimpleBpmnModdle } from "./callerFeature-Cmed8iHq.js";
-import { A as pick, D as map, _ as init_dist, i as assign } from "./EscapeUtil-B1jzPlMc.js";
+import { W as SimpleBpmnModdle } from "./callerFeature-C9l203KY.js";
+import { A as pick, D as map, _ as init_dist, i as assign } from "./EscapeUtil-CIBlLsG4.js";
 // ../../node_modules/bpmn-auto-layout/dist/index.js
 init_dist();
 var DiFactory = class {
@@ -644,7 +644,7 @@ function shortestFlowPath(start, target, outgoing, edgeOrder, blocked) {
 	return [];
 }
 function indexOfNode(node, records) {
-	return records.find((record) => record.element === node)?.index ?? Infinity;
+	return records.find((record) => record.element === node)?.index ?? 1e400;
 }
 function createCompactRankWeights(regions) {
 	const weights = new Map();
@@ -1742,7 +1742,7 @@ function visibilityRoute(start, end, shapes, sourceElement, targetElement, route
 	const startIndex = points.push(start) - 1;
 	const endIndex = points.push(end) - 1;
 	const { pointsByX, pointsByY } = indexVisibilityPoints(points);
-	const distance = Array(points.length).fill(Infinity);
+	const distance = Array(points.length).fill(1e400);
 	const previous = Array(points.length).fill(-1);
 	const pending = new Set(points.map((_, index) => index));
 	const queue = [];
@@ -1763,8 +1763,8 @@ function visibilityRoute(start, end, shapes, sourceElement, targetElement, route
 		let verticalIndex = 0;
 		let horizontalIndex = 0;
 		while (verticalIndex < vertical.length || horizontalIndex < horizontal.length) {
-			const verticalNext = vertical[verticalIndex] ?? Infinity;
-			const horizontalNext = horizontal[horizontalIndex] ?? Infinity;
+			const verticalNext = vertical[verticalIndex] ?? 1e400;
+			const horizontalNext = horizontal[horizontalIndex] ?? 1e400;
 			const next = Math.min(verticalNext, horizontalNext);
 			if (verticalNext === next) verticalIndex++;
 			if (horizontalNext === next) horizontalIndex++;
@@ -1781,7 +1781,7 @@ function visibilityRoute(start, end, shapes, sourceElement, targetElement, route
 			}
 		}
 	}
-	if (distance[endIndex] === Infinity) return null;
+	if (distance[endIndex] === 1e400) return null;
 	const route = [];
 	for (let current = endIndex; current !== -1; current = previous[current]) route.unshift(points[current]);
 	return cleanPoints(route);
@@ -2233,7 +2233,7 @@ function ownerBalancedRouteLength(routedReferences) {
 function artifactCongestionPenalty(rect, obstacles) {
 	const nearestDistance = obstacles.reduce((nearest, obstacle) => {
 		return Math.min(nearest, rectangleDistance(rect, obstacle));
-	}, Infinity);
+	}, 1e400);
 	return Math.max(0, 40 - nearestDistance);
 }
 function rectangleDistance(a, b) {

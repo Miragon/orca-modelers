@@ -1,9 +1,9 @@
-import { A as u, D as usePrevious, E as isEdited$9, F as x, M as d, N as h, O as $, P as q, S as isEdited$3, a as FeelLanguageContext, b as isEdited, c as Header, f as PropertiesPanel, g as TextfieldEntry, h as TextAreaEntry, j as T, p as SelectEntry, s as Group, t as CheckboxEntry, v as index, x as isEdited$1 } from "./index.esm-wDi0KdHD.js";
-import { B as without, F as sortBy, _ as init_dist, j as reduce, p as forEach, r as domify, u as find, v as isArray } from "./EscapeUtil-B1jzPlMc.js";
-import { i as isAny, r as is, t as getBusinessObject } from "./domain-CMW0tGk2.js";
-import { Ft as Ids, Gt as query, Ut as event, b as isUndo, c as X, i as R, ut as add, y as isRedo } from "./preact.module-BkzK_Y2e.js";
-import { B as isExpanded, H as isInterrupting, j as getLabel, z as isEventSubProcess } from "./callerFeature-Cmed8iHq.js";
-import { t as FlushableDebounceInputModule } from "./flushableDebounceInput-Ddyzo7KR.js";
+import { A as u, D as usePrevious, E as isEdited$9, F as x, M as d, N as h, O as $, P as q, S as isEdited$3, a as FeelLanguageContext, b as isEdited, c as Header, f as PropertiesPanel, g as TextfieldEntry, h as TextAreaEntry, j as T, p as SelectEntry, s as Group, t as CheckboxEntry, v as index, x as isEdited$1 } from "./index.esm-Dq9ls9oT.js";
+import { B as without, F as sortBy, _ as init_dist, j as reduce, p as forEach, r as domify, u as find, v as isArray } from "./EscapeUtil-CIBlLsG4.js";
+import { i as isAny, r as is, t as getBusinessObject } from "./domain-Cbf77LyR.js";
+import { Ft as Ids, Gt as query, Ut as event, b as isUndo, c as X, i as R, ut as add, y as isRedo } from "./preact.module-DP5l_C-O.js";
+import { B as isExpanded, H as isInterrupting, j as getLabel, z as isEventSubProcess } from "./callerFeature-C9l203KY.js";
+import { t as FlushableDebounceInputModule } from "./flushableDebounceInput-cRNPRBLS.js";
 // ../../libs/properties-panel/src/provider/utils/EntryIdUtil.ts
 init_dist();
 function getBpmnEntryId(element, path) {
@@ -1181,8 +1181,7 @@ function Name(props) {
 	return TextAreaEntry(options);
 }
 function initializeCategory(businessObject, rootElement, bpmnFactory) {
-	const definitions = getBusinessObject(rootElement).$parent;
-	businessObject.categoryValueRef = createCategoryValue(definitions, bpmnFactory);
+	businessObject.categoryValueRef = createCategoryValue(getBusinessObject(rootElement).$parent, bpmnFactory);
 }
 function createCategoryValue(definitions, bpmnFactory) {
 	const categoryValue = bpmnFactory.create("bpmn:CategoryValue");
@@ -2604,8 +2603,7 @@ function BpmnPropertiesPanel(props) {
 	}, []);
 	h(() => {
 		const onElementsChanged = (e) => {
-			const elements = e.elements;
-			const updatedElement = findElement(elements, selectedElement);
+			const updatedElement = findElement(e.elements, selectedElement);
 			if (updatedElement && elementExists(updatedElement, elementRegistry)) _update(updatedElement);
 		};
 		eventBus.on("elements.changed", onElementsChanged);
