@@ -1,8 +1,13 @@
 # Miragon plugins for Orca
 
-[![Orca: plugin directory](https://img.shields.io/badge/Orca-plugin_directory-2563EB)](https://www.onorca.dev/plugins/miragon/orca-plugins)
+[![Orca: plugin directory](https://img.shields.io/badge/Orca-plugin_directory-2563EB)](https://www.onorca.dev/plugins/miragon/orca-modelers)
 [![Validate](https://github.com/Miragon/orca-plugins/actions/workflows/validate.yml/badge.svg)](https://github.com/Miragon/orca-plugins/actions/workflows/validate.yml)
 [![License: MIT](https://img.shields.io/github/license/Miragon/orca-plugins)](LICENSE)
+
+> [!NOTE]
+> This repository will be renamed to `Miragon/orca-plugins` once Orca's plugin directory confirms
+> the move ([stablyai/orca-community-plugins#7](https://github.com/stablyai/orca-community-plugins/issues/7)).
+> Until then it keeps its old name, so new releases keep reaching the directory.
 
 ![The modelers in Orca, one after another: a BPMN process with its properties panel, a DMN decision table with a simulation, an Event Storming board, a Wardley map, a team topology, a context map and a value chain](docs/assets/modelers.gif)
 
@@ -21,16 +26,16 @@ diagrams instead of text you have to picture in your head. All are early version
 
 ## The modelers
 
-| Modeler                                                                                                                                                                | Opens              | Get it                                                                                            |
-| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------ | ------------------------------------------------------------------------------------------------- |
-| [Event Storming](https://github.com/Miragon/modeler-suite/tree/main/modelers/event-storming/apps/orca#readme)                                                          | `.storm`           | [Open in Orca](https://www.onorca.dev/plugins/miragon/orca-plugins/event-storming-modeler)        |
-| [Wardley Maps](https://github.com/Miragon/modeler-suite/tree/main/modelers/wardley-maps/apps/orca#readme)                                                              | `.wmap`, `.owm`    | [Open in Orca](https://www.onorca.dev/plugins/miragon/orca-plugins/wardley-maps-modeler)          |
-| [Team Topologies](https://github.com/Miragon/modeler-suite/tree/main/modelers/team-topologies/apps/orca#readme)                                                        | `.tt`, `.ttm.json` | [Open in Orca](https://www.onorca.dev/plugins/miragon/orca-plugins/team-topologies-modeler)       |
-| [Context Maps](https://github.com/Miragon/modeler-suite/tree/main/modelers/context-maps/apps/orca#readme)                                                              | `.cm`, `.cm.json`  | [Open in Orca](https://www.onorca.dev/plugins/miragon/orca-plugins/context-maps-modeler)          |
-| [Value Chain](https://github.com/Miragon/modeler-suite/tree/main/modelers/value-chain/apps/orca#readme)                                                                | `.vc`, `.vc.json`  | [Open in Orca](https://www.onorca.dev/plugins/miragon/orca-plugins/value-chain-modeler)           |
-| [Business Model Canvas](https://github.com/Miragon/modeler-suite/tree/main/modelers/business-model-canvas/apps/orca#readme)                                            | `.bmc`             | [Open in Orca](https://www.onorca.dev/plugins/miragon/orca-plugins/business-model-canvas-modeler) |
-| [BPMN & DMN](https://miragon.github.io/bpmn-modeler/orca/getting-started), experimental ([limits](https://miragon.github.io/bpmn-modeler/orca/getting-started#limits)) | `.bpmn`, `.dmn`    | [Open in Orca](https://www.onorca.dev/plugins/miragon/orca-plugins/bpmn-modeler)                  |
-| [C4](https://miragon.github.io/modeler-suite/modelers/c4)                                                                                                              | `.c4`, `.dsl`      | Not in Orca yet                                                                                   |
+| Modeler                                                                                                                                                                | Opens              | Get it                                                                                             |
+| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------ | -------------------------------------------------------------------------------------------------- |
+| [Event Storming](https://github.com/Miragon/modeler-suite/tree/main/modelers/event-storming/apps/orca#readme)                                                          | `.storm`           | [Open in Orca](https://www.onorca.dev/plugins/miragon/orca-modelers/event-storming-modeler)        |
+| [Wardley Maps](https://github.com/Miragon/modeler-suite/tree/main/modelers/wardley-maps/apps/orca#readme)                                                              | `.wmap`, `.owm`    | [Open in Orca](https://www.onorca.dev/plugins/miragon/orca-modelers/wardley-maps-modeler)          |
+| [Team Topologies](https://github.com/Miragon/modeler-suite/tree/main/modelers/team-topologies/apps/orca#readme)                                                        | `.tt`, `.ttm.json` | [Open in Orca](https://www.onorca.dev/plugins/miragon/orca-modelers/team-topologies-modeler)       |
+| [Context Maps](https://github.com/Miragon/modeler-suite/tree/main/modelers/context-maps/apps/orca#readme)                                                              | `.cm`, `.cm.json`  | [Open in Orca](https://www.onorca.dev/plugins/miragon/orca-modelers/context-maps-modeler)          |
+| [Value Chain](https://github.com/Miragon/modeler-suite/tree/main/modelers/value-chain/apps/orca#readme)                                                                | `.vc`, `.vc.json`  | [Open in Orca](https://www.onorca.dev/plugins/miragon/orca-modelers/value-chain-modeler)           |
+| [Business Model Canvas](https://github.com/Miragon/modeler-suite/tree/main/modelers/business-model-canvas/apps/orca#readme)                                            | `.bmc`             | [Open in Orca](https://www.onorca.dev/plugins/miragon/orca-modelers/business-model-canvas-modeler) |
+| [BPMN & DMN](https://miragon.github.io/bpmn-modeler/orca/getting-started), experimental ([limits](https://miragon.github.io/bpmn-modeler/orca/getting-started#limits)) | `.bpmn`, `.dmn`    | [Open in Orca](https://www.onorca.dev/plugins/miragon/orca-modelers/bpmn-modeler)                  |
+| [C4](https://miragon.github.io/modeler-suite/modelers/c4)                                                                                                              | `.c4`, `.dsl`      | Not in Orca yet                                                                                    |
 
 ## Install
 
