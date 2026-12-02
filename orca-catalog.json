@@ -3385,6 +3385,102 @@
       ],
       "releases": [
         {
+          "version": "0.8.1",
+          "commit": "f5c95e76718ef2bfb9b929310c6571c267d5f681",
+          "contentHash": "a6cc58a9eeda61523d11ffc33a6e25a295abe4679af72c10070111b7b33fcf99",
+          "execution": "sandboxed-ui",
+          "minimumOrca": "1.4.248",
+          "name": "BPMN & DMN Modeler (Experimental)",
+          "contributes": [
+            {
+              "kind": "customEditors",
+              "name": "BPMN Modeler",
+              "detail": ".bpmn"
+            },
+            {
+              "kind": "customEditors",
+              "name": "DMN Modeler",
+              "detail": ".dmn"
+            },
+            {
+              "kind": "newFiles",
+              "name": "New BPMN process from example",
+              "detail": ".bpmn"
+            },
+            {
+              "kind": "newFiles",
+              "name": "New DMN decision from example",
+              "detail": ".dmn"
+            }
+          ],
+          "fileTypes": [
+            "bpmn",
+            "dmn"
+          ],
+          "editorFileTypes": [
+            "bpmn",
+            "dmn"
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/miragon.bpmn-modeler/c0730da4918a86a7.png",
+              "alt": "BPMN & DMN Modeler (Experimental)",
+              "sha256": "c0730da4918a86a7354f01668bc0cf4d98086c86abd027f618490000f760cbf4",
+              "width": 256,
+              "height": 256
+            },
+            "cover": {
+              "path": "assets/miragon.bpmn-modeler/e6a465851f8f8442.webp",
+              "alt": "Miragon Modeler for BPMN, experimental: processes and decisions from plain .bpmn and .dmn files, edited by you and your agents.",
+              "sha256": "e6a465851f8f8442eeedf0f98397b1290e25dc90b7a70838487922520aa6171e",
+              "width": 1600,
+              "height": 1000
+            },
+            "screenshots": [
+              {
+                "path": "assets/miragon.bpmn-modeler/e6a465851f8f8442.webp",
+                "alt": "Miragon Modeler for BPMN, experimental: processes and decisions from plain .bpmn and .dmn files, edited by you and your agents.",
+                "sha256": "e6a465851f8f8442eeedf0f98397b1290e25dc90b7a70838487922520aa6171e",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/miragon.bpmn-modeler/42f683f0c28339bf.webp",
+                "alt": "Orca with order-fulfilment.bpmn open, the user task Pack order selected and its implementation, assignment and form groups in the properties panel",
+                "sha256": "42f683f0c28339bf1c8019788310f25ff408265abe1dfe219dbc8ec6acfc1be6",
+                "width": 1919,
+                "height": 1199
+              },
+              {
+                "path": "assets/miragon.bpmn-modeler/e4ecda4c2ea8e3c9.webp",
+                "alt": "The order fulfilment process in token simulation, a token waiting after Pack order and the log listing In stock? and Pack order",
+                "sha256": "e4ecda4c2ea8e3c9a5470cecca79db27aaca4d5474e31a1b7de97f34f0f3914c",
+                "width": 1919,
+                "height": 1199
+              },
+              {
+                "path": "assets/miragon.bpmn-modeler/4998ddcfb9b3e37f.webp",
+                "alt": "return-handling.bpmn with red error markers on a service task without a job type and on two flows without a condition, and 3 Errors at the bottom",
+                "sha256": "4998ddcfb9b3e37fd395511151923a2ec59f70bce429c40aad804be46d32fcdf",
+                "width": 1919,
+                "height": 1199
+              },
+              {
+                "path": "assets/miragon.bpmn-modeler/d666e2db85acb3ab.webp",
+                "alt": "The Choose carrier decision table from shipping.dmn, simulated for a 3 kg express parcel without a country: rule 8 matches, UPS Express for 39",
+                "sha256": "d666e2db85acb3ab2c6b2c4548ac54e609f07a7b9c370ea84f968ecac99a13d7",
+                "width": 1919,
+                "height": 1199
+              }
+            ]
+          },
+          "license": "Apache-2.0",
+          "repository": "https://github.com/Miragon/bpmn-modeler",
+          "homepage": "https://miragon.github.io/bpmn-modeler/",
+          "updatedAt": "2026-12-02",
+          "changelog": "\n\n### 🐞 Bug Fixes\n\n* **dmn-modeler:** bump dmn-js-simulation to 0.5.2 for multi-value string cells ([#2919](https://github.com/Miragon/bpmn-modeler/issues/2919)) [sync f4dead0] ([50f1abb](https://github.com/Miragon/bpmn-modeler/commit/50f1abb00fd62b214196b6bb65f0cfada7c1172f))"
+        },
+        {
           "version": "0.8.0",
           "commit": "2f763c318b2a9746482beddf28f623cc4e391c4f",
           "contentHash": "7041e6d12a4b767144cf6c7e988d9059f093f1ac998b0777c98f0f0e23e9abac",
