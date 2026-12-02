@@ -45,7 +45,7 @@ under **Plugins**.
 - **Orca's plugin directory:** click **Open in Orca** in the table above, or search for **Miragon**
   in the plugin settings.
 - **This catalog**, for every release before the directory lists it: add
-  `https://github.com/miragon/orca-plugins.git` with ref `main` as a catalog source, through the
+  `https://github.com/miragon/orca-modelers.git` with ref `main` as a catalog source, through the
   **⋯** menu of the plugin settings.
 
 ## Get started
