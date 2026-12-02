@@ -319,5 +319,3 @@ var DIFF_CATEGORY_LABELS = {
 };
 [...Object.values(DIFF_LEGEND_TEXTS), ...Object.values(DIFF_SIDE_TEXTS)];
 export { asyncDebounce as i, DIFF_CATEGORY_LABELS as n, createFlushableDebounceInput as r, DIFF_CATEGORIES as t };
-
-//# sourceMappingURL=src-BMjhMR6_.js.map

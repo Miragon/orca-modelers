@@ -1,10 +1,10 @@
 import { a as __toESM, t as __commonJSMin } from "../shared/rolldown-runtime-DQp2zzRu.js";
-import { _ as i18n, a as openOrcaSession, d as isBlankDocument, g as TranslateModule, h as extras, i as followOrcaTheme, n as syncDocument, o as orcaLanguage, r as currentOrcaTheme, s as applyPageThemeScope, t as mountEditorLayout, u as fitCanvasToContent, v as _defineProperty$3 } from "../shared/editorLayout-CIvAyzRC.js";
+import { _ as i18n, a as openOrcaSession, d as isBlankDocument, g as TranslateModule, h as extras, i as followOrcaTheme, n as syncDocument, o as orcaLanguage, r as currentOrcaTheme, s as applyPageThemeScope, t as mountEditorLayout, u as fitCanvasToContent, v as _defineProperty$3 } from "../shared/editorLayout-BgVSzneL.js";
 import { r as createFlushableDebounceInput } from "../shared/src-BMjhMR6_.js";
-import { A as pick, C as isObject$1, D as map, E as keys, F as sortBy, I as throttle, P as some, S as isNumber$4, _ as init_dist, b as isFunction$2, c as every, d as findIndex, g as has$1, h as groupBy, i as assign, j as reduce, l as filter$1, o as debounce, p as forEach, r as domify, u as find, v as isArray$4, w as isString$3, x as isNil$1, y as isDefined } from "../shared/EscapeUtil-B1jzPlMc.js";
-import { $ as Diagram, $t as closest, A as isCmd$5, Bt as clear, C as outline_default$1, Ct as add$1, D as KeyboardBindings$1, E as keyboard_default$4, G as hasPrimaryModifier, Gt as BaseRenderer, Ht as create$1, It as append, Jt as all, Kt as e, M as isRedo, N as isUndo, O as context_pad_default$1, P as movecanvas_default, Pt as createLine, Q as Text, R as zoomscroll_default, Rt as attr, T as keyboard_move_default, Tt as remove$2, U as selection_default$1, Ut as innerSVG, V as overlays_default, Vt as clone, Xt as attr$1, Z as translate_default, Zt as classes, a as T, an as Reader, b as X, cn as EventBus, ct as asTRBL, d as x, dn as observeCanvasSize, dt as getMid, en as delegate, fn as DisposableStore, ft as getOrientation, g as R, hn as NoModelerError, in as remove$1, it as ElementFactory$3, k as CommandInterceptor, l as h, ln as ThemeController, nn as matches$1, nt as translate, on as Writer, ot as Refs, pn as MutableDisposable, q as isPrimaryButton, qt as Ids, rn as query, s as d, sn as Moddle, t as u, tn as event, u as q, un as installFitViewportButton, w as change_support_default, x as k } from "../shared/jsxRuntime.module-BqOdqqmT.js";
-import { A as editor_actions_default$5, D as keyboard_move_selection_default, E as CommandStack, F as popup_menu_default$1, J as create_default, M as distribute_elements_default$1, N as connection_preview_default, O as grid_snapping_default, P as replace_default$1, T as command_default, X as connect_default, Z as bendpoints_default, _ as Modeling$5, _t as align_elements_default, c as hand_tool_default, ct as dragging_default, dt as rules_default$3, f as palette_default$1, ft as AutoResize, g as BaseLayouter, gt as getConnectedDistance, h as CroppingConnectionDocking, ht as generateGetNextPosition, i as resize_default, j as EditorActions$3, l as lasso_tool_default, lt as AutoResizeProvider, m as move_default, mt as findFreePosition, n as snapping_default$1, p as OrderingProvider, pt as auto_place_default$1, st as auto_scroll_default, t as clipboard_default, ut as RuleProvider, vt as search_pad_default, w as lib_default$1 } from "../shared/clipboard-CB2-G70S.js";
-import { C as TextfieldEntry, D as index$1$1, E as index, O as isEdited, S as TextAreaEntry, U as FeelEditor$3, X as EditorView, b as SelectEntry, f as Group, k as isEdited$1, y as PropertiesPanel } from "../shared/index.esm-SjnojCF6.js";
+import { A as pick, C as isObject$1, D as map, E as keys, F as sortBy, I as throttle, P as some, S as isNumber$4, _ as init_dist, b as isFunction$2, c as every, d as findIndex, g as has$1, h as groupBy, i as assign, j as reduce, l as filter$1, o as debounce, p as forEach, r as domify, u as find, v as isArray$3, w as isString$3, x as isNil$1, y as isDefined } from "../shared/EscapeUtil-B1jzPlMc.js";
+import { $ as getOrientation, $t as observeCanvasSize, A as selection_default$1, At as innerSVG, B as Diagram, Ct as append, Dt as clear, Ft as Ids, G as ElementFactory$3, Gt as query, Ht as delegate, It as all, Jt as Writer, Kt as remove$1, M as hasPrimaryModifier, Mt as BaseRenderer, Nt as Injector$1, O as overlays_default, Ot as clone, P as isPrimaryButton, Pt as e, Q as getMid, Qt as installFitViewportButton, R as translate_default, Rt as attr$1, T as zoomscroll_default, Tt as attr, U as translate, Ut as event, Vt as closest, Wt as matches$1, Xt as EventBus, Y as asTRBL, Yt as Moddle, Zt as ThemeController, _ as isCmd$5, b as isUndo, c as X, d as outline_default$1, en as DisposableStore, f as change_support_default, ft as remove$2, g as CommandInterceptor, h as KeyboardBindings$1, i as R, kt as create$1, l as k, m as keyboard_default$4, p as keyboard_move_default, q as Refs, qt as Reader, rn as NoModelerError, tn as MutableDisposable, ut as add$1, x as movecanvas_default, xt as createLine, y as isRedo, z as Text, zt as classes } from "../shared/preact.module-BkzK_Y2e.js";
+import { A as editor_actions_default$5, D as keyboard_move_selection_default, E as CommandStack, F as popup_menu_default$1, J as create_default, M as distribute_elements_default$1, N as connection_preview_default, O as grid_snapping_default, P as replace_default$1, Q as bendpoints_default, T as command_default, X as connect_default, Z as context_pad_default$1, _ as Modeling$5, _t as getConnectedDistance, c as hand_tool_default, ct as auto_scroll_default, dt as RuleProvider, f as palette_default$1, ft as rules_default$3, g as BaseLayouter, gt as generateGetNextPosition, h as CroppingConnectionDocking, ht as findFreePosition, i as resize_default, j as EditorActions$3, l as lasso_tool_default, lt as dragging_default, m as move_default, mt as auto_place_default$1, n as snapping_default$1, p as OrderingProvider, pt as AutoResize, t as clipboard_default, ut as AutoResizeProvider, vt as align_elements_default, w as lib_default$1, yt as search_pad_default } from "../shared/clipboard-DbZmZsjX.js";
+import { A as u, F as x, I as FeelEditor$3, M as d, N as h, P as q, U as EditorView, b as isEdited, f as PropertiesPanel, g as TextfieldEntry, h as TextAreaEntry, j as T, p as SelectEntry, s as Group, v as index, x as isEdited$1, y as index$1$1 } from "../shared/index.esm-wDi0KdHD.js";
 // ../../libs/modeler-types/src/documents/domain/emptyDmn.ts
 var EMPTY_DMN_DIAGRAM = `<?xml version="1.0" encoding="UTF-8"?>
 <definitions xmlns="https://www.omg.org/spec/DMN/20191111/MODEL/" xmlns:dmndi="https://www.omg.org/spec/DMN/20191111/DMNDI/" xmlns:dc="http://www.omg.org/spec/DMN/20180521/DC/" id="Definitions_1y42u6n" name="DRD" namespace="http://camunda.org/schema/1.0/dmn" xmlns:modeler="http://camunda.org/schema/modeler/1.0" exporter="Camunda Modeler" exporterVersion="5.8.0" modeler:executionPlatform="Camunda Platform" modeler:executionPlatformVersion="7.18.0">
@@ -2002,7 +2002,7 @@ function importDRD(drd, definitions, done) {
 // ../../node_modules/inferno/dist/index.esm.js
 var NO_OP = "$NO_OP";
 var ERROR_MSG = "a runtime error occured! Use Inferno in development environment to find the error.";
-var isArray$3 = Array.isArray;
+var isArray$2 = Array.isArray;
 function isStringOrNumber(o) {
 	var type = typeof o;
 	return type === "string" || type === "number";
@@ -2133,7 +2133,7 @@ function _normalizeVNodes(nodes, result, index, currentKey) {
 		var n = nodes[index];
 		if (!isInvalid$1(n)) {
 			var newKey = currentKey + keyPrefix + index;
-			if (isArray$3(n)) _normalizeVNodes(n, result, 0, newKey);
+			if (isArray$2(n)) _normalizeVNodes(n, result, 0, newKey);
 			else {
 				if (isStringOrNumber(n)) n = createTextVNode(n, newKey);
 				else {
@@ -2165,7 +2165,7 @@ function normalizeChildren(vNode, children) {
 	} else if (isNumber$3(children)) {
 		newChildFlags = 2;
 		newChildren = createTextVNode(children + "");
-	} else if (isArray$3(children)) {
+	} else if (isArray$2(children)) {
 		var len = children.length;
 		if (len === 0) {
 			newChildren = null;
@@ -2175,7 +2175,7 @@ function normalizeChildren(vNode, children) {
 			newChildFlags = 8;
 			for (var i = 0; i < len; i++) {
 				var n = children[i];
-				if (isInvalid$1(n) || isArray$3(n)) {
+				if (isInvalid$1(n) || isArray$2(n)) {
 					newChildren = newChildren || children.slice(0, i);
 					_normalizeVNodes(children, newChildren, i, "");
 					break;
@@ -2406,7 +2406,7 @@ function updateChildOption(vNode, value) {
 	var props = vNode.props || EMPTY_OBJ;
 	var dom = vNode.dom;
 	dom.value = props.value;
-	if (isArray$3(value) && value.indexOf(props.value) !== -1 || props.value === value) dom.selected = true;
+	if (isArray$2(value) && value.indexOf(props.value) !== -1 || props.value === value) dom.selected = true;
 	else if (!isNullOrUndef$1(value) || !isNullOrUndef$1(props.selected)) dom.selected = props.selected || false;
 }
 var onSelectChange = createWrappedFunction("onChange", applyValueSelect);
@@ -4573,11 +4573,6 @@ ElementFactory$2.prototype.createDrdElement = function(elementType, attrs) {
 				dividerLine.$parent = businessObject.di;
 				businessObject.di.decisionServiceDividerLine = dividerLine;
 				if (!businessObject.name) businessObject.name = "New Decision Service";
-				if (!businessObject.variable) {
-					var variable = drdFactory.create("dmn:InformationItem", { name: businessObject.name });
-					businessObject.variable = variable;
-					variable.$parent = businessObject;
-				}
 			}
 		}
 	}
@@ -4762,7 +4757,7 @@ function canCreate(shape, target) {
 	return false;
 }
 function canMove(elements, target) {
-	if (!isArray$4(elements)) elements = [elements];
+	if (!isArray$3(elements)) elements = [elements];
 	if (!target) return true;
 	if (every(elements, function(element) {
 		return isAny$1(element, [
@@ -5150,7 +5145,7 @@ ContextPadProvider.prototype.getContextPadEntries = function(element) {
 		} }
 	} });
 	var deleteAllowed = rules.allowed("elements.delete", { elements: [element] });
-	if (isArray$4(deleteAllowed)) deleteAllowed = deleteAllowed[0] === element;
+	if (isArray$3(deleteAllowed)) deleteAllowed = deleteAllowed[0] === element;
 	if (deleteAllowed) assign(actions, { "delete": {
 		group: "edit",
 		className: "dmn-icon-trash",
@@ -5172,7 +5167,7 @@ ContextPadProvider.prototype.getMultiElementContextPadEntries = function(element
 };
 ContextPadProvider.prototype._isDeleteAllowed = function(elements) {
 	var allowedOrAllowedElements = this._rules.allowed("elements.delete", { elements });
-	if (isArray$4(allowedOrAllowedElements)) return every(elements, (el) => allowedOrAllowedElements.includes(el));
+	if (isArray$3(allowedOrAllowedElements)) return every(elements, (el) => allowedOrAllowedElements.includes(el));
 	return allowedOrAllowedElements;
 };
 // ../../node_modules/dmn-js-drd/lib/features/context-pad/index.js
@@ -6088,7 +6083,7 @@ function CreateShapeBehavior(drdFactory, injector) {
 		var shape = context.shape, hints = context.hints || {}, businessObject = shape.businessObject;
 		if (hints.createElementsBehavior === false) return;
 		if (businessObject.variable) return;
-		if (!(is$2(shape, "dmn:Decision") || is$2(shape, "dmn:InputData"))) return;
+		if (!(is$2(shape, "dmn:Decision") || is$2(shape, "dmn:InputData") || is$2(shape, "dmn:BusinessKnowledgeModel") || is$2(shape, "dmn:DecisionService"))) return;
 		var variable = drdFactory.create("dmn:InformationItem", {
 			name: businessObject.name,
 			typeRef: "Any"
@@ -7871,37 +7866,37 @@ var DmnVariableResolverModule = {
 	variableResolver: ["type", VariableResolver]
 };
 // ../../node_modules/table-js/node_modules/didi/dist/index.js
-var CLASS_PATTERN$1 = /^class[ {]/;
-function isClass$1(fn) {
-	return CLASS_PATTERN$1.test(fn.toString());
+var CLASS_PATTERN = /^class[ {]/;
+function isClass(fn) {
+	return CLASS_PATTERN.test(fn.toString());
 }
-function isArray$2(obj) {
+function isArray$1(obj) {
 	return Array.isArray(obj);
 }
-function hasOwnProp$1(obj, prop) {
+function hasOwnProp(obj, prop) {
 	return Object.prototype.hasOwnProperty.call(obj, prop);
 }
-function annotate$1(...args) {
-	if (args.length === 1 && isArray$2(args[0])) args = args[0];
+function annotate(...args) {
+	if (args.length === 1 && isArray$1(args[0])) args = args[0];
 	args = [...args];
 	const fn = args.pop();
 	fn.$inject = args;
 	return fn;
 }
-var CONSTRUCTOR_ARGS$1 = /constructor\s*[^(]*\(\s*([^)]*)\)/m;
-var FN_ARGS$1 = /^(?:async\s+)?(?:function\s*[^(]*)?(?:\(\s*([^)]*)\)|(\w+))/m;
-var FN_ARG$1 = /\/\*([^*]*)\*\//m;
-function parseAnnotations$1(fn) {
+var CONSTRUCTOR_ARGS = /constructor\s*[^(]*\(\s*([^)]*)\)/m;
+var FN_ARGS = /^(?:async\s+)?(?:function\s*[^(]*)?(?:\(\s*([^)]*)\)|(\w+))/m;
+var FN_ARG = /\/\*([^*]*)\*\//m;
+function parseAnnotations(fn) {
 	if (typeof fn !== "function") throw new Error(`Cannot annotate "${fn}". Expected a function!`);
-	const match = fn.toString().match(isClass$1(fn) ? CONSTRUCTOR_ARGS$1 : FN_ARGS$1);
+	const match = fn.toString().match(isClass(fn) ? CONSTRUCTOR_ARGS : FN_ARGS);
 	if (!match) return [];
 	const args = match[1] || match[2];
 	return args && args.split(",").map((arg) => {
-		const argMatch = arg.match(FN_ARG$1);
+		const argMatch = arg.match(FN_ARG);
 		return (argMatch && argMatch[1] || arg).trim();
 	}) || [];
 }
-function Injector$1(modules, _parent) {
+function Injector(modules, _parent) {
 	const parent = _parent || { get: function(name, strict) {
 		currentlyResolving.push(name);
 		if (strict === false) return null;
@@ -7923,8 +7918,8 @@ function Injector$1(modules, _parent) {
 			while (parts.length) pivot = pivot[parts.shift()];
 			return pivot;
 		}
-		if (hasOwnProp$1(instances, name)) return instances[name];
-		if (hasOwnProp$1(providers, name)) {
+		if (hasOwnProp(instances, name)) return instances[name];
+		if (hasOwnProp(providers, name)) {
 			if (currentlyResolving.indexOf(name) !== -1) {
 				currentlyResolving.push(name);
 				throw error("Cannot resolve circular dependency!");
@@ -7939,11 +7934,11 @@ function Injector$1(modules, _parent) {
 	function fnDef(fn, locals) {
 		if (typeof locals === "undefined") locals = {};
 		if (typeof fn !== "function") {
-			if (isArray$2(fn)) fn = annotate$1(fn.slice());
+			if (isArray$1(fn)) fn = annotate(fn.slice());
 			else throw error(`Cannot invoke "${fn}". Expected a function!`);
 		}
-		const dependencies = (fn.$inject || parseAnnotations$1(fn)).map((dep) => {
-			if (hasOwnProp$1(locals, dep)) return locals[dep];
+		const dependencies = (fn.$inject || parseAnnotations(fn)).map((dep) => {
+			if (hasOwnProp(locals, dep)) return locals[dep];
 			else return get(dep);
 		});
 		return {
@@ -7960,7 +7955,7 @@ function Injector$1(modules, _parent) {
 		return fn.apply(context, dependencies);
 	}
 	function createPrivateInjectorFactory(childInjector) {
-		return annotate$1((key) => childInjector.get(key));
+		return annotate((key) => childInjector.get(key));
 	}
 	function createChild(modules, forceNewInstances) {
 		if (forceNewInstances && forceNewInstances.length) {
@@ -8011,7 +8006,7 @@ function Injector$1(modules, _parent) {
 			});
 			modules.unshift(fromParentModule);
 		}
-		return new Injector$1(modules, self);
+		return new Injector(modules, self);
 	}
 	const factoryMap = {
 		factory: invoke,
@@ -8038,7 +8033,7 @@ function Injector$1(modules, _parent) {
 				return clonedModule;
 			}, Object.create(null));
 			const privateInjector = createChild((nestedModules || []).concat(clonedModule));
-			const getFromPrivateInjector = annotate$1(function(key) {
+			const getFromPrivateInjector = annotate(function(key) {
 				return privateInjector.get(key);
 			});
 			moduleExports.forEach(function(key) {
@@ -8067,7 +8062,7 @@ function Injector$1(modules, _parent) {
 			const value = typeDeclaration[1];
 			providers[key] = [
 				factoryMap[type],
-				arrayUnwrap$1(type, value),
+				arrayUnwrap(type, value),
 				type
 			];
 		});
@@ -8094,8 +8089,8 @@ function Injector$1(modules, _parent) {
 	this.createChild = createChild;
 	this.init = bootstrap(modules);
 }
-function arrayUnwrap$1(type, value) {
-	if (type !== "value" && isArray$2(value)) value = annotate$1(value.slice());
+function arrayUnwrap(type, value) {
+	if (type !== "value" && isArray$1(value)) value = annotate(value.slice());
 	return value;
 }
 // ../../node_modules/table-js/lib/model/index.js
@@ -8590,7 +8585,7 @@ var Table = class {
 	}
 };
 function createInjector$1(config, modules) {
-	const injector = new Injector$1([{ config: ["value", config] }, core_default$4].concat(modules || []));
+	const injector = new Injector([{ config: ["value", config] }, core_default$4].concat(modules || []));
 	injector.init();
 	return injector;
 }
@@ -10383,7 +10378,7 @@ var reviveHooks = [reviveBusinessObject, reviveTableElement];
 function createDescriptor(element, cache, hooks) {
 	hooks = hooks || createHooks;
 	cache = cache || {};
-	if (isArray$4(element)) return createDescriptors0(element, cache, hooks);
+	if (isArray$3(element)) return createDescriptors0(element, cache, hooks);
 	else return createDescriptor0(element, cache, hooks);
 }
 function createDescriptors0(elements, cache, hooks) {
@@ -10500,7 +10495,7 @@ function createBoDescriptor(bo, cache) {
 	bo.$descriptor.properties.forEach(function(property) {
 		var value = bo[property.name];
 		if (!value) return;
-		if (isArray$4(value)) value = value.map((b) => {
+		if (isArray$3(value)) value = value.map((b) => {
 			var value0 = createBoDescriptor(b, cache);
 			cache = value0.descriptorCache;
 			return value0.root;
@@ -10520,7 +10515,7 @@ function createBoDescriptor(bo, cache) {
 function reviveDescriptor(entry, reviveCache, hooks) {
 	hooks = hooks || reviveHooks;
 	reviveCache = reviveCache || {};
-	if (isArray$4(entry.root)) return reviveDescriptors0(entry, reviveCache, hooks);
+	if (isArray$3(entry.root)) return reviveDescriptors0(entry, reviveCache, hooks);
 	else return reviveDescriptor0(entry, reviveCache, hooks);
 }
 function reviveDescriptors0(entry, reviveCache, hooks) {
@@ -10646,7 +10641,7 @@ function createBo(entry, reviveCache) {
 			val = val0.root;
 			reviveCache = val0.reviveCache;
 			boCache = reviveCache.boCache || {};
-		} else if (isArray$4(boDescriptor[key])) val = boDescriptor[key].map((b) => {
+		} else if (isArray$3(boDescriptor[key])) val = boDescriptor[key].map((b) => {
 			val0 = createBo({ root: b }, reviveCache);
 			reviveCache = val0.reviveCache;
 			boCache = reviveCache.boCache || {};
@@ -10661,7 +10656,7 @@ function createBo(entry, reviveCache) {
 	var newBo = reviveCache._dmnFactory.create(type, newBoAttrs);
 	forEach(newBoAttrs, (newBoAttr) => {
 		if (newBoAttr.$type) newBoAttr.$parent = newBo;
-		if (isArray$4(newBoAttr)) newBoAttr.forEach((a) => a.$parent = newBo);
+		if (isArray$3(newBoAttr)) newBoAttr.forEach((a) => a.$parent = newBo);
 	});
 	if (id) {
 		boCache = {
@@ -10744,13 +10739,13 @@ var CutPaste = class {
 		commandStack.registerHandler("paste", PasteHandler);
 	}
 	copy(elements) {
-		if (!isArray$4(elements)) elements = [elements];
+		if (!isArray$3(elements)) elements = [elements];
 		const data = { elements: createDescriptor(elements) };
 		this._eventBus.fire("copyCutPaste.copy", { data });
 		this._clipboard.set(data);
 	}
 	cut(elements) {
-		if (!isArray$4(elements)) elements = [elements];
+		if (!isArray$3(elements)) elements = [elements];
 		const data = {
 			elements: createDescriptor(elements),
 			keepIds: true
@@ -14995,7 +14990,7 @@ var IdClaimBehavior = class extends CommandInterceptor {
 		businessObject.$descriptor.properties.forEach((property) => {
 			const value = businessObject[property.name];
 			if (!value) return;
-			if (isArray$4(value)) value.forEach((v) => this.claimId(v));
+			if (isArray$3(value)) value.forEach((v) => this.claimId(v));
 			if (value.$type) this.claimId(value);
 		});
 	}
@@ -15022,7 +15017,7 @@ var IdUnclaimBehavior = class extends CommandInterceptor {
 		businessObject.$descriptor.properties.forEach((property) => {
 			const value = businessObject[property.name];
 			if (!value) return;
-			if (isArray$4(value)) value.forEach((v) => this.unclaimId(v));
+			if (isArray$3(value)) value.forEach((v) => this.unclaimId(v));
 			if (value.$type) this.unclaimId(value);
 		});
 	}
@@ -17392,246 +17387,6 @@ var Editor$3 = class Editor$3 extends Viewer$3 {
 		];
 	}
 };
-// ../../node_modules/didi/dist/index.js
-var CLASS_PATTERN = /^class[ {]/;
-function isClass(fn) {
-	return CLASS_PATTERN.test(fn.toString());
-}
-function isArray$1(obj) {
-	return Array.isArray(obj);
-}
-function hasOwnProp(obj, prop) {
-	return Object.prototype.hasOwnProperty.call(obj, prop);
-}
-function annotate(...args) {
-	if (args.length === 1 && isArray$1(args[0])) args = args[0];
-	args = [...args];
-	const fn = args.pop();
-	fn.$inject = args;
-	return fn;
-}
-var CONSTRUCTOR_ARGS = /constructor\s*[^(]*\(\s*([^)]*)\)/m;
-var FN_ARGS = /^(?:async\s+)?(?:function\s*[^(]*)?(?:\(\s*([^)]*)\)|(\w+))/m;
-var FN_ARG = /\/\*([^*]*)\*\//m;
-function parseAnnotations(fn) {
-	if (typeof fn !== "function") throw new Error(`Cannot annotate "${fn}". Expected a function!`);
-	const match = fn.toString().match(isClass(fn) ? CONSTRUCTOR_ARGS : FN_ARGS);
-	if (!match) return [];
-	const args = match[1] || match[2];
-	return args && args.split(",").map((arg) => {
-		const argMatch = arg.match(FN_ARG);
-		const [argName, defaultValue] = arg.replace(FN_ARG, "").split("=");
-		const name = (argMatch && argMatch[1] || argName).trim();
-		return defaultValue !== void 0 && !name.endsWith("?") ? name + "?" : name;
-	}) || [];
-}
-function Injector(modules, _parent) {
-	const parent = _parent || { get: function(name, strict) {
-		if (strict === false) return;
-		currentlyResolving.push(name);
-		throw error(`No provider for "${name}"!`);
-	} };
-	const currentlyResolving = [];
-	const providers = this._providers = Object.create(parent._providers || null);
-	const instances = this._instances = Object.create(null);
-	const self = instances.injector = this;
-	const error = function(msg) {
-		const stack = currentlyResolving.join(" -> ");
-		currentlyResolving.length = 0;
-		return new Error(stack ? `${msg} (Resolving: ${stack})` : msg);
-	};
-	function get(name, strict) {
-		const optionalIdx = name.lastIndexOf("?");
-		if (optionalIdx !== -1) {
-			const pivot = get(name.slice(0, optionalIdx), false);
-			const path = name.slice(optionalIdx + 2);
-			if (path && pivot == null) return;
-			return path ? path.split(".").reduce((pivot, key) => pivot[key], pivot) : pivot;
-		}
-		if (!providers[name] && name.includes(".")) {
-			const parts = name.split(".");
-			let pivot = get(parts.shift(), strict);
-			while (parts.length) {
-				const key = parts.shift();
-				pivot = strict === false ? pivot?.[key] : pivot[key];
-			}
-			return pivot;
-		}
-		if (hasOwnProp(instances, name)) return instances[name];
-		if (hasOwnProp(providers, name)) {
-			if (currentlyResolving.indexOf(name) !== -1) {
-				currentlyResolving.push(name);
-				throw error("Cannot resolve circular dependency!");
-			}
-			currentlyResolving.push(name);
-			instances[name] = providers[name][0](providers[name][1]);
-			currentlyResolving.pop();
-			return instances[name];
-		}
-		return parent.get(name, strict);
-	}
-	function fnDef(fn, locals) {
-		if (typeof locals === "undefined") locals = {};
-		if (typeof fn !== "function") {
-			if (isArray$1(fn)) fn = annotate(fn.slice());
-			else throw error(`Cannot invoke "${fn}". Expected a function!`);
-		}
-		const dependencies = (fn.$inject || parseAnnotations(fn)).map((dep) => {
-			const local = dep.replace(/\?$/, "");
-			return hasOwnProp(locals, local) ? locals[local] : get(dep);
-		});
-		return {
-			fn,
-			dependencies
-		};
-	}
-	function instantiate(type) {
-		const { fn, dependencies } = fnDef(type);
-		return new (Function.prototype.bind.call(fn, null, ...dependencies))();
-	}
-	function invoke(func, context, locals) {
-		const { fn, dependencies } = fnDef(func, locals);
-		return fn.apply(context, dependencies);
-	}
-	function createPrivateInjectorFactory(childInjector) {
-		return annotate((key) => childInjector.get(key));
-	}
-	function createChild(modules, forceNewInstances) {
-		if (forceNewInstances && forceNewInstances.length) {
-			const fromParentModule = Object.create(null);
-			const matchedScopes = Object.create(null);
-			const privateInjectorsCache = [];
-			const privateChildInjectors = [];
-			const privateChildFactories = [];
-			let provider;
-			let cacheIdx;
-			let privateChildInjector;
-			let privateChildInjectorFactory;
-			for (let name in providers) {
-				provider = providers[name];
-				if (forceNewInstances.indexOf(name) !== -1) {
-					if (provider[2] === "private") {
-						cacheIdx = privateInjectorsCache.indexOf(provider[3]);
-						if (cacheIdx === -1) {
-							privateChildInjector = provider[3].createChild([], forceNewInstances);
-							privateChildInjectorFactory = createPrivateInjectorFactory(privateChildInjector);
-							privateInjectorsCache.push(provider[3]);
-							privateChildInjectors.push(privateChildInjector);
-							privateChildFactories.push(privateChildInjectorFactory);
-							fromParentModule[name] = [
-								privateChildInjectorFactory,
-								name,
-								"private",
-								privateChildInjector
-							];
-						} else fromParentModule[name] = [
-							privateChildFactories[cacheIdx],
-							name,
-							"private",
-							privateChildInjectors[cacheIdx]
-						];
-					} else fromParentModule[name] = [provider[2], provider[1]];
-					matchedScopes[name] = true;
-				}
-				if ((provider[2] === "factory" || provider[2] === "type") && provider[1].$scope) forceNewInstances.forEach((scope) => {
-					if (provider[1].$scope.indexOf(scope) !== -1) {
-						fromParentModule[name] = [provider[2], provider[1]];
-						matchedScopes[scope] = true;
-					}
-				});
-			}
-			forceNewInstances.forEach((scope) => {
-				if (!matchedScopes[scope]) throw new Error("No provider for \"" + scope + "\". Cannot use provider from the parent!");
-			});
-			modules.unshift(fromParentModule);
-		}
-		return new Injector(modules, self);
-	}
-	const factoryMap = {
-		factory: invoke,
-		type: instantiate,
-		value: function(value) {
-			return value;
-		}
-	};
-	function createInitializer(moduleDefinition, injector) {
-		const initializers = moduleDefinition.__init__ || [];
-		return function() {
-			initializers.forEach((initializer) => {
-				if (typeof initializer === "string") injector.get(initializer);
-				else injector.invoke(initializer);
-			});
-		};
-	}
-	function loadModule(moduleDefinition) {
-		const moduleExports = moduleDefinition.__exports__;
-		if (moduleExports) {
-			const nestedModules = moduleDefinition.__modules__;
-			const clonedModule = Object.keys(moduleDefinition).reduce((clonedModule, key) => {
-				if (key !== "__exports__" && key !== "__modules__" && key !== "__init__" && key !== "__depends__") clonedModule[key] = moduleDefinition[key];
-				return clonedModule;
-			}, Object.create(null));
-			const privateInjector = createChild((nestedModules || []).concat(clonedModule));
-			const getFromPrivateInjector = annotate(function(key) {
-				return privateInjector.get(key);
-			});
-			moduleExports.forEach(function(key) {
-				providers[key] = [
-					getFromPrivateInjector,
-					key,
-					"private",
-					privateInjector
-				];
-			});
-			const initializers = (moduleDefinition.__init__ || []).slice();
-			initializers.unshift(function() {
-				privateInjector.init();
-			});
-			moduleDefinition = Object.assign({}, moduleDefinition, { __init__: initializers });
-			return createInitializer(moduleDefinition, privateInjector);
-		}
-		Object.keys(moduleDefinition).forEach(function(key) {
-			if (key === "__init__" || key === "__depends__") return;
-			const typeDeclaration = moduleDefinition[key];
-			if (typeDeclaration[2] === "private") {
-				providers[key] = typeDeclaration;
-				return;
-			}
-			const type = typeDeclaration[0];
-			const value = typeDeclaration[1];
-			providers[key] = [
-				factoryMap[type],
-				arrayUnwrap(type, value),
-				type
-			];
-		});
-		return createInitializer(moduleDefinition, self);
-	}
-	function resolveDependencies(moduleDefinitions, moduleDefinition) {
-		if (moduleDefinitions.indexOf(moduleDefinition) !== -1) return moduleDefinitions;
-		moduleDefinitions = (moduleDefinition.__depends__ || []).reduce(resolveDependencies, moduleDefinitions);
-		if (moduleDefinitions.indexOf(moduleDefinition) !== -1) return moduleDefinitions;
-		return moduleDefinitions.concat(moduleDefinition);
-	}
-	function bootstrap(moduleDefinitions) {
-		const initializers = moduleDefinitions.reduce(resolveDependencies, []).map(loadModule);
-		let initialized = false;
-		return function() {
-			if (initialized) return;
-			initialized = true;
-			initializers.forEach((initializer) => initializer());
-		};
-	}
-	this.get = get;
-	this.invoke = invoke;
-	this.instantiate = instantiate;
-	this.createChild = createChild;
-	this.init = bootstrap(modules);
-}
-function arrayUnwrap(type, value) {
-	if (type !== "value" && isArray$1(value)) value = annotate(value.slice());
-	return value;
-}
 // ../../node_modules/dmn-js-shared/lib/base/viewer/core/ChangeSupport.js
 var ChangeSupport = class {
 	constructor(eventBus) {
@@ -17818,7 +17573,8 @@ var Viewer$2 = class {
 	}
 };
 function createInjector(config, modules) {
-	const injector = new Injector([{ config: ["value", config] }, core_default$2].concat(modules || []));
+	const bootstrapModules = [{ config: ["value", config] }, core_default$2].concat(modules || []);
+	const injector = new Injector$1(bootstrapModules);
 	injector.init();
 	return injector;
 }
@@ -20086,7 +19842,7 @@ function DmnPropertiesPanel(props) {
 	const providers = getProviders(selectedElement);
 	const groups = T(() => {
 		return reduce(providers, function(groups, provider) {
-			if (isArray$4(selectedElement)) return [];
+			if (isArray$3(selectedElement)) return [];
 			return provider.getGroups(selectedElement)(groups);
 		}, []);
 	}, [providers, selectedElement]);
@@ -20973,11 +20729,14 @@ var HitPolicyResolver = class {
 				reportedRuleIndices = matchedRuleIndices.slice(0, 1);
 				break;
 			case "UNIQUE":
-				if (matchedRuleIndices.length > 1) violation = `UNIQUE hit policy violated: ${matchedRuleIndices.length} rules matched (expected at most one)`;
+				if (matchedRuleIndices.length > 1) violation = {
+					template: "UNIQUE hit policy violated: {count} rules matched (expected at most one)",
+					replacements: { count: String(matchedRuleIndices.length) }
+				};
 				reportedRuleIndices = matchedRuleIndices.slice(0, 1);
 				break;
 			case "ANY":
-				if (new Set(matchedRuleIndices.map((ri) => JSON.stringify(outputsByRule[ri]))).size > 1) violation = "ANY hit policy violated: matching rules produced different outputs";
+				if (new Set(matchedRuleIndices.map((ri) => JSON.stringify(outputsByRule[ri]))).size > 1) violation = { template: "ANY hit policy violated: matching rules produced different outputs" };
 				return {
 					reportedRuleIndices: matchedRuleIndices,
 					outputs: matchedRuleIndices.length ? [outputsByRule[matchedRuleIndices[0]]] : [],
@@ -21024,7 +20783,10 @@ var HitPolicyResolver = class {
 	priorityOrderingWarning(policy, matchedRuleIndices) {
 		if (matchedRuleIndices.length <= 1) return void 0;
 		if (this.model.outputs.some((o) => o.priorityValues.length)) return void 0;
-		return `${policy} hit policy: no output values defined to order by — falling back to rule order`;
+		return {
+			template: "{policy} hit policy: no output values defined to order by — falling back to rule order",
+			replacements: { policy }
+		};
 	}
 	aggregate(fn, matched, outputsByRule) {
 		const name = this.model.outputs[0]?.name ?? "result";
@@ -21093,231 +20855,8 @@ function requireObjectLike(arg) {
 	if (!isObjectLike$1(arg)) throw new TypeError(invalidObject);
 	return arg;
 }
-function normalizeOptionsOrString(options, optionName) {
-	return "string" == typeof options ? ((optionName, optionVal) => {
-		const res = Object.create(null);
-		return res[optionName] = optionVal, res;
-	})(optionName, options) : requireObjectLike(options);
-}
-var smallestUnitStr = "smallestUnit";
-var overflowMap = {
-	constrain: 0,
-	reject: 1
-};
-var epochDisambigMap = {
-	compatible: 0,
-	reject: 1,
-	earlier: 2,
-	later: 3
-};
-var offsetDisambigMap = {
-	reject: 0,
-	use: 1,
-	prefer: 2,
-	ignore: 3
-};
-var calendarDisplayMap = {
-	auto: 0,
-	never: 1,
-	critical: 2,
-	always: 3
-};
-var timeZoneDisplayMap = {
-	auto: 0,
-	never: 1,
-	critical: 2
-};
-var offsetDisplayMap = {
-	auto: 0,
-	never: 1
-};
-var roundingModeMap = {
-	floor: 0,
-	halfFloor: 1,
-	ceil: 2,
-	halfCeil: 3,
-	trunc: 4,
-	halfTrunc: 5,
-	expand: 6,
-	halfExpand: 7,
-	halfEven: 8
-};
-var roundingModeFuncs = [
-	Math.floor,
-	roundHalfFloor,
-	Math.ceil,
-	roundHalfCeil,
-	Math.trunc,
-	roundHalfTrunc,
-	roundExpand,
-	roundHalfExpand,
-	roundHalfEven
-];
-var directionMap = {
-	previous: -1,
-	next: 1
-};
-function coerceRoundingIncInteger(options) {
-	const roundingInc = options.roundingIncrement;
-	return void 0 === roundingInc ? 1 : toIntegerWithTrunc(roundingInc, "roundingIncrement");
-}
-function coerceFractionalSecondDigits(options) {
-	let subsecDigits = options.fractionalSecondDigits;
-	if (void 0 !== subsecDigits) {
-		if ("number" != typeof subsecDigits) {
-			if ("auto" === toString$1(subsecDigits)) return;
-			throwRangeError(invalidEntity("fractionalSecondDigits", subsecDigits));
-		}
-		subsecDigits = clampEntity("fractionalSecondDigits", Math.floor(subsecDigits), 0, 9, 1);
-	}
-	return subsecDigits;
-}
-function coerceUnitOption(optionName, options, minUnit = 0, ensureDefined) {
-	let unitStr = options[optionName];
-	if (void 0 === unitStr) return ensureDefined ? minUnit : void 0;
-	if (unitStr = toString$1(unitStr), "auto" === unitStr) return ensureDefined ? minUnit : null;
-	let unit = unitNameMap[unitStr];
-	return void 0 === unit && (unit = durationFieldNamesAsc.indexOf(unitStr)), unit < 0 && throwRangeError(invalidChoice(optionName, unitStr, unitNameMap)), unit;
-}
-function coerceChoiceOption(optionName, enumNameMap, options, defaultChoice = 0) {
-	const enumArg = options[optionName];
-	if (void 0 === enumArg) return defaultChoice;
-	const enumStr = toString$1(enumArg);
-	const enumNum = enumNameMap[enumStr];
-	return void 0 === enumNum && throwRangeError(invalidChoice(optionName, enumStr, enumNameMap)), enumNum;
-}
-var coerceSmallestUnit = bindArgs(coerceUnitOption, smallestUnitStr);
-var coerceLargestUnit = bindArgs(coerceUnitOption, "largestUnit");
-var coerceTotalUnit = bindArgs(coerceUnitOption, "unit");
-var coerceOverflow = bindArgs(coerceChoiceOption, "overflow", overflowMap);
-var coerceEpochDisambig = bindArgs(coerceChoiceOption, "disambiguation", epochDisambigMap);
-var coerceOffsetDisambig = bindArgs(coerceChoiceOption, "offset", offsetDisambigMap);
-var coerceCalendarDisplay = bindArgs(coerceChoiceOption, "calendarName", calendarDisplayMap);
-var coerceTimeZoneDisplay = bindArgs(coerceChoiceOption, "timeZoneName", timeZoneDisplayMap);
-var coerceOffsetDisplay = bindArgs(coerceChoiceOption, "offset", offsetDisplayMap);
-var coerceRoundingMode = bindArgs(coerceChoiceOption, "roundingMode", roundingModeMap);
-var coerceDirection = bindArgs(coerceChoiceOption, "direction", directionMap);
-function validateRoundingInc(roundingInc, smallestUnit, allowManyLargeUnits, solarMode) {
-	const upUnitNano = solarMode ? nanoInUtcDay : unitNanoMap[smallestUnit + 1];
-	if (upUnitNano) {
-		const unitNano = unitNanoMap[smallestUnit];
-		upUnitNano % ((roundingInc = clampEntity("roundingIncrement", roundingInc, 1, upUnitNano / unitNano - (solarMode ? 0 : 1), 1)) * unitNano) && throwRangeError(invalidEntity("roundingIncrement", roundingInc));
-	} else roundingInc = clampEntity("roundingIncrement", roundingInc, 1, allowManyLargeUnits ? 10 ** 9 : 1, 1);
-	return roundingInc;
-}
-function validateUnitRange(optionName, unit, minUnit, maxUnit) {
-	return null != unit && clampEntity(optionName, unit, minUnit, maxUnit, 1, unitNamesAsc), unit;
-}
-function checkLargestSmallestUnit(largestUnit, smallestUnit) {
-	smallestUnit > largestUnit && throwRangeError(flippedSmallestLargestUnit);
-}
-function refineDiffOptions(roundingModeInvert, options, defaultLargestUnit, maxUnit = 9, minUnit = 0, defaultRoundingMode = 4) {
-	options = normalizeOptions(options);
-	let largestUnit = coerceLargestUnit(options, minUnit);
-	let roundingInc = coerceRoundingIncInteger(options);
-	let roundingMode = coerceRoundingMode(options, defaultRoundingMode);
-	let smallestUnit = coerceSmallestUnit(options, minUnit, 1);
-	return largestUnit = validateUnitRange("largestUnit", largestUnit, minUnit, maxUnit), smallestUnit = validateUnitRange(smallestUnitStr, smallestUnit, minUnit, maxUnit), null == largestUnit ? largestUnit = Math.max(defaultLargestUnit, smallestUnit) : checkLargestSmallestUnit(largestUnit, smallestUnit), roundingInc = validateRoundingInc(roundingInc, smallestUnit, 1), roundingModeInvert && (roundingMode = ((roundingMode) => roundingMode < 4 ? (roundingMode + 2) % 4 : roundingMode)(roundingMode)), [
-		largestUnit,
-		smallestUnit,
-		roundingInc,
-		roundingMode
-	];
-}
-function refineDurationRoundOptions(options, defaultLargestUnit, refineRelativeTo) {
-	options = normalizeOptionsOrString(options, smallestUnitStr);
-	let largestUnit = coerceLargestUnit(options);
-	const relativeToInternals = refineRelativeTo(options.relativeTo);
-	let roundingInc = coerceRoundingIncInteger(options);
-	const roundingMode = coerceRoundingMode(options, 7);
-	let smallestUnit = coerceSmallestUnit(options);
-	return void 0 === largestUnit && void 0 === smallestUnit && throwRangeError(missingSmallestLargestUnit), smallestUnit ??= 0, largestUnit ??= Math.max(smallestUnit, defaultLargestUnit), checkLargestSmallestUnit(largestUnit, smallestUnit), roundingInc = validateRoundingInc(roundingInc, smallestUnit, 1), roundingInc > 1 && smallestUnit > 5 && largestUnit !== smallestUnit && throwRangeError("For calendar units with roundingIncrement > 1, use largestUnit = smallestUnit"), [
-		largestUnit,
-		smallestUnit,
-		roundingInc,
-		roundingMode,
-		relativeToInternals
-	];
-}
-function refineRoundingOptions(options, maxUnit = 6, solarMode) {
-	let roundingInc = coerceRoundingIncInteger(options = normalizeOptionsOrString(options, smallestUnitStr));
-	const roundingMode = coerceRoundingMode(options, 7);
-	let smallestUnit = coerceSmallestUnit(options);
-	return smallestUnit = requirePropDefined(smallestUnitStr, smallestUnit), smallestUnit = validateUnitRange(smallestUnitStr, smallestUnit, 0, maxUnit), roundingInc = validateRoundingInc(roundingInc, smallestUnit, void 0, solarMode), [
-		smallestUnit,
-		roundingInc,
-		roundingMode
-	];
-}
-function refineTotalOptions(options, refineRelativeTo) {
-	const relativeToInternals = refineRelativeTo((options = normalizeOptionsOrString(options, "unit")).relativeTo);
-	let totalUnit = coerceTotalUnit(options);
-	return totalUnit = requirePropDefined("unit", totalUnit), [totalUnit, relativeToInternals];
-}
-function refineOverflowOptions(options) {
-	return void 0 === options ? 0 : coerceOverflow(requireObjectLike(options));
-}
-function refineZonedFieldOptions(options, defaultOffsetDisambig = 0) {
-	options = normalizeOptions(options);
-	const epochDisambig = coerceEpochDisambig(options);
-	const offsetDisambig = coerceOffsetDisambig(options, defaultOffsetDisambig);
-	return [
-		coerceOverflow(options),
-		offsetDisambig,
-		epochDisambig
-	];
-}
-function refineEpochDisambigOptions(options) {
-	return coerceEpochDisambig(normalizeOptions(options));
-}
-function refineTimeDisplayTuple(options, maxSmallestUnit = 4) {
-	const subsecDigits = coerceFractionalSecondDigits(options);
-	return [coerceRoundingMode(options, 4), ...resolveSmallestUnitAndSubsecDigits(validateUnitRange(smallestUnitStr, coerceSmallestUnit(options), 0, maxSmallestUnit), subsecDigits)];
-}
-function refineDateTimeDisplayOptions(options) {
-	return options = normalizeOptions(options), [coerceCalendarDisplay(options), ...refineTimeDisplayTuple(options)];
-}
-function refineDateDisplayOptions(options) {
-	return coerceCalendarDisplay(normalizeOptions(options));
-}
-function refineTimeDisplayOptions(options, maxSmallestUnit) {
-	return refineTimeDisplayTuple(normalizeOptions(options), maxSmallestUnit);
-}
-function refineZonedDateTimeDisplayOptions(options) {
-	options = normalizeOptions(options);
-	const calendarDisplay = coerceCalendarDisplay(options);
-	const subsecDigits = coerceFractionalSecondDigits(options);
-	const offsetDisplay = coerceOffsetDisplay(options);
-	const roundingMode = coerceRoundingMode(options, 4);
-	const smallestUnit = coerceSmallestUnit(options);
-	return [
-		calendarDisplay,
-		coerceTimeZoneDisplay(options),
-		offsetDisplay,
-		roundingMode,
-		...resolveSmallestUnitAndSubsecDigits(validateUnitRange(smallestUnitStr, smallestUnit, 0, 4), subsecDigits)
-	];
-}
-function refineInstantDisplayOptions(options) {
-	const subsecDigits = coerceFractionalSecondDigits(options = normalizeOptions(options));
-	const roundingMode = coerceRoundingMode(options, 4);
-	const smallestUnit = coerceSmallestUnit(options);
-	return [
-		options.timeZone,
-		roundingMode,
-		...resolveSmallestUnitAndSubsecDigits(validateUnitRange(smallestUnitStr, smallestUnit, 0, 4), subsecDigits)
-	];
-}
-function resolveSmallestUnitAndSubsecDigits(smallestUnit, subsecDigits) {
-	return null != smallestUnit ? [unitNanoMap[smallestUnit], smallestUnit < 4 ? 9 - 3 * smallestUnit : -1] : [void 0 === subsecDigits ? 1 : 10 ** (9 - subsecDigits), subsecDigits];
-}
-function refineDirectionOptions(options) {
-	const res = coerceDirection(normalizeOptionsOrString(options, "direction"), 0);
-	return res || throwRangeError(invalidEntity("direction", res)), res;
-}
 var invalidEntity = invalidEntity$1;
 var missingField = (fieldName) => `Missing ${fieldName}`;
-var noValidFields = (validFields) => "No valid fields: " + validFields.join();
 var invalidBag = "Invalid bag";
 var invalidChoice = (fieldName, val, choiceMap) => invalidEntity$1(fieldName, val) + "; must be " + Object.keys(choiceMap).join();
 var forbiddenValueOf$1 = "Cannot use valueOf";
@@ -21328,10 +20867,7 @@ var invalidCalendar = (calendarId) => invalidEntity$1("Calendar", calendarId);
 var exoticCalendarRequired = (calendarId, remedy) => `Unknown calendar ${calendarId}; might need ${remedy}`;
 var invalidTimeZone = (calendarId) => invalidEntity$1("TimeZone", calendarId);
 var outOfBoundsDate = "Out-of-bounds date";
-var missingSmallestLargestUnit = "Required smallestUnit or largestUnit";
-var flippedSmallestLargestUnit = "smallestUnit > largestUnit";
 var failedParse = (s) => `Cannot parse: ${s}`;
-var invalidSubstring = (substring) => `Invalid substring: ${substring}`;
 var constrainToRange = constrainToRange$1;
 var isObjectLike = isObjectLike$1;
 function throwRangeError(message) {
@@ -21350,10 +20886,11 @@ function clampEntity(entityName, num, min, max, overflow, choices) {
 	const clamped = constrainToRange(num, min, max);
 	return overflow && num !== clamped && throwRangeError(((entityName, val, min, max, choices) => choices ? numberOutOfRange(entityName, choices[val], choices[min], choices[max]) : numberOutOfRange(entityName, val, min, max))(entityName, num, min, max, choices)), clamped;
 }
-function memoize(generator, MapClass = Map) {
+function memoize(generator, MapClass = Map, maxSize = 1e4) {
 	const map = new MapClass();
 	return (key, ...otherArgs) => {
 		if (map.has(key)) return map.get(key);
+		map.size >= maxSize && map.clear();
 		const val = generator(key, ...otherArgs);
 		return map.set(key, val), val;
 	};
@@ -21407,13 +20944,10 @@ function sortStrings(...strss) {
 	return [].concat(...strss).sort();
 }
 function createRegExp(meat) {
-	return new RegExp(`^${meat}$`, "i");
+	return new RegExp(`^${meat}$`);
 }
 function parseSubsecNano(fracStr) {
 	return parseInt(fracStr.padEnd(9, "0"));
-}
-function parseSign(s) {
-	return s && "+" !== s ? -1 : 1;
 }
 function parseInt0(s) {
 	return void 0 === s ? 0 : parseInt(s);
@@ -21448,26 +20982,8 @@ function divTrunc(num, divisor) {
 function modTrunc(num, divisor) {
 	return num % divisor || 0;
 }
-function roundExpand(num) {
-	return num < 0 ? Math.floor(num) : Math.ceil(num);
-}
 function fabricateNearHalfFraction(halfCompare, sign = 1) {
 	return sign * (.5 + halfCompare / 5);
-}
-function roundHalfExpand(num) {
-	return Math.sign(num) * Math.round(Math.abs(num)) || 0;
-}
-function roundHalfFloor(num) {
-	return hasHalf(num) ? Math.floor(num) : Math.round(num);
-}
-function roundHalfCeil(num) {
-	return hasHalf(num) ? Math.ceil(num) : Math.round(num);
-}
-function roundHalfTrunc(num) {
-	return hasHalf(num) ? Math.trunc(num) || 0 : Math.round(num);
-}
-function roundHalfEven(num) {
-	return hasHalf(num) ? (num = Math.trunc(num) || 0) + num % 2 : Math.round(num);
 }
 function hasHalf(num) {
 	return .5 === Math.abs(num % 1);
@@ -21747,9 +21263,6 @@ function validateIsoDateTimeFields(isoDateTime) {
 function validateIsoDateFields(isoInternals) {
 	return constrainIsoDateFields(isoInternals, 1), isoInternals;
 }
-function isIsoDateFieldsValid(isoDate) {
-	return allPropsEqual(calendarDateFieldNamesAsc, isoDate, constrainIsoDateFields(isoDate));
-}
 function constrainIsoDateFields(isoDate, overflow) {
 	const { year } = isoDate;
 	const month = clampProp(isoDate, "month", 1, 12, overflow);
@@ -21763,7 +21276,7 @@ function computeCalendarDateFields(calendar, isoDate) {
 	return calendar ? calendar.de(isoDate) : isoDate;
 }
 function computeCalendarMonthCodeParts(calendar, year, month) {
-	return calendar ? calendar.N(year, month) : computeIsoMonthCodeParts(month);
+	return calendar ? calendar.L(year, month) : computeIsoMonthCodeParts(month);
 }
 function computeCalendarEraFields(calendar, isoDate) {
 	return 0 === calendar ? computeGregoryEraFields(isoDate) : calendar && calendar.h?.(isoDate) || {};
@@ -21848,16 +21361,158 @@ function toBigInt(bi) {
 function toStrictInteger(arg, entityName) {
 	return requireNumberIsInteger(toFiniteNumber(arg, entityName), entityName);
 }
+var smallestUnitStr = "smallestUnit";
+var overflowMap = {
+	constrain: 0,
+	reject: 1
+};
+var epochDisambigMap = {
+	compatible: 0,
+	reject: 1,
+	earlier: 2,
+	later: 3
+};
+var offsetDisambigMap = {
+	reject: 0,
+	use: 1,
+	prefer: 2,
+	ignore: 3
+};
+var calendarDisplayMap = {
+	auto: 0,
+	never: 1,
+	critical: 2,
+	always: 3
+};
+var timeZoneDisplayMap = {
+	auto: 0,
+	never: 1,
+	critical: 2
+};
+var offsetDisplayMap = {
+	auto: 0,
+	never: 1
+};
+var roundingModeMap = {
+	floor: 0,
+	halfFloor: 1,
+	ceil: 2,
+	halfCeil: 3,
+	trunc: 4,
+	halfTrunc: 5,
+	expand: 6,
+	halfExpand: 7,
+	halfEven: 8
+};
+var roundingModeFuncs = [
+	Math.floor,
+	(num) => hasHalf(num) ? Math.floor(num) : Math.round(num),
+	Math.ceil,
+	(num) => hasHalf(num) ? Math.ceil(num) : Math.round(num),
+	Math.trunc,
+	(num) => hasHalf(num) ? Math.trunc(num) || 0 : Math.round(num),
+	(num) => num < 0 ? Math.floor(num) : Math.ceil(num),
+	(num) => Math.sign(num) * Math.round(Math.abs(num)) || 0,
+	(num) => hasHalf(num) ? (num = Math.trunc(num) || 0) + num % 2 : Math.round(num)
+];
+var directionMap = {
+	previous: -1,
+	next: 1
+};
+function coerceRoundingIncInteger(options) {
+	const roundingInc = options.roundingIncrement;
+	if (void 0 === roundingInc) return 1;
+	const integer = toIntegerWithTrunc(roundingInc, "roundingIncrement");
+	return (integer < 1 || integer > 10 ** 9) && throwRangeError(invalidEntity("roundingIncrement", integer)), integer;
+}
+function coerceFractionalSecondDigits(options) {
+	let subsecDigits = options.fractionalSecondDigits;
+	if (void 0 !== subsecDigits) {
+		if ("number" != typeof subsecDigits) {
+			if ("auto" === toString$1(subsecDigits)) return;
+			throwRangeError(invalidEntity("fractionalSecondDigits", subsecDigits));
+		}
+		subsecDigits = clampEntity("fractionalSecondDigits", Math.floor(subsecDigits), 0, 9, 1);
+	}
+	return subsecDigits;
+}
+function coerceUnitOption(optionName, options, minUnit = 0, ensureDefined) {
+	let unitStr = options[optionName];
+	if (void 0 === unitStr) return ensureDefined ? minUnit : void 0;
+	if (unitStr = toString$1(unitStr), "auto" === unitStr) return ensureDefined ? minUnit : null;
+	let unit = unitNameMap[unitStr];
+	return void 0 === unit && (unit = durationFieldNamesAsc.indexOf(unitStr)), unit < 0 && throwRangeError(invalidChoice(optionName, unitStr, unitNameMap)), unit;
+}
+function coerceChoiceOption(optionName, enumNameMap, options, defaultChoice = 0) {
+	const enumArg = options[optionName];
+	if (void 0 === enumArg) return defaultChoice;
+	const enumStr = toString$1(enumArg);
+	const enumNum = enumNameMap[enumStr];
+	return void 0 === enumNum && throwRangeError(invalidChoice(optionName, enumStr, enumNameMap)), enumNum;
+}
+var coerceSmallestUnit = bindArgs(coerceUnitOption, smallestUnitStr);
+var coerceLargestUnit = bindArgs(coerceUnitOption, "largestUnit");
+var coerceTotalUnit = bindArgs(coerceUnitOption, "unit");
+var coerceOverflow = bindArgs(coerceChoiceOption, "overflow", overflowMap);
+var coerceEpochDisambig = bindArgs(coerceChoiceOption, "disambiguation", epochDisambigMap);
+var coerceOffsetDisambig = bindArgs(coerceChoiceOption, "offset", offsetDisambigMap);
+var coerceCalendarDisplay = bindArgs(coerceChoiceOption, "calendarName", calendarDisplayMap);
+var coerceTimeZoneDisplay = bindArgs(coerceChoiceOption, "timeZoneName", timeZoneDisplayMap);
+var coerceOffsetDisplay = bindArgs(coerceChoiceOption, "offset", offsetDisplayMap);
+var coerceRoundingMode = bindArgs(coerceChoiceOption, "roundingMode", roundingModeMap);
+var coerceDirection = bindArgs(coerceChoiceOption, "direction", directionMap);
+function normalizeOptionsOrString(options, optionName) {
+	return "string" == typeof options ? ((optionName, optionVal) => {
+		const res = Object.create(null);
+		return res[optionName] = optionVal, res;
+	})(optionName, options) : requireObjectLike(options);
+}
+function validateRoundingInc(roundingInc, smallestUnit, allowManyLargeUnits, solarMode) {
+	const upUnitNano = solarMode ? nanoInUtcDay : unitNanoMap[smallestUnit + 1];
+	if (upUnitNano) {
+		const incNano = roundingInc * unitNanoMap[smallestUnit];
+		(upUnitNano % incNano || !solarMode && incNano === upUnitNano) && throwRangeError(invalidEntity("roundingIncrement", roundingInc));
+	} else !allowManyLargeUnits && roundingInc > 1 && throwRangeError(invalidEntity("roundingIncrement", roundingInc));
+	return roundingInc;
+}
+function validateUnitRange(optionName, unit, minUnit, maxUnit) {
+	return null != unit && clampEntity(optionName, unit, minUnit, maxUnit, 1, unitNamesAsc), unit;
+}
+function checkLargestSmallestUnit(largestUnit, smallestUnit) {
+	smallestUnit > largestUnit && throwRangeError("smallestUnit > largestUnit");
+}
+function refineDiffOptions(roundingModeInvert, options, defaultLargestUnit, maxUnit = 9, minUnit = 0, defaultRoundingMode = 4) {
+	options = normalizeOptions(options);
+	let largestUnit = coerceLargestUnit(options, minUnit);
+	let roundingInc = coerceRoundingIncInteger(options);
+	let roundingMode = coerceRoundingMode(options, defaultRoundingMode);
+	let smallestUnit = coerceSmallestUnit(options, minUnit, 1);
+	return largestUnit = validateUnitRange("largestUnit", largestUnit, minUnit, maxUnit), smallestUnit = validateUnitRange(smallestUnitStr, smallestUnit, minUnit, maxUnit), null == largestUnit ? largestUnit = Math.max(defaultLargestUnit, smallestUnit) : checkLargestSmallestUnit(largestUnit, smallestUnit), roundingInc = validateRoundingInc(roundingInc, smallestUnit, 1), roundingModeInvert && (roundingMode = ((roundingMode) => roundingMode < 4 ? (roundingMode + 2) % 4 : roundingMode)(roundingMode)), [
+		largestUnit,
+		smallestUnit,
+		roundingInc,
+		roundingMode
+	];
+}
+function refineRoundingOptions(options, maxUnit = 6, solarMode) {
+	let roundingInc = coerceRoundingIncInteger(options = normalizeOptionsOrString(options, smallestUnitStr));
+	const roundingMode = coerceRoundingMode(options, 7);
+	let smallestUnit = coerceSmallestUnit(options);
+	return smallestUnit = requirePropDefined(smallestUnitStr, smallestUnit), smallestUnit = validateUnitRange(smallestUnitStr, smallestUnit, 0, maxUnit), roundingInc = validateRoundingInc(roundingInc, smallestUnit, void 0, solarMode), [
+		smallestUnit,
+		roundingInc,
+		roundingMode
+	];
+}
 function combineDateAndTime(isoDate, time) {
 	return pluckProps(calendarDateFieldNamesAsc, isoDate, pluckProps(timeFieldNamesAsc, time));
 }
 var epochNanoMax = BigInt(1e8) * bigNanoInUtcDay;
 var epochNanoMin = BigInt(-1e8) * bigNanoInUtcDay;
 var plainDateEpochNanoMin = epochNanoMin - bigNanoInUtcDay;
-var isoYearMonthIndexMin = -3261848;
 function checkIsoYearMonthInBounds(isoDate) {
 	const isoYearMonthIndex = 12 * isoDate.year + isoDate.month;
-	return (isoYearMonthIndex < isoYearMonthIndexMin || isoYearMonthIndex > 3309129) && throwRangeError(outOfBoundsDate), isoDate;
+	return (isoYearMonthIndex < -3261848 || isoYearMonthIndex > 3309129) && throwRangeError(outOfBoundsDate), isoDate;
 }
 function checkIsoDateInBounds(isoDate, allowPlainDateLowerEdge = 1) {
 	const epochNano = isoDateToEpochNano(isoDate);
@@ -21876,33 +21531,33 @@ function isoDateTimeAndOffsetToEpochNano(isoDateTime, offsetNano) {
 	return checkEpochNanoInBounds(isoDateToEpochNano(isoDateTime) + BigInt(timeFieldsToNano(isoDateTime) - offsetNano));
 }
 function roundNumberToInc(num, roundingInc, roundingMode) {
-	return roundWithMode(num / roundingInc, roundingMode) * roundingInc;
+	return roundWithMode(num / roundingInc, roundingMode) * roundingInc || 0;
 }
 function roundWithMode(num, roundingMode) {
 	return roundingModeFuncs[roundingMode](num);
 }
 function totalRelativeUnit(wholeValue, sign, endEpochNano, moveValueToEpochNano) {
 	const unitWindow = clampRelativeUnitValue(wholeValue, sign, moveValueToEpochNano, endEpochNano);
-	return interpolateRelativeUnitWindow(unitWindow, Number(endEpochNano - unitWindow.I) / Number(unitWindow.O - unitWindow.I));
+	return interpolateRelativeUnitWindow(unitWindow, Number(endEpochNano - unitWindow.N) / Number(unitWindow.te - unitWindow.N));
 }
 function roundRelativeUnitWindow(unitWindow, endEpochNano, roundingInc, roundingMode) {
-	return roundNumberToInc(interpolateRelativeUnitWindow(unitWindow, computeEpochNanoFrac(endEpochNano, unitWindow.I, unitWindow.O)), roundingInc, roundingMode);
+	return roundNumberToInc(interpolateRelativeUnitWindow(unitWindow, computeEpochNanoFrac(endEpochNano, unitWindow.N, unitWindow.te)), roundingInc, roundingMode);
 }
 function clampRelativeUnitValue(startValue, valueDelta, moveValueToEpochNano, epochNanoProgress) {
 	let unitWindow = computeRelativeUnitWindow(startValue, valueDelta, moveValueToEpochNano);
-	return ((epochNanoProgress, epochNano0, epochNano1, sign) => sign > 0 ? epochNano0 <= epochNanoProgress && epochNanoProgress <= epochNano1 : epochNano1 <= epochNanoProgress && epochNanoProgress <= epochNano0)(epochNanoProgress, unitWindow.I, unitWindow.O, Math.sign(valueDelta)) || (unitWindow = computeRelativeUnitWindow(startValue + valueDelta, valueDelta, moveValueToEpochNano)), unitWindow;
+	return ((epochNanoProgress, epochNano0, epochNano1, sign) => sign > 0 ? epochNano0 <= epochNanoProgress && epochNanoProgress <= epochNano1 : epochNano1 <= epochNanoProgress && epochNanoProgress <= epochNano0)(epochNanoProgress, unitWindow.N, unitWindow.te, Math.sign(valueDelta)) || (unitWindow = computeRelativeUnitWindow(startValue + valueDelta, valueDelta, moveValueToEpochNano)), unitWindow;
 }
 function computeRelativeUnitWindow(startValue, valueDelta, moveValueToEpochNano) {
 	const endValue = startValue + valueDelta;
 	return {
 		ve: startValue,
-		qe: endValue,
-		I: moveValueToEpochNano(startValue),
-		O: moveValueToEpochNano(endValue)
+		pe: endValue,
+		N: moveValueToEpochNano(startValue),
+		te: moveValueToEpochNano(endValue)
 	};
 }
 function interpolateRelativeUnitWindow(unitWindow, fraction) {
-	return unitWindow.ve + fraction * (unitWindow.qe - unitWindow.ve);
+	return unitWindow.ve + fraction * (unitWindow.pe - unitWindow.ve);
 }
 function computeEpochNanoFrac(epochNanoProgress, epochNano0, epochNano1) {
 	const denomBig = epochNano1 - epochNano0;
@@ -21963,7 +21618,7 @@ function roundRelativeDuration(durationFields, endEpochNano, largestUnit, smalle
 	})(roundedDurationFields, roundedEpochNano, largestUnit, Math.max(6, smallestUnit), sign, relativeOps)), roundedDurationFields;
 }
 function roundDayTimeDurationByInc(durationFields, nanoInc, roundingMode) {
-	const maxUnit = Math.min(getMaxDurationUnit(durationFields), 6);
+	const maxUnit = Math.max(Math.min(getMaxDurationUnit(durationFields), 6), 3);
 	return nanoToDurationDayTimeFields(roundBigNanoToInc(durationDayTimeToBigNano(durationFields), BigInt(nanoInc), roundingMode), maxUnit);
 }
 function roundZonedEpochToDay(slots, roundingMode) {
@@ -21973,15 +21628,23 @@ function roundZonedEpochToDay(slots, roundingMode) {
 function roundZonedEpochToTime(slots, smallestUnit, roundingInc, roundingMode) {
 	if (0 === smallestUnit && 1 === roundingInc) return slots.epochNanoseconds;
 	const isoDateTime = zonedEpochSlotsToIso(slots);
-	return getMatchingInstantFor(slots.timeZone, roundDateTimeToInc(isoDateTime, computeNanoInc(smallestUnit, roundingInc), roundingMode), isoDateTime.offsetNanoseconds, 2, 0, 1);
+	return getInstantPreferringOffset(slots.timeZone, roundDateTimeToUnit(isoDateTime, smallestUnit, roundingInc, roundingMode), isoDateTime.offsetNanoseconds);
 }
-function roundDateTimeToInc(isoDateTime, nanoInc, roundingMode) {
-	const [roundedTimeFields, dayDelta] = roundTimeToInc(isoDateTime, nanoInc, roundingMode);
+function roundDateTimeToUnit(isoDateTime, smallestUnit, roundingInc, roundingMode) {
+	return roundDateTimeToInc(isoDateTime, computeNanoInc(smallestUnit, roundingInc), roundingMode, unitNanoMap[smallestUnit + 1]);
+}
+function roundTimeToUnit(timeFields, smallestUnit, roundingInc, roundingMode) {
+	return roundTimeToInc(timeFields, computeNanoInc(smallestUnit, roundingInc), roundingMode, unitNanoMap[smallestUnit + 1]);
+}
+function roundDateTimeToInc(isoDateTime, nanoInc, roundingMode, spanNano) {
+	const [roundedTimeFields, dayDelta] = roundTimeToInc(isoDateTime, nanoInc, roundingMode, spanNano);
 	const roundedIsoDateTime = combineDateAndTime(moveDateByDays(isoDateTime, dayDelta), roundedTimeFields);
 	return checkIsoDateTimeInBounds(roundedIsoDateTime), roundedIsoDateTime;
 }
-function roundTimeToInc(timeFields, nanoInc, roundingMode) {
-	return nanoToTimeAndDay(roundNumberToInc(timeFieldsToNano(timeFields), nanoInc, roundingMode));
+function roundTimeToInc(timeFields, nanoInc, roundingMode, spanNano = nanoInUtcDay) {
+	const timeNano = timeFieldsToNano(timeFields);
+	const remainderNano = timeNano % spanNano;
+	return nanoToTimeAndDay(timeNano - remainderNano + roundNumberToInc(remainderNano, nanoInc, roundingMode));
 }
 function nudgeRelativeDuration(sign, durationFields, endEpochNano, _largestUnit, smallestUnit, roundingInc, roundingMode, relativeOps) {
 	const smallestUnitFieldName = durationFieldNamesAsc[smallestUnit];
@@ -21995,11 +21658,11 @@ function nudgeRelativeDuration(sign, durationFields, endEpochNano, _largestUnit,
 	const roundedVal = roundRelativeUnitWindow(nudgeWindow, endEpochNano, roundingInc, roundingMode);
 	return baseDurationFields[smallestUnitFieldName] = roundedVal, [
 		baseDurationFields,
-		roundedVal === nudgeWindow.qe ? nudgeWindow.O : nudgeWindow.I,
+		roundedVal === nudgeWindow.pe ? nudgeWindow.te : nudgeWindow.N,
 		roundedVal !== truncedVal
 	];
 }
-function nudgeZonedTimeDuration(sign, durationFields, endEpochNano, _largestUnit, smallestUnit, roundingInc, roundingMode, relativeOps) {
+function nudgeZonedTimeDuration(sign, durationFields, _endEpochNano, _largestUnit, smallestUnit, roundingInc, roundingMode, relativeOps) {
 	const timeNano = Number(durationTimeToBigNano(durationFields));
 	const nanoInc = computeNanoInc(smallestUnit, roundingInc);
 	let roundedTimeNano = roundNumberToInc(timeNano, nanoInc, roundingMode);
@@ -22007,12 +21670,17 @@ function nudgeZonedTimeDuration(sign, durationFields, endEpochNano, _largestUnit
 		...durationFields,
 		...durationTimeFieldDefaults
 	};
-	const dayWindow = clampRelativeUnitValue(dateDurationFields.days, sign, (days) => (dateDurationFields.days = days, moveRelativeMarkerToEpochNano(relativeOps, dateDurationFields)), endEpochNano);
-	const dayEpochNano0 = dayWindow.I;
-	const dayEpochNano1 = dayWindow.O;
-	const beyondDayNano = roundedTimeNano - Number(dayEpochNano1 - dayEpochNano0);
+	const dayEpochNano0 = relativeOps.X(dateDurationFields);
+	const dayEpochNano1 = relativeOps.X({
+		...dateDurationFields,
+		days: dateDurationFields.days + sign
+	});
+	const daySpanNano = Number(dayEpochNano1 - dayEpochNano0);
+	Math.sign(daySpanNano) !== sign && throwRangeError("Out-of-bounds TimeZone gap");
+	const beyondDayNano = roundedTimeNano - daySpanNano;
 	let dayDelta = 0;
-	beyondDayNano && Math.sign(beyondDayNano) !== sign ? endEpochNano = dayEpochNano0 + BigInt(roundedTimeNano) : (dayDelta += sign, roundedTimeNano = roundNumberToInc(beyondDayNano, nanoInc, roundingMode), endEpochNano = dayEpochNano1 + BigInt(roundedTimeNano));
+	let nudgedEpochNano;
+	beyondDayNano && Math.sign(beyondDayNano) !== sign ? nudgedEpochNano = dayEpochNano0 + BigInt(roundedTimeNano) : (dayDelta += sign, roundedTimeNano = roundNumberToInc(beyondDayNano, nanoInc, roundingMode), nudgedEpochNano = dayEpochNano1 + BigInt(roundedTimeNano));
 	const durationTimeFields = nanoToDurationTimeFields(roundedTimeNano);
 	return [
 		{
@@ -22020,7 +21688,7 @@ function nudgeZonedTimeDuration(sign, durationFields, endEpochNano, _largestUnit
 			...durationTimeFields,
 			days: durationFields.days + dayDelta
 		},
-		endEpochNano,
+		nudgedEpochNano,
 		Boolean(dayDelta)
 	];
 }
@@ -22057,7 +21725,7 @@ function roundBigNanoToInc(bigNano, bigNanoInc, roundingMode) {
 function roundBigNanoToDayOriginInc(bigNano, bigNanoInc, roundingMode) {
 	const [day, timeNano] = divModFloorBigInt(bigNano, bigNanoInUtcDay);
 	const dayOriginNano = day * bigNanoInUtcDay;
-	return dayOriginNano + roundBigNanoToIncWithTail(timeNano, bigNanoInc, roundingMode, (dayOriginNano / bigNanoInc + timeNano / bigNanoInc) % 2n);
+	return dayOriginNano + roundBigNanoToIncWithTail(timeNano, bigNanoInc, roundingMode, dayOriginNano / bigNanoInc + timeNano / bigNanoInc & 1n);
 }
 function roundBigNanoToIncWithTail(bigNano, bigNanoInc, roundingMode, quotientTail) {
 	const quotient = bigNano / bigNanoInc;
@@ -22082,11 +21750,14 @@ function _zonedEpochSlotsToIso(slots) {
 		offsetNanoseconds
 	};
 }
+function getInstantPreferringOffset(timeZone, isoDateTime, offsetNano) {
+	return getMatchingInstantFor(timeZone, isoDateTime, offsetNano, 2, 0);
+}
 function getMatchingInstantFor(timeZone, isoDateTime, offsetNano, offsetDisambig = 0, epochDisambig = 0, epochFuzzy, hasZ) {
-	if (void 0 !== offsetNano && 1 === offsetDisambig && (1 === offsetDisambig || hasZ)) return isoDateTimeAndOffsetToEpochNano(isoDateTime, offsetNano);
-	2 !== offsetDisambig && 0 !== offsetDisambig || checkIsoDateInBounds(isoDateTime, 0);
-	const possibleEpochNanos = timeZone.R(isoDateTime);
+	if (hasZ || void 0 !== offsetNano && 1 === offsetDisambig) return isoDateTimeAndOffsetToEpochNano(isoDateTime, offsetNano || 0);
+	const possibleEpochNanos = timeZone.O(isoDateTime);
 	if (void 0 !== offsetNano && 3 !== offsetDisambig) {
+		checkIsoDateInBounds(isoDateTime, 0);
 		const matchingEpochNano = ((possibleEpochNanos, isoDateTime, offsetNano, fuzzy) => {
 			const zonedEpochNano = isoDateTimeToEpochNano(isoDateTime);
 			fuzzy && (offsetNano = roundToMinute(offsetNano));
@@ -22098,9 +21769,9 @@ function getMatchingInstantFor(timeZone, isoDateTime, offsetNano, offsetDisambig
 		if (void 0 !== matchingEpochNano) return matchingEpochNano;
 		0 === offsetDisambig && throwRangeError("Invalid TimeZone offset");
 	}
-	return hasZ ? isoDateTimeToEpochNano(isoDateTime) : getSingleInstantFor(timeZone, isoDateTime, epochDisambig, possibleEpochNanos);
+	return getSingleInstantFor(timeZone, isoDateTime, epochDisambig, possibleEpochNanos);
 }
-function getSingleInstantFor(timeZone, isoDateTime, disambig = 0, possibleEpochNanos = timeZone.R(isoDateTime)) {
+function getSingleInstantFor(timeZone, isoDateTime, disambig = 0, possibleEpochNanos = timeZone.O(isoDateTime)) {
 	if (1 === possibleEpochNanos.length) return possibleEpochNanos[0];
 	if (1 === disambig && throwRangeError("Ambiguous offset"), possibleEpochNanos.length) return possibleEpochNanos[3 === disambig ? 1 : 0];
 	const zonedEpochNano = isoDateTimeToEpochNano(isoDateTime);
@@ -22109,16 +21780,16 @@ function getSingleInstantFor(timeZone, isoDateTime, disambig = 0, possibleEpochN
 		return ((gapNano) => (gapNano > nanoInUtcDay && throwRangeError("Out-of-bounds TimeZone gap"), gapNano))(timeZone.B(zonedEpochNano + bigNanoInUtcDay) - startOffsetNano);
 	})(timeZone, zonedEpochNano);
 	const shiftedIsoDateTime = epochNanoToIsoDateTime(zonedEpochNano + BigInt(gapNano * (2 === disambig ? -1 : 1)));
-	return (possibleEpochNanos = timeZone.R(shiftedIsoDateTime))[2 === disambig ? 0 : possibleEpochNanos.length - 1];
+	return (possibleEpochNanos = timeZone.O(shiftedIsoDateTime))[2 === disambig ? 0 : possibleEpochNanos.length - 1];
 }
 function getStartOfDayInstantFor(timeZone, isoDateTime) {
-	const possibleEpochNanos = timeZone.R(isoDateTime);
+	const possibleEpochNanos = timeZone.O(isoDateTime);
 	if (possibleEpochNanos.length) return possibleEpochNanos[0];
 	const zonedEpochNanoDayBefore = isoDateTimeToEpochNano(isoDateTime) - bigNanoInUtcDay;
 	return timeZone.C(zonedEpochNanoDayBefore, 1);
 }
 function moveYearMonth(calendar, isoDate, durationSlots, overflow = 0) {
-	computeDurationSign(durationSlots) && getMaxDurationUnit(durationSlots) < 8 && throwRangeError("Cannot use small units");
+	computeDurationSign(durationSlots) && clampEntity("unit", getMaxDurationUnit(durationSlots), 8, 9, 1, durationFieldNamesAsc);
 	return moveToStartOfMonth(calendar, moveDate(calendar, checkIsoDateInBounds(moveToStartOfMonth(calendar, isoDate)), durationSlots, overflow));
 }
 function moveZonedEpochSlots(slots, durationFields, overflow = 0) {
@@ -22149,7 +21820,7 @@ function moveTime(timeFields, durationFields) {
 	return moveTimeByNano(timeFields, durationTimeToBigNano(durationFields));
 }
 function moveEpochNano(epochNano, durationFields) {
-	return moveEpochNanoByNano(epochNano, (durationHasDateParts(fields = durationFields) && throwRangeError("Cannot use large units"), durationTimeToBigNano(fields)));
+	return moveEpochNanoByNano(epochNano, (clampEntity("unit", getMaxDurationUnit(fields = durationFields), 0, 5, 1, durationFieldNamesAsc), durationTimeToBigNano(fields)));
 	var fields;
 }
 function moveDate(calendar, isoDate, durationFields, overflow = 0) {
@@ -22183,7 +21854,8 @@ function addCalendarMonths(calendar, year, month, monthDelta) {
 function resolveMonthInMovedYear(calendar, monthCodeNumber, isLeapMonth, targetLeapMonth, overflow) {
 	if (isLeapMonth) {
 		const leapMonthMeta = calendar ? calendar.l : void 0;
-		return void 0 !== targetLeapMonth && (leapMonthMeta < 0 || targetLeapMonth === monthCodeNumber + 1) ? targetLeapMonth : (1 === overflow && throwRangeError(invalidLeapMonth), leapMonthMeta < 0 ? -leapMonthMeta : monthCodeNumber);
+		if (void 0 !== targetLeapMonth && (leapMonthMeta < 0 || targetLeapMonth === monthCodeNumber + 1)) return targetLeapMonth;
+		if (1 === overflow && throwRangeError(invalidLeapMonth), leapMonthMeta < 0) return -leapMonthMeta;
 	}
 	return monthCodeNumberToMonth(monthCodeNumber, 0, targetLeapMonth);
 }
@@ -22210,10 +21882,10 @@ function getZonedTimeZoneId(slots) {
 }
 function diffZonedDateTimesRounded(calendar, startZoned, endZoned, largestUnit, smallestUnit, roundingInc, roundingMode) {
 	return largestUnit < 6 ? diffEpochNanosRounded(startZoned.epochNanoseconds, endZoned.epochNanoseconds, largestUnit, smallestUnit, roundingInc, roundingMode) : ((calendar, startZoned, endZoned, largestUnit, smallestUnit, roundingInc, roundingMode) => {
+		const timeZone = getCommonTimeZone(startZoned.timeZone, endZoned.timeZone);
 		const endEpochNano = endZoned.epochNanoseconds;
 		if (endEpochNano === startZoned.epochNanoseconds) return durationFieldDefaults;
 		let durationFields;
-		const timeZone = getCommonTimeZone(startZoned.timeZone, endZoned.timeZone);
 		return durationFields = diffZonedEpochsExact(timeZone, calendar, startZoned, endZoned, largestUnit), durationFields = roundRelativeDuration(durationFields, endEpochNano, largestUnit, smallestUnit, roundingInc, roundingMode, createZonedRelativeOps(calendar, timeZone, startZoned), 1), durationFields;
 	})(calendar, startZoned, endZoned, largestUnit, smallestUnit, roundingInc, roundingMode);
 }
@@ -22225,7 +21897,7 @@ function diffDateTimesRounded(calendar, startIsoDateTime, endIsoDateTime, larges
 		let durationFields;
 		return durationFields = diffDateTimesBig(calendar, startIsoDateTime, endIsoDateTime, sign, largestUnit), durationFields = roundRelativeDuration(durationFields, endEpochNano, largestUnit, smallestUnit, roundingInc, roundingMode, ((calendar, origin) => ({
 			ne: isoDateTimeToEpochNano(origin),
-			ke: (duration) => isoDateTimeToEpochNano(combineDateAndTime(moveDate(calendar, origin, duration), origin))
+			X: (duration) => isoDateTimeToEpochNano(combineDateAndTime(moveDate(calendar, origin, duration), origin))
 		}))(calendar, startIsoDateTime)), durationFields;
 	})(calendar, startIsoDateTime, endIsoDateTime, largestUnit, smallestUnit, roundingInc, roundingMode);
 }
@@ -22299,7 +21971,7 @@ function prepareZonedEpochDiff(timeZone, startZoned, endZoned, sign) {
 	let dayCorrection = 0;
 	const timeDiffNano = timeFieldsToNano(endIsoDate) - timeFieldsToNano(startIsoDate);
 	Math.sign(timeDiffNano) === -sign && dayCorrection++;
-	const maxDayCorrection = dayCorrection + (sign > 0 ? 1 : 0);
+	const maxDayCorrection = sign > 0 ? 2 : 1;
 	for (;; dayCorrection++) {
 		const midIsoDate = moveDateByDays(endIsoDate, dayCorrection * -sign);
 		const midEpochNano = getSingleInstantFor(timeZone, combineDateAndTime(midIsoDate, startIsoDate));
@@ -22405,19 +22077,19 @@ function moveRelativeEndpointToEpochNano(relativeToSlots, durationFields) {
 	return isZonedEpochSlots(relativeToSlots) ? moveZonedEpochSlots(relativeToSlots, durationFields).epochNanoseconds : isoDateTimeToEpochNano(moveDateTime(relativeToSlots.calendar, combineDateAndTime(relativeToSlots, timeFieldDefaults), durationFields));
 }
 function moveRelativeMarkerToEpochNano(relativeOps, dateDuration) {
-	return durationHasDateParts(dateDuration) ? relativeOps.ke(dateDuration) : relativeOps.ne;
+	return durationHasDateParts(dateDuration) ? relativeOps.X(dateDuration) : relativeOps.ne;
 }
 function createZonedRelativeOps(calendar, timeZone, slots) {
 	const origin = zonedEpochSlotsToIso(slots);
 	return {
 		ne: slots.epochNanoseconds,
-		ke: (duration) => getSingleInstantFor(timeZone, combineDateAndTime(moveDate(calendar, origin, duration), origin))
+		X: (duration) => getSingleInstantFor(timeZone, combineDateAndTime(moveDate(calendar, origin, duration), origin))
 	};
 }
 function createDateRelativeOps(calendar, origin) {
 	return {
 		ne: isoDateToEpochNano(origin),
-		ke: (duration) => isoDateToEpochNano(moveDate(calendar, origin, duration))
+		X: (duration) => isoDateToEpochNano(moveDate(calendar, origin, duration))
 	};
 }
 function isZonedEpochSlots(slots) {
@@ -22437,7 +22109,7 @@ function nanoToGivenFields(nano, largestUnit, fieldNames) {
 var maxDurationSeconds = 2 ** 53;
 function addDurationsWithoutRelativeTo(doSubtract, slots, otherSlots) {
 	const maxUnit = Math.max(getMaxDurationUnit(slots), getMaxDurationUnit(otherSlots));
-	return maxUnit > 6 && throwRangeError("Cannot use large units"), ((doSubtract, slots, otherSlots, maxUnit) => createDurationSlots(validateDurationFields(((a, b, largestUnit, doSubtract) => {
+	return clampEntity("unit", maxUnit, 0, 6, 1, durationFieldNamesAsc), ((doSubtract, slots, otherSlots, maxUnit) => createDurationSlots(validateDurationFields(((a, b, largestUnit, doSubtract) => {
 		const combined = durationDayTimeToBigNano(a) + durationDayTimeToBigNano(b) * BigInt(doSubtract ? -1 : 1);
 		return Number.isFinite(Number(combined / bigNanoInUtcDay)) || throwRangeError(outOfBoundsDate), {
 			...durationFieldDefaults,
@@ -22447,7 +22119,21 @@ function addDurationsWithoutRelativeTo(doSubtract, slots, otherSlots) {
 }
 function roundDuration(refineRelativeTo, slots, options) {
 	const durationLargestUnit = getMaxDurationUnit(slots);
-	const [largestUnit, smallestUnit, roundingInc, roundingMode, relativeToSlots] = refineDurationRoundOptions(options, durationLargestUnit, refineRelativeTo);
+	const [largestUnit, smallestUnit, roundingInc, roundingMode, relativeToSlots] = ((options, defaultLargestUnit, refineRelativeTo) => {
+		options = normalizeOptionsOrString(options, smallestUnitStr);
+		let largestUnit = coerceLargestUnit(options);
+		const relativeToInternals = refineRelativeTo(options.relativeTo);
+		let roundingInc = coerceRoundingIncInteger(options);
+		const roundingMode = coerceRoundingMode(options, 7);
+		let smallestUnit = coerceSmallestUnit(options);
+		return void 0 === largestUnit && void 0 === smallestUnit && throwRangeError("Required smallestUnit or largestUnit"), smallestUnit ??= 0, largestUnit ??= Math.max(smallestUnit, defaultLargestUnit), checkLargestSmallestUnit(largestUnit, smallestUnit), roundingInc = validateRoundingInc(roundingInc, smallestUnit, 1), roundingInc > 1 && smallestUnit > 5 && largestUnit !== smallestUnit && throwRangeError("For calendar units with roundingIncrement > 1, use largestUnit = smallestUnit"), [
+			largestUnit,
+			smallestUnit,
+			roundingInc,
+			roundingMode,
+			relativeToInternals
+		];
+	})(options, durationLargestUnit, refineRelativeTo);
 	if (!relativeToSlots && Math.max(durationLargestUnit, largestUnit) <= 6) return createDurationSlots(validateDurationFields(((durationFields, largestUnit, smallestUnit, roundingInc, roundingMode) => {
 		const roundedBigNano = roundBigNanoToInc(durationDayTimeToBigNano(durationFields), computeBigNanoInc(smallestUnit, roundingInc), roundingMode);
 		return {
@@ -22607,25 +22293,14 @@ function resolveTimeFields(fields, overflow) {
 		...fields
 	}), overflow);
 }
-var offsetRegExp = createRegExp("([+-])(\\d{2})(?::?(\\d{2})(?::?(\\d{2})(?:[.,](\\d{1,9}))?)?)?");
+var offsetRegExp = /^([+-])([01]\d|2[0-3])(?:(:?)([0-5]\d)(?:\3([0-5]\d)(?:[.,](\d{1,9}))?)?)?$/;
 function parseOffsetNano(s) {
 	const offsetNano = parseOffsetNanoMaybe(s);
 	return void 0 === offsetNano && throwRangeError(failedParse(s)), offsetNano;
 }
 function parseOffsetNanoMaybe(s, onlyHourMinute) {
 	const parts = offsetRegExp.exec(s);
-	if (parts && ((s) => ((s) => {
-		"T" !== s[0] && "t" !== s[0] || (s = s.slice(1));
-		const fractionIndex = s.search(/[.,]/);
-		const main = fractionIndex < 0 ? s : s.slice(0, fractionIndex);
-		const parts = main.split(":");
-		return 1 === parts.length ? /^(?:\d{2}|\d{4}|\d{6})$/i.test(main) : (2 === parts.length || 3 === parts.length) && parts.every((part) => 2 === part.length && /^\d{2}$/i.test(part));
-	})(s.slice(1)))(parts[0])) return ((parts, onlyHourMinute) => {
-		const firstSubMinutePart = parts[4] || parts[5];
-		onlyHourMinute && firstSubMinutePart && throwRangeError(invalidSubstring(firstSubMinutePart));
-		return offsetNano = (parseInt0(parts[2]) * nanoInHour + parseInt0(parts[3]) * nanoInMinute + parseInt0(parts[4]) * nanoInSec + parseSubsecNano(parts[5] || "")) * parseSign(parts[1]), Math.abs(offsetNano) >= nanoInUtcDay && throwRangeError("Out-of-bounds offset"), offsetNano;
-		var offsetNano;
-	})(parts, onlyHourMinute);
+	if (parts) return onlyHourMinute && parts[5] && throwRangeError(failedParse(s)), ((s) => s && "+" !== s ? -1 : 1)(parts[1]) * (parseInt(parts[2]) * nanoInHour + parseInt0(parts[4]) * nanoInMinute + parseInt0(parts[5]) * nanoInSec + parseSubsecNano(parts[6] || ""));
 }
 var dateFieldRefiners = {
 	era: toString$1,
@@ -22655,7 +22330,23 @@ function readAndRefineBagFields(bag, validFieldNames, fieldRefiners, requiredFie
 			refiner && (fieldVal = refiner(fieldVal, fieldName)), res[fieldName] = fieldVal;
 		} else requiredFieldNames && requiredFieldNames.includes(fieldName) && throwTypeError(missingField(fieldName));
 	}
-	return disallowEmpty && !anyMatching && throwTypeError(noValidFields(validFieldNames)), res;
+	return disallowEmpty && !anyMatching && throwTypeError("No valid fields: " + validFieldNames.join()), res;
+}
+function refineOverflowOptions(options) {
+	return void 0 === options ? 0 : coerceOverflow(requireObjectLike(options));
+}
+function refineZonedFieldOptions(options, defaultOffsetDisambig = 0) {
+	options = normalizeOptions(options);
+	const epochDisambig = coerceEpochDisambig(options);
+	const offsetDisambig = coerceOffsetDisambig(options, defaultOffsetDisambig);
+	return [
+		coerceOverflow(options),
+		offsetDisambig,
+		epochDisambig
+	];
+}
+function refineEpochDisambigOptions(options) {
+	return coerceEpochDisambig(normalizeOptions(options));
 }
 function refineCalendarDateFields(fields, calendar, allowMissingDay) {
 	const eraOrigins = getCalendarEraOrigins(calendar);
@@ -22707,7 +22398,7 @@ function createYearMonthFromCalendarParts(calendar, year, month) {
 }
 function createMonthDayFromMonthCodeParts(calendar, monthCodeNumber, isLeapMonthArg, day, requestedDay, overflow) {
 	let isLeapMonth = isLeapMonthArg;
-	isLeapMonth && ((calendar && calendar.V?.[monthCodeNumber]) ?? 1 / 0) < requestedDay && (1 === overflow && throwRangeError(invalidLeapMonth), isLeapMonth = 0, day = constrainToRange(requestedDay, 1, (calendar && calendar.U) ?? 1 / 0));
+	isLeapMonth && ((calendar && calendar.U?.[monthCodeNumber]) ?? 1 / 0) < requestedDay && (1 === overflow && throwRangeError(invalidLeapMonth), isLeapMonth = 0, day = constrainToRange(requestedDay, 1, (calendar && calendar.R) ?? 1 / 0));
 	let res = calendar ? calendar.u(monthCodeNumber, Boolean(isLeapMonth), day) : computeIsoYearMonthFieldsForMonthDay(monthCodeNumber, Boolean(isLeapMonth));
 	for (; !res && 0 === overflow && day > 1;) day--, res = calendar ? calendar.u(monthCodeNumber, Boolean(isLeapMonth), day) : computeIsoYearMonthFieldsForMonthDay(monthCodeNumber, Boolean(isLeapMonth));
 	res || throwRangeError("Cannot guess year");
@@ -22726,7 +22417,7 @@ function formatEpochMilliToPartsRecord(intlFormat, epochMilli) {
 	return hash;
 }
 var timeZonePeriodDaysByName = {
-	"El_Aaiun": 17,
+	"El_Aaiun": 16,
 	"Tucuman": 12,
 	"Tirane": 11,
 	"Riga": 10,
@@ -22742,9 +22433,31 @@ var timeZonePeriodDaysByName = {
 	"Hebron": 6,
 	"DeNoronha": 6
 };
-var minPossibleTransitionSec = -388152e4;
+var minPossibleTransitionSec = -4e9;
+function refineTimeDisplayTuple(options, maxSmallestUnit = 4) {
+	const subsecDigits = coerceFractionalSecondDigits(options);
+	return [coerceRoundingMode(options, 4), ...resolveSmallestUnitAndSubsecDigits(validateUnitRange(smallestUnitStr, coerceSmallestUnit(options), 0, maxSmallestUnit), subsecDigits)];
+}
+function refineDateDisplayOptions(options) {
+	return coerceCalendarDisplay(normalizeOptions(options));
+}
+function refineTimeDisplayOptions(options, maxSmallestUnit) {
+	return refineTimeDisplayTuple(normalizeOptions(options), maxSmallestUnit);
+}
+function resolveSmallestUnitAndSubsecDigits(smallestUnit, subsecDigits) {
+	return null != smallestUnit ? [unitNanoMap[smallestUnit], smallestUnit < 4 ? 9 - 3 * smallestUnit : -1] : [void 0 === subsecDigits ? 1 : 10 ** (9 - subsecDigits), subsecDigits];
+}
 function formatInstantIso(refineTimeZoneString, instantSlots, options) {
-	const [timeZoneArg, roundingMode, nanoInc, subsecDigits] = refineInstantDisplayOptions(options);
+	const [timeZoneArg, roundingMode, nanoInc, subsecDigits] = ((options) => {
+		const subsecDigits = coerceFractionalSecondDigits(options = normalizeOptions(options));
+		const roundingMode = coerceRoundingMode(options, 4);
+		const smallestUnit = coerceSmallestUnit(options);
+		return [
+			options.timeZone,
+			roundingMode,
+			...resolveSmallestUnitAndSubsecDigits(validateUnitRange(smallestUnitStr, smallestUnit, 0, 4), subsecDigits)
+		];
+	})(options);
 	const providedTimeZone = void 0 !== timeZoneArg;
 	return ((providedTimeZone, timeZone, epochNano, roundingMode, nanoInc, subsecDigits) => {
 		epochNano = roundBigNanoToDayOriginInc(epochNano, BigInt(nanoInc), roundingMode);
@@ -22753,7 +22466,21 @@ function formatInstantIso(refineTimeZoneString, instantSlots, options) {
 	})(providedTimeZone, queryTimeZone(providedTimeZone ? refineTimeZoneString(timeZoneArg) : "UTC"), instantSlots.epochNanoseconds, roundingMode, nanoInc, subsecDigits);
 }
 function formatZonedDateTimeIso(zonedDateTimeSlots0, options) {
-	const displayOptions = refineZonedDateTimeDisplayOptions(options);
+	const displayOptions = ((options) => {
+		options = normalizeOptions(options);
+		const calendarDisplay = coerceCalendarDisplay(options);
+		const subsecDigits = coerceFractionalSecondDigits(options);
+		const offsetDisplay = coerceOffsetDisplay(options);
+		const roundingMode = coerceRoundingMode(options, 4);
+		const smallestUnit = coerceSmallestUnit(options);
+		return [
+			calendarDisplay,
+			coerceTimeZoneDisplay(options),
+			offsetDisplay,
+			roundingMode,
+			...resolveSmallestUnitAndSubsecDigits(validateUnitRange(smallestUnitStr, smallestUnit, 0, 4), subsecDigits)
+		];
+	})(options);
 	return ((calendar, timeZoneId, timeZone, epochNano, calendarDisplay, timeZoneDisplay, offsetDisplay, roundingMode, nanoInc, subsecDigits) => {
 		epochNano = roundBigNanoToDayOriginInc(epochNano, BigInt(nanoInc), roundingMode);
 		const offsetNano = timeZone.B(epochNano);
@@ -22761,7 +22488,7 @@ function formatZonedDateTimeIso(zonedDateTimeSlots0, options) {
 	})(zonedDateTimeSlots0.calendar, zonedDateTimeSlots0.timeZone.id, zonedDateTimeSlots0.timeZone, zonedDateTimeSlots0.epochNanoseconds, ...displayOptions);
 }
 function formatPlainDateTimeIso(plainDateTimeSlots0, options) {
-	const displayOptions = refineDateTimeDisplayOptions(options);
+	const displayOptions = ((options) => (options = normalizeOptions(options), [coerceCalendarDisplay(options), ...refineTimeDisplayTuple(options)]))(options);
 	return ((calendar, isoDateTime, calendarDisplay, roundingMode, nanoInc, subsecDigits) => formatIsoDateTimeFields(roundDateTimeToInc(isoDateTime, nanoInc, roundingMode), subsecDigits) + formatCalendar(calendar, calendarDisplay))(plainDateTimeSlots0.calendar, plainDateTimeSlots0, ...displayOptions);
 }
 function formatPlainDateIso(plainDateSlots, options) {
@@ -22782,10 +22509,10 @@ function formatPlainTimeIso(slots, options) {
 }
 function formatDurationIso(slots, options) {
 	const [roundingMode, nanoInc, subsecDigits] = refineTimeDisplayOptions(options, 3);
-	return nanoInc > 1 && validateDurationFields(slots = {
+	return nanoInc > 1 && ((slots = {
 		...slots,
 		...roundDayTimeDurationByInc(slots, nanoInc, roundingMode)
-	}), formatDurationSlots(slots, subsecDigits);
+	}).sign = computeDurationSign(slots), validateDurationFields(slots)), formatDurationSlots(slots, subsecDigits);
 }
 function formatDurationSlots(durationSlots, subsecDigits) {
 	const { sign } = durationSlots;
@@ -22870,7 +22597,7 @@ function refineTimeZoneId(rawId) {
 function resolveTimeZoneId(rawId) {
 	return resolveTimeZoneRecord(rawId).id;
 }
-function resolveTimeZoneRecord(rawId) {
+var resolveTimeZoneRecord = memoize((rawId) => {
 	const upperRawId = rawId.toUpperCase();
 	const offsetRecord = ((upperRawId) => {
 		const offsetNano = parseOffsetNanoMaybe(upperRawId, 1);
@@ -22885,14 +22612,25 @@ function resolveTimeZoneRecord(rawId) {
 		...offsetRecord
 	};
 	return queryNamedTimeZoneRecord("UTC" === upperRawId ? "UTC" : ((rawId) => (badCharactersRegExp.test(rawId) && throwRangeError(invalidTimeZone(rawId)), icuRegExp.test(rawId) && throwRangeError("Forbidden ICU TimeZone"), rawId.toLowerCase().split("/").map((part, partI) => (part.length <= 3 || /\d/.test(part)) && !/etc|yap/.test(part) ? part.toUpperCase() : part.replace(/baja|dumont|[a-z]+/g, (a, i) => a.length <= 2 && !partI || "in" === a || "chat" === a ? a.toUpperCase() : a.length > 2 || !i ? capitalize(a).replace(/island|noronha|murdo|rivadavia|urville/, capitalize) : a)).join("/")))(rawId));
-}
+});
 var queryNamedTimeZoneRecord = memoize((normId) => {
 	if ("UTC" === normId) return {
 		kind: "utc",
 		id: normId,
 		m: normId
 	};
-	const format = queryTimeZoneIntlFormat(normId.toUpperCase());
+	const format = (upperNormId = normId.toUpperCase(), new RawDateTimeFormat("en-u-hc-h23", {
+		calendar: "iso8601",
+		timeZone: upperNormId,
+		era: "short",
+		year: "numeric",
+		month: "numeric",
+		day: "numeric",
+		hour: "numeric",
+		minute: "numeric",
+		second: "numeric"
+	}));
+	var upperNormId;
 	return {
 		kind: "named",
 		id: normId,
@@ -22900,17 +22638,6 @@ var queryNamedTimeZoneRecord = memoize((normId) => {
 		m: format.resolvedOptions().timeZone
 	};
 });
-var queryTimeZoneIntlFormat = memoize((upperNormId) => new RawDateTimeFormat("en-u-hc-h23", {
-	calendar: "iso8601",
-	timeZone: upperNormId,
-	era: "short",
-	year: "numeric",
-	month: "numeric",
-	day: "numeric",
-	hour: "numeric",
-	minute: "numeric",
-	second: "numeric"
-}));
 function queryTimeZone(rawTimeZoneId) {
 	const record = resolveTimeZoneRecord(rawTimeZoneId);
 	return queryTimeZoneRecord(record.id, record);
@@ -22923,14 +22650,14 @@ var FixedTimeZone = class {
 	B() {
 		return this.Z;
 	}
-	R(isoDateTime) {
+	O(isoDateTime) {
 		return [isoDateTimeAndOffsetToEpochNano(isoDateTime, this.Z)];
 	}
 	C() {}
 };
 var IntlTimeZone = class {
 	constructor(id, compareKey, format) {
-		this.id = id, this.m = compareKey, this.oe = ((computeOffsetSec, periodDays) => {
+		this.id = id, this.m = compareKey, this.me = ((computeOffsetSec, periodDays) => {
 			const getSample = memoize(computeOffsetSec);
 			const getSplit = memoize(createSplitTuple);
 			const periodSec = 86400 * periodDays;
@@ -22941,6 +22668,24 @@ var IntlTimeZone = class {
 				const startOffsetSec = getSample(clampedStartEpochSec);
 				const endOffsetSec = getSample(clampedEndEpochSec);
 				return startOffsetSec === endOffsetSec ? startOffsetSec : pinch(getSplit(clampedStartEpochSec, clampedEndEpochSec), startOffsetSec, endOffsetSec, epochSec);
+			}
+			function searchTransition(searchEpochSec, direction, searchLimit, epochSec = searchEpochSec) {
+				let [startEpochSec, endEpochSec] = computePeriod(searchEpochSec, periodSec);
+				const inc = periodSec * direction;
+				const inBounds = () => direction < 0 ? endEpochSec > searchLimit : startEpochSec < searchLimit;
+				for (; inBounds();) {
+					const clampedStartEpochSec = clampIntlSampleEpochSec(startEpochSec);
+					const clampedEndEpochSec = clampIntlSampleEpochSec(endEpochSec);
+					const startOffsetSec = getSample(clampedStartEpochSec);
+					const endOffsetSec = getSample(clampedEndEpochSec);
+					if (startOffsetSec !== endOffsetSec) {
+						const split = getSplit(clampedStartEpochSec, clampedEndEpochSec);
+						pinch(split, startOffsetSec, endOffsetSec);
+						const transitionEpochSec = split[0];
+						if ((compareNumbers(transitionEpochSec, epochSec) || 1) === direction) return transitionEpochSec;
+					}
+					startEpochSec += inc, endEpochSec += inc;
+				}
 			}
 			function pinch(split, startOffsetSec, endOffsetSec, forEpochSec) {
 				let offsetSec;
@@ -22962,29 +22707,13 @@ var IntlTimeZone = class {
 					return narrowOffsetSec0 === getOffsetSec(wideUtcEpochSec1) ? [zonedEpochSec - narrowOffsetSec0] : wideOffsetSec0 > wideOffsetSec1 ? [wideUtcEpochSec0, wideUtcEpochSec1] : [];
 				},
 				ze: getOffsetSec,
-				C: function getTransition(epochSec, direction) {
-					if (direction > 0 && epochSec >= 864e10) return;
-					if (direction < 0) {
-						if (epochSec <= minPossibleTransitionSec) return;
-						const lookaheadEpochSec = getCurrentEpochSec() + 94867200;
-						if (epochSec > lookaheadEpochSec) return getTransition(lookaheadEpochSec, -1);
-					}
-					let [startEpochSec, endEpochSec] = computePeriod(direction > 0 ? Math.max(epochSec, minPossibleTransitionSec) : epochSec, periodSec);
-					const inc = periodSec * direction;
-					const searchLimit = direction > 0 ? Math.max(epochSec, getCurrentEpochSec()) + 94867200 : minPossibleTransitionSec;
-					const inBounds = () => direction < 0 ? endEpochSec > searchLimit : startEpochSec < searchLimit;
-					for (; inBounds();) {
-						const clampedStartEpochSec = clampIntlSampleEpochSec(startEpochSec);
-						const clampedEndEpochSec = clampIntlSampleEpochSec(endEpochSec);
-						const startOffsetSec = getSample(clampedStartEpochSec);
-						const endOffsetSec = getSample(clampedEndEpochSec);
-						if (startOffsetSec !== endOffsetSec) {
-							const split = getSplit(clampedStartEpochSec, clampedEndEpochSec);
-							pinch(split, startOffsetSec, endOffsetSec);
-							const transitionEpochSec = split[0];
-							if ((compareNumbers(transitionEpochSec, epochSec) || 1) === direction) return transitionEpochSec;
+				C(epochSec, direction) {
+					if (!(direction > 0 && epochSec >= 864e10)) {
+						if (direction < 0) {
+							if (epochSec <= minPossibleTransitionSec) return;
+							return epochSec > 4e9 ? searchTransition(epochSec, -1, epochSec - 94867200) ?? searchTransition(4e9, -1, minPossibleTransitionSec) : searchTransition(epochSec, -1, minPossibleTransitionSec);
 						}
-						startEpochSec += inc, endEpochSec += inc;
+						return searchTransition(Math.max(epochSec, minPossibleTransitionSec) - 1, 1, Math.max(epochSec, Math.floor(Date.now() / 1e3)) + 94867200, epochSec);
 					}
 				}
 			};
@@ -22997,26 +22726,23 @@ var IntlTimeZone = class {
 				return void 0 !== intlParts.era && "bce" === normalizeEraName(intlParts.era) ? 1 - year : year;
 			})(intlParts), parseInt(intlParts.month), parseInt(intlParts.day)) + 3600 * parseInt(intlParts.hour) + 60 * parseInt(intlParts.minute) + parseInt(intlParts.second) - epochSec;
 		})(format), ((timeZoneId) => {
-			return timeZonePeriodDaysByName[timeZoneId.split("/").pop()] || 60;
+			return timeZonePeriodDaysByName[timeZoneId.split("/").pop()] || 19;
 		})(id));
 	}
 	B(epochNano) {
-		return this.oe.ze(((epochNano) => epochNanoToSecMod(epochNano)[0])(epochNano)) * nanoInSec;
+		return this.me.ze(((epochNano) => epochNanoToSecMod(epochNano)[0])(epochNano)) * nanoInSec;
 	}
-	R(isoDateTime) {
+	O(isoDateTime) {
 		const zonedEpochSec = 86400 * isoDateToEpochDays(isoDateTime) + timeFieldsToSec(isoDateTime);
 		const subsecNano = timeFieldsToSubsecNano(isoDateTime);
-		return this.oe.Ae(zonedEpochSec).map((epochSec) => checkEpochNanoInBounds(BigInt(epochSec) * bigNanoInSec + BigInt(subsecNano)));
+		return this.me.Ae(zonedEpochSec).map((epochSec) => checkEpochNanoInBounds(BigInt(epochSec) * bigNanoInSec + BigInt(subsecNano)));
 	}
 	C(epochNano, direction) {
 		const [epochSec, subsecNano] = epochNanoToSecMod(epochNano);
-		const resEpochSec = this.oe.C(epochSec + (direction > 0 || subsecNano ? 1 : 0), direction);
+		const resEpochSec = this.me.C(epochSec + (direction > 0 || subsecNano ? 1 : 0), direction);
 		if (void 0 !== resEpochSec) return BigInt(resEpochSec) * bigNanoInSec;
 	}
 };
-function getCurrentEpochSec() {
-	return Math.floor(Date.now() / 1e3);
-}
 function createSplitTuple(startEpochSec, endEpochSec) {
 	return [startEpochSec, endEpochSec];
 }
@@ -23091,213 +22817,149 @@ function throwFailedParse(s) {
 function parseInstant(s) {
 	const organized = parseDateTimeLike(s = requireString(toPrimitiveWithStringHint(s)));
 	let offsetNano;
-	return organized || throwFailedParse(s), organized.F ? offsetNano = 0 : organized.offset ? offsetNano = parseOffsetNano(organized.offset) : throwFailedParse(s), organized.timeZoneId && parseOffsetNanoMaybe(organized.timeZoneId, 1), validateIsoDateTimeFields(organized), createEpochNanoSlots(isoDateTimeAndOffsetToEpochNano(organized, offsetNano));
+	return organized || throwFailedParse(s), organized.I ? offsetNano = 0 : organized.offset ? offsetNano = parseOffsetNano(organized.offset) : throwFailedParse(s), createEpochNanoSlots(isoDateTimeAndOffsetToEpochNano(organized, offsetNano));
 }
 function parseRelativeToSlots(s, resolveCalendar) {
 	const organized = parseDateTimeLike(requireString(s));
-	return organized || throwFailedParse(s), organized.timeZoneId ? finalizeZonedDateTime(organized, resolveCalendar, void 0) : (organized.F && throwFailedParse(s), finalizeDate(organized, resolveCalendar));
+	return organized && organized.timeZoneId ? finalizeZonedDateTime(organized, resolveCalendar, void 0) : finalizeDate(parsePlainDateLike(s), resolveCalendar);
 }
 function parseZonedDateTime(s, resolveCalendar, options) {
 	const organized = parseDateTimeLike(requireString(s));
 	return organized && organized.timeZoneId || throwFailedParse(s), finalizeZonedDateTime(organized, resolveCalendar, options);
 }
 function parsePlainDateTime(s, resolveCalendar) {
-	const organized = parseDateTimeLike(requireString(s));
-	return organized && !organized.F || throwFailedParse(s), finalizeDateTime(organized, resolveCalendar);
-}
-function parsePlainDate(s, resolveCalendar) {
-	const slots = finalizeDateLike(parsePlainDateLike(requireString(s)), void 0, resolveCalendar);
-	return createDateSlots(slots, slots.calendar);
-}
-function parsePlainYearMonth(s, resolveCalendar) {
-	const organized = parseYearMonthOnly(requireString(s));
-	if (organized) return requireIsoCalendar(organized), createDateSlots(checkIsoYearMonthInBounds(validateIsoDateFields(organized)), resolveCalendar(organized.calendarId));
-	const dateSlots = finalizeDateLike(parsePlainDateLike(s), projectIsoYearMonthDate, resolveCalendar);
-	const { calendar } = dateSlots;
-	return createDateSlots(moveToStartOfMonth(calendar, dateSlots), calendar);
-}
-function requireIsoCalendar(organized) {
-	"iso8601" !== organized.calendarId && throwRangeError(invalidSubstring(organized.calendarId));
-}
-function parsePlainMonthDay(s, resolveCalendar) {
-	const organized = parseMonthDayOnly(requireString(s));
-	if (organized) return requireIsoCalendar(organized), createDateSlots(validateIsoDateFields(organized), resolveCalendar(organized.calendarId));
-	const dateSlots = finalizeDateLike(parsePlainDateLike(s), projectIsoMonthDayDate, resolveCalendar);
-	const { calendar } = dateSlots;
-	const { year: origYear, month: origMonth, day } = computeCalendarDateFields(calendar, dateSlots);
-	const [monthCodeNumber, isLeapMonth] = computeCalendarMonthCodeParts(calendar, origYear, origMonth);
-	const { year, month } = ((calendar, monthCodeNumber, isLeapMonth, day) => {
-		const yearMonthFields = calendar ? calendar.u(monthCodeNumber, isLeapMonth, day) : computeIsoYearMonthFieldsForMonthDay(monthCodeNumber, isLeapMonth);
-		return yearMonthFields || throwRangeError("Cannot guess year"), yearMonthFields;
-	})(calendar, monthCodeNumber, isLeapMonth, day);
-	return createDateSlots(checkIsoDateInBounds(computeCalendarIsoFieldsFromParts(calendar, year, month, day)), calendar);
-}
-function parsePlainTime(s) {
-	let organized = ((s) => {
-		const parts = parseTimeOnlyParts(s);
-		return parts ? (organizeAnnotationParts(parts[13]), organizeTimeParts(parts, 1)) : void 0;
-	})(s = requireString(s));
-	if (!organized) {
-		const dateTime = parseDateTimeLike(s);
-		dateTime && dateTime.te || throwFailedParse(s), dateTime.F && throwRangeError(invalidSubstring("Z")), requireIsoCalendar(dateTime), organized = dateTime;
-	}
-	let altParsed;
-	return (altParsed = parseYearMonthOnly(s)) && isIsoDateFieldsValid(altParsed) && throwFailedParse(s), (altParsed = parseMonthDayOnly(s)) && isIsoDateFieldsValid(altParsed) && throwFailedParse(s), createTimeSlots(validateTimeFields(organized));
-}
-function parseDuration$1(s) {
-	const parts = durationRegExp.exec(requireString(s));
-	return parts || throwFailedParse(s), createDurationSlots(validateDurationFields(((parts) => {
-		let hasAny = 0;
-		let hasAnyFrac = 0;
-		let leftoverNano = 0;
-		let durationFields = {
-			years: parseUnit(parts[2]),
-			months: parseUnit(parts[3]),
-			weeks: parseUnit(parts[4]),
-			days: parseUnit(parts[5]),
-			hours: parseUnit(parts[6], parts[7], 5),
-			minutes: parseUnit(parts[8], parts[9], 4),
-			seconds: parseUnit(parts[10], parts[11], 3),
-			...nanoToGivenFields(leftoverNano, 2, durationFieldNamesAsc)
-		};
-		return hasAny || throwRangeError(noValidFields(durationFieldNamesAsc)), parseSign(parts[1]) < 0 && (durationFields = negateDurationFields(durationFields)), durationFields;
-		function parseUnit(wholeStr, fracStr, timeUnit) {
-			let leftoverUnits = 0;
-			let wholeUnits = 0;
-			return timeUnit && ([leftoverUnits, leftoverNano] = divModFloor(leftoverNano, unitNanoMap[timeUnit])), void 0 !== wholeStr && (hasAnyFrac && throwRangeError(invalidSubstring(wholeStr)), wholeUnits = ((s) => {
-				const n = parseInt(s);
-				return Number.isFinite(n) || throwRangeError(invalidSubstring(s)), n;
-			})(wholeStr), hasAny = 1, fracStr && (leftoverNano = parseSubsecNano(fracStr) * (unitNanoMap[timeUnit] / nanoInSec), hasAnyFrac = 1)), leftoverUnits + wholeUnits;
-		}
-	})(parts)));
-}
-function parseCalendarId(s) {
-	const res = parseDateTimeLike(s) || parseYearMonthOnly(s) || parseMonthDayOnly(s);
-	if (res) return res.calendarId;
-	const timeParts = parseTimeOnlyParts(s);
-	return timeParts ? organizeAnnotationParts(timeParts[13]).calendarId : s;
-}
-function parseTimeZoneId(s) {
-	const parsed = parseDateTimeLike(s);
-	return parsed && (parsed.timeZoneId || parsed.F && "UTC" || parsed.offset) || s;
-}
-function parsePlainDateLike(s) {
-	const organized = parseDateTimeLike(s);
-	return organized && !organized.F || throwFailedParse(s), organized;
-}
-function finalizeDateLike(organized, isoDateProjector, resolveCalendar) {
-	return isoDateProjector && "iso8601" === organized.calendarId ? (validateIsoDateFields(organized), organized.te && validateTimeFields(organized), finalizeDate(isoDateProjector(organized), resolveCalendar)) : organized.te ? finalizeDateTime(organized, resolveCalendar) : finalizeDate(organized, resolveCalendar);
-}
-function projectIsoYearMonthDate(organized) {
-	const day = 12 * organized.year + organized.month === isoYearMonthIndexMin ? 20 : 1;
-	return {
-		...organized,
-		day
-	};
-}
-function projectIsoMonthDayDate(organized) {
-	return {
-		...organized,
-		year: 1972
-	};
-}
-function finalizeZonedDateTime(organized, resolveCalendar, options) {
-	const timeZone = queryTimeZone(resolveTimeZoneId(organized.timeZoneId));
-	let epochNano;
-	if (validateIsoDateTimeFields(organized), organized.te) {
-		const offsetNano = organized.offset ? parseOffsetNano(organized.offset) : void 0;
-		const [, offsetDisambig, epochDisambig] = refineZonedFieldOptions(options);
-		epochNano = getMatchingInstantFor(timeZone, organized, offsetNano, offsetDisambig, epochDisambig, !(timeZone.Z || void 0 === organized.offset || (offset = organized.offset, offset.replace(/\D/g, "").length > 4)), organized.F);
-	} else refineZonedFieldOptions(options), epochNano = getStartOfDayInstantFor(timeZone, organized);
-	var offset;
-	return checkEpochNanoInBounds(epochNano), createZonedEpochNanoSlots(epochNano, timeZone, resolveCalendar(organized.calendarId));
-}
-function finalizeDateTime(organized, resolveCalendar) {
-	return validateIsoDateTimeFields(organized), checkIsoDateTimeInBounds(organized), {
+	const organized = parsePlainDateLike(s);
+	return checkIsoDateTimeInBounds(organized), {
 		...combineDateAndTime(organized, organized),
 		calendar: resolveCalendar(organized.calendarId)
 	};
 }
-function finalizeDate(organized, resolveCalendar) {
-	return validateIsoDateFields(organized), checkIsoDateInBounds(organized), {
-		calendar: resolveCalendar(organized.calendarId),
-		year: organized.year,
-		month: organized.month,
-		day: organized.day
+function parsePlainDate(s, resolveCalendar) {
+	return finalizeDate(parsePlainDateLike(s), resolveCalendar);
+}
+function parsePlainYearMonth(s, resolveCalendar) {
+	const organized = parseYearMonthOnly(requireString(s)) || parsePlainDateLike(s);
+	const calendar = resolveCalendar(organized.calendarId);
+	return createDateSlots(checkIsoYearMonthInBounds(moveToStartOfMonth(calendar, checkIsoYearMonthInBounds(organized))), calendar);
+}
+function parsePlainMonthDay(s, resolveCalendar) {
+	const organized = parseMonthDayOnly(requireString(s)) || parsePlainDateLike(s);
+	if ("iso8601" === organized.calendarId) return createDateSlots({
+		...organized,
+		year: 1972
+	}, resolveCalendar("iso8601"));
+	const { calendar } = finalizeDate(organized, resolveCalendar);
+	const { year: origYear, month: origMonth, day } = computeCalendarDateFields(calendar, organized);
+	const [monthCodeNumber, isLeapMonth] = computeCalendarMonthCodeParts(calendar, origYear, origMonth);
+	const yearMonthFields = calendar ? calendar.u(monthCodeNumber, isLeapMonth, day) : computeIsoYearMonthFieldsForMonthDay(monthCodeNumber, isLeapMonth);
+	return yearMonthFields || throwRangeError("Cannot guess year"), createDateSlots(checkIsoDateInBounds(computeCalendarIsoFieldsFromParts(calendar, yearMonthFields.year, yearMonthFields.month, day)), calendar);
+}
+function parsePlainTime(s) {
+	const organized = parseDateTimeLike(s = requireString(s)) || parseTimeOnly(s);
+	return (!organized || !organized.qe || organized.I || parseYearMonthOnly(s) || parseMonthDayOnly(s)) && throwFailedParse(s), createTimeSlots(organized);
+}
+function parseDuration$1(s) {
+	const parts = durationRegExp.exec(requireString(s));
+	parts && !invalidDurationRegExp.test(s) || throwFailedParse(s);
+	const fraction = nanoToGivenFields(3600 * parseSubsecNano(parts[7] || "") + 60 * parseSubsecNano(parts[9] || "") + parseSubsecNano(parts[11] || ""), 4, durationFieldNamesAsc);
+	const durationFields = {
+		...fraction,
+		years: parseInt0(parts[2]),
+		months: parseInt0(parts[3]),
+		weeks: parseInt0(parts[4]),
+		days: parseInt0(parts[5]),
+		hours: parseInt0(parts[6]),
+		minutes: parseInt0(parts[8]) + fraction.minutes,
+		seconds: parseInt0(parts[10]) + fraction.seconds
 	};
+	return createDurationSlots(validateDurationFields("-" === parts[1] ? negateDurationFields(durationFields) : durationFields));
 }
-function timeRegExpStr(separatorIndex) {
-	return `(\\d{2})(?:(:?)(\\d{2})(?:\\${separatorIndex}(\\d{2})(?:[.,](\\d{1,9}))?)?)?`;
+function parseCalendarId(s) {
+	const organized = parseDateTimeLike(s) || parseYearMonthOnly(s) || parseMonthDayOnly(s) || parseTimeOnly(s);
+	return organized ? organized.calendarId : s;
 }
-var dateTimeRegExpStr = "(?:(?:([+-])(\\d{6}))|(\\d{4}))(-?)(\\d{2})\\4(\\d{2})(?:[T ]" + timeRegExpStr(8) + "(Z|([+-])" + timeRegExpStr(15) + ")?)?";
-var yearMonthRegExp = createRegExp("(?:(?:([+-])(\\d{6}))|(\\d{4}))-?(\\d{2})((?:\\[(!?)([^\\]]*)\\]){0,9})");
-var monthDayRegExp = createRegExp("(?:--)?(\\d{2})-?(\\d{2})((?:\\[(!?)([^\\]]*)\\]){0,9})");
-var dateTimeRegExp = createRegExp(dateTimeRegExpStr + "((?:\\[(!?)([^\\]]*)\\]){0,9})");
-var timeRegExp = createRegExp("T?" + timeRegExpStr(2) + `(([+-])${timeRegExpStr(9)})?((?:\\[(!?)([^\\]]*)\\]){0,9})`);
-var annotationRegExp = new RegExp("\\[(!?)([^\\]]*)\\]", "g");
-var durationRegExp = createRegExp("([+-])?P(\\d+Y)?(\\d+M)?(\\d+W)?(\\d+D)?(?:T(?!$)(?:(\\d+)(?:[.,](\\d{1,9}))?H)?(?:(\\d+)(?:[.,](\\d{1,9}))?M)?(?:(\\d+)(?:[.,](\\d{1,9}))?S)?)?");
+function parseTimeZoneId(s) {
+	const parsed = parseDateTimeLike(s);
+	return parsed && (parsed.timeZoneId || parsed.I && "UTC" || parsed.offset) || s;
+}
+function parsePlainDateLike(s) {
+	const organized = parseDateTimeLike(requireString(s));
+	return organized && !organized.I || throwFailedParse(s), organized;
+}
+function finalizeZonedDateTime(organized, resolveCalendar, options) {
+	const timeZone = queryTimeZone(resolveTimeZoneId(organized.timeZoneId));
+	let epochNano;
+	if (organized.qe) {
+		const offsetNano = organized.offset ? parseOffsetNano(organized.offset) : void 0;
+		const [, offsetDisambig, epochDisambig] = refineZonedFieldOptions(options);
+		epochNano = getMatchingInstantFor(timeZone, organized, offsetNano, offsetDisambig, epochDisambig, !(timeZone.Z || void 0 === organized.offset || (offset = organized.offset, offset.length > 6)), organized.I);
+	} else refineZonedFieldOptions(options), epochNano = getStartOfDayInstantFor(timeZone, organized);
+	var offset;
+	return checkEpochNanoInBounds(epochNano), createZonedEpochNanoSlots(epochNano, timeZone, resolveCalendar(organized.calendarId));
+}
+function finalizeDate(organized, resolveCalendar) {
+	return createDateSlots(checkIsoDateInBounds(organized), resolveCalendar(organized.calendarId));
+}
+function timeRegExpStr(separatorIndex, leapSecondStr = "") {
+	return `([01]\\d|2[0-3])(?:(:?)([0-5]\\d)(?:\\${separatorIndex}([0-5]\\d${leapSecondStr})(?:[.,](\\d{1,9}))?)?)?`;
+}
+var dateTimeRegExpStr = "((?!-0{6})[+-]\\d{6}|\\d{4})(-?)(0[1-9]|1[0-2])\\2(0[1-9]|[12]\\d|3[01])(?:[Tt ]" + timeRegExpStr(6, "|60") + "(?:([Zz])|(([+-])" + timeRegExpStr(14) + "))?)?";
+var yearMonthRegExp = createRegExp("((?!-0{6})[+-]\\d{6}|\\d{4})-?(0[1-9]|1[0-2])(?:\\[!?([+-](?:[01]\\d|2[0-3])(?::?[0-5]\\d)?|[a-zA-Z._][\\w.+-]*(?:/[a-zA-Z._][\\w.+-]*)*)\\])?((?:\\[!?[a-z_][a-z\\d_-]*=[a-zA-Z\\d]+(?:-[a-zA-Z\\d]+)*\\])*)");
+var monthDayRegExp = createRegExp("(?:--)?(0[1-9]|1[0-2])-?(0[1-9]|[12]\\d|3[01])(?:\\[!?([+-](?:[01]\\d|2[0-3])(?::?[0-5]\\d)?|[a-zA-Z._][\\w.+-]*(?:/[a-zA-Z._][\\w.+-]*)*)\\])?((?:\\[!?[a-z_][a-z\\d_-]*=[a-zA-Z\\d]+(?:-[a-zA-Z\\d]+)*\\])*)");
+var dateTimeRegExp = createRegExp(dateTimeRegExpStr + "(?:\\[!?([+-](?:[01]\\d|2[0-3])(?::?[0-5]\\d)?|[a-zA-Z._][\\w.+-]*(?:/[a-zA-Z._][\\w.+-]*)*)\\])?((?:\\[!?[a-z_][a-z\\d_-]*=[a-zA-Z\\d]+(?:-[a-zA-Z\\d]+)*\\])*)");
+var annotationRegExp = /\[(!?)([^=]+)=([^\]]+)/g;
+var durationRegExp = /^([+-])?P(\d+Y)?(\d+M)?(\d+W)?(\d+D)?(?:T(?:(\d+)(?:[.,](\d{1,9}))?H)?(?:(\d+)(?:[.,](\d{1,9}))?M)?(?:(\d+)(?:[.,](\d{1,9}))?S)?)?$/i;
+var invalidDurationRegExp = /[PT]$|[.,]\d+[HMS]./i;
 function parseDateTimeLike(s) {
 	const parts = dateTimeRegExp.exec(s);
-	return parts ? ((parts) => {
-		const zOrOffset = parts[12];
-		const hasZ = "Z" === (zOrOffset || "").toUpperCase();
-		return {
-			year: organizeIsoYearParts(parts),
-			month: parseInt(parts[5]),
-			day: parseInt(parts[6]),
-			...organizeTimeParts(parts, 7),
-			...organizeAnnotationParts(parts[19]),
-			te: Boolean(parts[7]),
-			F: hasZ,
-			offset: hasZ ? void 0 : zOrOffset
-		};
-	})(parts) : void 0;
+	if (!parts) return;
+	return validateIsoDateFields(((parts) => ({
+		year: parseInt(parts[1]),
+		month: parseInt(parts[3]),
+		day: parseInt(parts[4]),
+		...nanoToTimeAndDay(parseSubsecNano(parts[9] || ""))[0],
+		hour: parseInt0(parts[5]),
+		minute: parseInt0(parts[7]),
+		second: Math.min(parseInt0(parts[8]), 59),
+		...organizeAnnotationParts(parts[18], parts[19]),
+		qe: !!parts[5],
+		I: !!parts[10],
+		offset: parts[11]
+	}))(parts));
 }
 function parseYearMonthOnly(s) {
 	const parts = yearMonthRegExp.exec(s);
-	if (parts) return ((parts) => ({
-		year: organizeIsoYearParts(parts),
-		month: parseInt(parts[4]),
+	return parts ? requireIsoCalendar(((parts) => ({
+		year: parseInt(parts[1]),
+		month: parseInt(parts[2]),
 		day: 1,
-		...organizeAnnotationParts(parts[5])
-	}))(parts);
+		...organizeAnnotationParts(parts[3], parts[4])
+	}))(parts)) : void 0;
 }
 function parseMonthDayOnly(s) {
 	const parts = monthDayRegExp.exec(s);
-	return parts ? ((parts) => ({
-		year: 1972,
-		month: parseInt(parts[1]),
-		day: parseInt(parts[2]),
-		...organizeAnnotationParts(parts[3])
-	}))(parts) : void 0;
+	if (parts) {
+		const organized = ((parts) => ({
+			year: 1972,
+			month: parseInt(parts[1]),
+			day: parseInt(parts[2]),
+			...organizeAnnotationParts(parts[3], parts[4])
+		}))(parts);
+		if (allPropsEqual(calendarDateFieldNamesAsc, isoDate = organized, constrainIsoDateFields(isoDate))) return requireIsoCalendar(organized);
+	}
+	var isoDate;
 }
-function parseTimeOnlyParts(s) {
-	const parts = timeRegExp.exec(s);
-	if (parts) return parts[6] && parseOffsetNano(parts[6]), parts;
+function requireIsoCalendar(organized) {
+	return "iso8601" !== organized.calendarId && throwFailedParse(organized.calendarId), organized;
 }
-function organizeTimeParts(parts, hourIndex) {
-	const second = parseInt0(parts[hourIndex + 3]);
-	return {
-		...nanoToTimeAndDay(parseSubsecNano(parts[hourIndex + 4] || ""))[0],
-		hour: parseInt0(parts[hourIndex]),
-		minute: parseInt0(parts[hourIndex + 2]),
-		second: 60 === second ? 59 : second
-	};
+function parseTimeOnly(s) {
+	const organized = parseDateTimeLike(s.replace(/^t?/i, "0000-01-01T"));
+	return organized && !organized.I ? organized : void 0;
 }
-function organizeIsoYearParts(parts) {
-	const yearSign = parseSign(parts[1]);
-	const year = parseInt(parts[2] || parts[3]);
-	return yearSign < 0 && !year && throwRangeError(invalidSubstring(-0)), yearSign * year;
-}
-function organizeAnnotationParts(s) {
+function organizeAnnotationParts(timeZoneId, s) {
 	let calendarIsCritical;
-	let timeZoneId;
 	const calendarIds = [];
-	return s.replace(annotationRegExp, (whole, criticalStr, mainStr) => {
-		const isCritical = Boolean(criticalStr);
-		const [val, name] = mainStr.split("=").reverse();
-		return name ? "u-ca" === name ? (calendarIds.push(val.toLowerCase()), calendarIsCritical || (calendarIsCritical = isCritical)) : (isCritical || /[A-Z]/.test(name)) && throwRangeError(invalidSubstring(whole)) : (timeZoneId && throwRangeError(invalidSubstring(whole)), timeZoneId = val), "";
-	}), calendarIds.length > 1 && calendarIsCritical && throwRangeError(invalidSubstring(s)), {
+	return s.replace(annotationRegExp, (whole, criticalStr, key, value) => ("u-ca" === key ? (calendarIds.push(value.toLowerCase()), calendarIsCritical || (calendarIsCritical = criticalStr)) : criticalStr && throwFailedParse(whole), "")), calendarIds.length > 1 && calendarIsCritical && throwFailedParse(s), {
 		timeZoneId,
 		calendarId: calendarIds[0] || "iso8601"
 	};
@@ -23406,7 +23068,11 @@ function computeMonthCode(calendar, year, month) {
 	return formatMonthCode(monthCodeNumber, isLeapMonth);
 }
 function totalDuration(refineRelativeTo, slots, options) {
-	const [totalUnit, relativeToSlots] = refineTotalOptions(options, refineRelativeTo);
+	const [totalUnit, relativeToSlots] = ((options, refineRelativeTo) => {
+		const relativeToInternals = refineRelativeTo((options = normalizeOptionsOrString(options, "unit")).relativeTo);
+		let totalUnit = coerceTotalUnit(options);
+		return totalUnit = requirePropDefined("unit", totalUnit), [totalUnit, relativeToInternals];
+	})(options, refineRelativeTo);
 	const maxDurationUnit = getMaxDurationUnit(slots);
 	const maxUnit = Math.max(totalUnit, maxDurationUnit);
 	const isZoned = relativeToSlots && isZonedEpochSlots(relativeToSlots);
@@ -23601,11 +23267,12 @@ var transformMonthDayOptions = createOptionsTransformer([
 });
 function zonedDateTimeWithPlainTime(zonedDateTimeSlots, plainTimeFields) {
 	const { timeZone } = zonedDateTimeSlots;
-	const isoDateTime = zonedEpochSlotsToIso(zonedDateTimeSlots);
-	const { offsetNanoseconds } = isoDateTime;
-	const time = plainTimeFields || timeFieldDefaults;
-	let epochNano;
-	return epochNano = plainTimeFields ? getMatchingInstantFor(timeZone, combineDateAndTime(isoDateTime, time), offsetNanoseconds, 2) : getStartOfDayInstantFor(timeZone, combineDateAndTime(isoDateTime, time)), createZonedEpochNanoSlots(epochNano, timeZone, zonedDateTimeSlots.calendar);
+	const newIsoDateTime = combineDateAndTime(zonedEpochSlotsToIso(zonedDateTimeSlots), plainTimeFields || timeFieldDefaults);
+	return createZonedEpochNanoSlots(plainTimeFields ? getSingleInstantFor(timeZone, newIsoDateTime) : getStartOfDayInstantFor(timeZone, newIsoDateTime), timeZone, zonedDateTimeSlots.calendar);
+}
+function refineDirectionOptions(options) {
+	const res = coerceDirection(normalizeOptionsOrString(options, "direction"), 0);
+	return res || throwRangeError(invalidEntity("direction", res)), res;
 }
 function getCurrentIsoDateTime(timeZone) {
 	const epochNano = getCurrentEpochNano();
@@ -23616,7 +23283,7 @@ function getCurrentEpochNano() {
 	return BigInt(Date.now()) * bigNanoInMilli;
 }
 function getCurrentTimeZoneId() {
-	return new RawDateTimeFormat().resolvedOptions().timeZone;
+	return new RawDateTimeFormat().resolvedOptions().timeZone || "UTC";
 }
 var PlainYearMonthBranding = "PlainYearMonth";
 var PlainMonthDayBranding = "PlainMonthDay";
@@ -23634,9 +23301,9 @@ function defineTemporalClass(branding, cls, getSlots, ...getterMaps) {
 		configurable: 1
 	}), Object.assign({}, ...getterMaps))), cls;
 }
-var attachDebugString = "noop" === noop.name ? (instance) => {
+var attachDebugString = "noop" !== noop.name || globalThis.process ? noop : (instance) => {
 	Object.defineProperty(instance, "_str_", { value: instance.toJSON() });
-} : noop;
+};
 function invalidRecordType() {
 	throwTypeError(invalidCallingContext);
 }
@@ -24221,7 +23888,7 @@ var PlainTime = defineTemporalClass(PlainTimeBranding, class {
 	round(options) {
 		const slots = getPlainTimeSlots(this);
 		const [smallestUnit, roundingInc, roundingMode] = refineRoundingOptions(options, 5);
-		return createPlainTime(roundTimeToInc(slots, computeNanoInc(smallestUnit, roundingInc), roundingMode)[0]);
+		return createPlainTime(roundTimeToUnit(slots, smallestUnit, roundingInc, roundingMode)[0]);
 	}
 	equals(other) {
 		return plainTimesEqual(getPlainTimeSlots(this), toPlainTimeSlots(other));
@@ -24320,7 +23987,7 @@ var PlainDateTime = defineTemporalClass(PlainDateTimeBranding, class {
 	round(options) {
 		const slots = getPlainDateTimeSlots(this);
 		const [smallestUnit, roundingInc, roundingMode] = refineRoundingOptions(options);
-		return createPlainDateTime(createDateTimeSlots(roundDateTimeToInc(slots, computeNanoInc(smallestUnit, roundingInc), roundingMode), slots.calendar));
+		return createPlainDateTime(createDateTimeSlots(roundDateTimeToUnit(slots, smallestUnit, roundingInc, roundingMode), slots.calendar));
 	}
 	equals(otherArg) {
 		return plainDateTimesEqual(getPlainDateTimeSlots(this), toPlainDateTimeSlots(otherArg));
@@ -25448,17 +25115,26 @@ function buildTree(data) {
 			cursor.next();
 			let localChildren = [], localPositions = [];
 			let localInRepeat = id >= minRepeatType ? id : -1;
-			let lastGroup = 0, lastEnd = end;
+			let lastGroup = 0, lastEnd = end, groupLookAhead = lookAheadAtStart;
 			while (cursor.pos > endPos) if (localInRepeat >= 0 && cursor.id == localInRepeat && cursor.size >= 0) {
 				if (cursor.end <= lastEnd - maxBufferLength) {
-					makeRepeatLeaf(localChildren, localPositions, start, lastGroup, cursor.end, lastEnd, localInRepeat, lookAheadAtStart, contextAtStart);
+					makeRepeatLeaf(localChildren, localPositions, start, lastGroup, cursor.end, lastEnd, localInRepeat, groupLookAhead, contextAtStart);
 					lastGroup = localChildren.length;
 					lastEnd = cursor.end;
+					groupLookAhead = lookAhead;
 				}
 				cursor.next();
 			} else if (depth > 2500) takeFlatNode(start, endPos, localChildren, localPositions);
-			else takeNode(start, endPos, localChildren, localPositions, localInRepeat, depth + 1);
-			if (localInRepeat >= 0 && lastGroup > 0 && lastGroup < localChildren.length) makeRepeatLeaf(localChildren, localPositions, start, lastGroup, start, lastEnd, localInRepeat, lookAheadAtStart, contextAtStart);
+			else {
+				if (localInRepeat >= 0 && cursor.size == -1 && reused[cursor.id].type == nodeSet.types[localInRepeat]) {
+					if (lastGroup < localChildren.length) makeRepeatLeaf(localChildren, localPositions, start, lastGroup, cursor.end, lastEnd, localInRepeat, groupLookAhead, contextAtStart);
+					lastGroup = localChildren.length + 1;
+					lastEnd = cursor.start;
+					groupLookAhead = lookAhead;
+				}
+				takeNode(start, endPos, localChildren, localPositions, localInRepeat, depth + 1);
+			}
+			if (localInRepeat >= 0 && lastGroup > 0 && lastGroup < localChildren.length) makeRepeatLeaf(localChildren, localPositions, start, lastGroup, start, lastEnd, localInRepeat, groupLookAhead, contextAtStart);
 			localChildren.reverse();
 			localPositions.reverse();
 			if (localInRepeat > -1 && lastGroup > 0) {
@@ -25501,7 +25177,7 @@ function buildTree(data) {
 			let lookAhead = 0, lastI = children.length - 1, last, lookAheadProp;
 			if (lastI >= 0 && (last = children[lastI]) instanceof Tree) {
 				if (!lastI && last.type == type && last.length == length) return last;
-				if (lookAheadProp = last.prop(NodeProp.lookAhead)) lookAhead = positions[lastI] + last.length + lookAheadProp;
+				if (lookAheadProp = last.prop(NodeProp.lookAhead)) lookAhead = positions[lastI] + last.length + lookAheadProp - length;
 			}
 			return makeTree(type, children, positions, length, lookAhead, contextHash);
 		};
@@ -30238,11 +29914,14 @@ function matchesType(value, descriptor, context) {
 			const target = descriptor.resolve ? descriptor.resolve(context) : null;
 			return typeof target === "function" && value instanceof target;
 		}
-		case "list": return getType(value) === "list" && value.every((element) => matchesType(element, descriptor.element, context));
-		case "context": return getType(value) === "context" && descriptor.entries.every(({ name, type }) => has$1(value, name) && matchesType(value[name], type, context));
+		case "list": return getType(value) === "list" && value.every((element) => conformsToType(element, descriptor.element, context));
+		case "context": return getType(value) === "context" && descriptor.entries.every(({ name, type }) => has$1(value, name) && conformsToType(value[name], type, context));
 		case "function": return getType(value) === "function";
 	}
 	return false;
+}
+function conformsToType(value, descriptor, context) {
+	return getType(value) === "nil" || matchesType(value, descriptor, context);
 }
 function parseString(str) {
 	if (str.startsWith("\"")) str = str.slice(1);
@@ -30363,6 +30042,16 @@ function coerceValue(raw, typeRef) {
 	const constructor = TEMPORAL_CONSTRUCTORS[kind];
 	if (constructor) return evaluateExpression(`${constructor}(value)`, { value: String(raw) }) ?? void 0;
 	return String(raw);
+}
+function readStringAsType(value, typeRef) {
+	const kind = classifyType(typeRef);
+	if (kind === "string") return value;
+	if (kind === "boolean") {
+		if (value === "true") return true;
+		if (value === "false") return false;
+		return value;
+	}
+	return coerceValue(value, typeRef) ?? value;
 }
 function evaluateUnaryTest(text, value) {
 	try {
@@ -30491,9 +30180,12 @@ var DecisionRequirementsDiagramEvaluator = class {
 	evaluateDecision(decision, context) {
 		const { logic } = decision;
 		if (logic.kind === "decisionTable") {
-			const values = logic.model.inputs.map((input) => input.expression ? evaluateExpression(input.expression, context) ?? void 0 : void 0);
-			const table = new DecisionTableEvaluator(logic.model).evaluateFeelValues(values);
-			const inputs = values;
+			const inputs = logic.model.inputs.map((input) => input.expression ? evaluateExpression(input.expression, context) : void 0);
+			const comparedValues = logic.model.inputs.map((input, ci) => {
+				const value = inputs[ci];
+				return typeof value === "string" ? readStringAsType(value, input.typeRef) : value;
+			});
+			const table = new DecisionTableEvaluator(logic.model).evaluateFeelValues(comparedValues);
 			return {
 				decisionId: decision.id,
 				value: this.decisionTableValue(logic.model, table),
@@ -31033,6 +30725,7 @@ function durationParts(value, fallbackUnit = DEFAULT_DURATION_UNIT) {
 		unit: parsed?.unit ?? fallbackUnit
 	};
 }
+var untranslated = (template, replacements = {}) => template.replace(/{([^{}]+)}/g, (_, key) => replacements[key] ?? `{${key}}`);
 var InputField = class extends Component {
 	constructor(props, context) {
 		super(props, context);
@@ -31058,6 +30751,7 @@ var InputField = class extends Component {
 	}
 	render() {
 		const { input, value } = this.props;
+		const translate = this.props.translate ?? untranslated;
 		const spec = describeControl(input);
 		if (spec.kind === "select") return createElement("select", {
 			className: "dmn-sim-input",
@@ -31073,7 +30767,7 @@ var InputField = class extends Component {
 				className: "dmn-sim-input dmn-sim-duration-amount",
 				type: "number",
 				min: "0",
-				placeholder: "amount",
+				placeholder: translate("amount"),
 				value: amount,
 				onInput: this.onDurationAmount
 			}), createElement("select", {
@@ -31083,12 +30777,12 @@ var InputField = class extends Component {
 			}, DURATION_UNITS.map((u) => createElement("option", {
 				value: u.value,
 				key: u.value
-			}, u.label))));
+			}, translate(u.label)))));
 		}
 		return createElement("input", {
 			className: "dmn-sim-input",
 			type: spec.htmlType,
-			placeholder: spec.placeholder,
+			placeholder: translate(spec.placeholder),
 			min: spec.min,
 			max: spec.max,
 			value: value ?? "",
@@ -31112,13 +30806,16 @@ function formatValue(value) {
 	}
 }
 var ResultBar = class extends Component {
+	get translate() {
+		return this.props.translate ?? untranslated;
+	}
 	render() {
 		const { result } = this.props;
-		return createElement("div", { className: "dmn-sim-result" + (result.matchedRuleIndices.length === 0 ? " dmn-sim-result--miss" : "") + (result.violation ? " dmn-sim-result--warn" : "") }, createElement("span", { className: "dmn-sim-arrow" }, "→"), this.renderOutputs(result), result.violation ? createElement("span", { className: "dmn-sim-violation" }, `⚠ ${result.violation}`) : null, this.renderReportedRules(result.reportedRuleIndices));
+		return createElement("div", { className: "dmn-sim-result" + (result.matchedRuleIndices.length === 0 ? " dmn-sim-result--miss" : "") + (result.violation ? " dmn-sim-result--warn" : "") }, createElement("span", { className: "dmn-sim-arrow" }, "→"), this.renderOutputs(result), result.violation ? createElement("span", { className: "dmn-sim-violation" }, `⚠ ${this.translate(result.violation.template, result.violation.replacements)}`) : null, this.renderReportedRules(result.reportedRuleIndices));
 	}
 	renderOutputs(result) {
 		if (result.aggregation) return createElement("span", { className: "dmn-sim-output" }, `${result.aggregation.fn}(${result.aggregation.output}) = `, createElement("strong", null, formatValue(result.aggregation.value)));
-		if (!result.outputs.length) return createElement("span", { className: "dmn-sim-none" }, "no matching rule");
+		if (!result.outputs.length) return createElement("span", { className: "dmn-sim-none" }, this.translate("no matching rule"));
 		return result.outputs.map((output, oi) => createElement("span", {
 			className: "dmn-sim-output",
 			key: oi
@@ -31126,7 +30823,9 @@ var ResultBar = class extends Component {
 	}
 	renderReportedRules(reportedRuleIndices) {
 		if (!reportedRuleIndices.length) return null;
-		return createElement("span", { className: "dmn-sim-rule" }, `${reportedRuleIndices.length > 1 ? "Rules" : "Rule"} ${reportedRuleIndices.map((i) => i + 1).join(", ")}`);
+		const rules = reportedRuleIndices.map((i) => i + 1).join(", ");
+		const template = reportedRuleIndices.length > 1 ? "Rules {rules}" : "Rule {rules}";
+		return createElement("span", { className: "dmn-sim-rule" }, this.translate(template, { rules }));
 	}
 };
 var SimulationForm = class extends Component {
@@ -31139,6 +30838,7 @@ var SimulationForm = class extends Component {
 		this.onRun = () => this.store.run();
 		this.onReset = () => this.store.reset();
 		this.store = context.injector.get("simulationStore");
+		this.translate = context.injector.get("translate", false) ?? untranslated;
 		this.state = { tick: 0 };
 	}
 	componentWillMount() {
@@ -31161,17 +30861,21 @@ var SimulationForm = class extends Component {
 		}, createElement("span", { className: "dmn-sim-field-label" }, input.label), createElement(InputField, {
 			input,
 			value: values[i],
-			onChange: (value) => this.store.setValue(i, value)
+			onChange: (value) => this.store.setValue(i, value),
+			translate: this.translate
 		}))), createElement("button", {
 			type: "button",
 			className: "dmn-sim-run",
-			title: "Run the simulation",
+			title: this.translate("Run the simulation"),
 			onClick: this.onRun
-		}, "Simulate"), createElement("button", {
+		}, this.translate("Simulate")), createElement("button", {
 			type: "button",
 			className: "dmn-sim-reset",
 			onClick: this.onReset
-		}, "Reset")), result ? createElement(ResultBar, { result }) : null);
+		}, this.translate("Reset"))), result ? createElement(ResultBar, {
+			result,
+			translate: this.translate
+		}) : null);
 	}
 };
 var RuleRowHighlighter = class {
@@ -31188,19 +30892,21 @@ var RuleRowHighlighter = class {
 			this.scheduled = void 0;
 			this.apply();
 		};
-		if (typeof requestAnimationFrame === "function") {
-			const id = requestAnimationFrame(apply);
-			this.scheduled = { cancel: () => cancelAnimationFrame(id) };
-		} else {
-			const id = setTimeout(apply, 0);
-			this.scheduled = { cancel: () => clearTimeout(id) };
-		}
+		this.scheduled = this.afterRender(apply);
 	}
 	dispose() {
 		this.disposed = true;
 		this.unsubscribe();
 		this.scheduled?.cancel();
 		this.scheduled = void 0;
+	}
+	afterRender(callback) {
+		if (typeof requestAnimationFrame === "function") {
+			const frame = requestAnimationFrame(callback);
+			return { cancel: () => cancelAnimationFrame(frame) };
+		}
+		const timeout = setTimeout(callback, 0);
+		return { cancel: () => clearTimeout(timeout) };
 	}
 	apply() {
 		if (this.disposed) return;
@@ -31346,37 +31052,29 @@ var DecisionRequirementsDiagramPanel = class extends Component {
 	}
 	render() {
 		const { store } = this.props;
+		const translate = this.props.translate ?? untranslated;
 		const model = store.getModel();
 		if (!model) return null;
 		const values = store.getValues();
-		return createElement("div", { className: "dmn-sim-decision-requirements-diagram-panel" }, createElement("div", { className: "dmn-sim-decision-requirements-diagram-title" }, "Simulate DRD"), createElement("div", { className: "dmn-sim-decision-requirements-diagram-fields" }, model.inputData.map((input) => createElement("div", {
+		return createElement("div", { className: "dmn-sim-decision-requirements-diagram-panel" }, createElement("div", { className: "dmn-sim-decision-requirements-diagram-title" }, translate("Simulate DRD")), createElement("div", { className: "dmn-sim-decision-requirements-diagram-fields" }, model.inputData.map((input) => createElement("div", {
 			className: "dmn-sim-field",
 			key: input.id
 		}, createElement("span", { className: "dmn-sim-field-label" }, input.label), createElement(InputField, {
 			input,
 			value: values[input.id],
-			onChange: (value) => store.setValue(input.id, value)
+			onChange: (value) => store.setValue(input.id, value),
+			translate
 		})))), createElement("div", { className: "dmn-sim-decision-requirements-diagram-actions" }, createElement("button", {
 			type: "button",
 			className: "dmn-sim-run",
 			onClick: this.onRun
-		}, "Simulate"), createElement("button", {
+		}, translate("Simulate")), createElement("button", {
 			type: "button",
 			className: "dmn-sim-reset",
 			onClick: this.onReset
-		}, "Reset")));
+		}, translate("Reset"))));
 	}
 };
-var HTML_ENTITIES = {
-	"&": "&amp;",
-	"<": "&lt;",
-	">": "&gt;",
-	"\"": "&quot;",
-	"'": "&#39;"
-};
-function escapeHtml(value) {
-	return value.replace(/[&<>"']/g, (character) => HTML_ENTITIES[character]);
-}
 var FIRED_MARKER = "dmn-sim-fired";
 var OVERLAY_TYPE = "dmn-sim-decision-requirements-diagram";
 var DecisionResultOverlays = class {
@@ -31395,12 +31093,15 @@ var DecisionResultOverlays = class {
 			if (!element) continue;
 			this.canvas.addMarker(element, FIRED_MARKER);
 			this.markedIds.push(element.id);
+			const badge = document.createElement("div");
+			badge.className = "dmn-sim-badge";
+			badge.textContent = formatValue(result.results[decisionId].value);
 			this.overlays.add(element, OVERLAY_TYPE, {
 				position: {
 					bottom: -6,
 					left: 0
 				},
-				html: `<div class="dmn-sim-badge">${escapeHtml(formatValue(result.results[decisionId].value))}</div>`
+				html: badge
 			});
 		}
 	}
@@ -31421,6 +31122,7 @@ var DecisionRequirementsDiagramSimulation = class {
 		this.canvas = canvas;
 		this.reader = new DmnModdleReader();
 		this.parent = injector.get("_parent", false);
+		this.translate = injector.get("translate", false) ?? void 0;
 		this.store = new DecisionRequirementsDiagramStore(ModelerBridge.forParent(this.parent));
 		const resultOverlays = new DecisionResultOverlays(canvas, elementRegistry, overlays);
 		const unsubscribe = this.store.subscribe(() => resultOverlays.show(this.store));
@@ -31443,7 +31145,10 @@ var DecisionRequirementsDiagramSimulation = class {
 		if (this.panelHost) return;
 		this.panelHost = document.createElement("div");
 		this.canvas.getContainer().appendChild(this.panelHost);
-		render(createElement(DecisionRequirementsDiagramPanel, { store: this.store }), this.panelHost);
+		render(createElement(DecisionRequirementsDiagramPanel, {
+			store: this.store,
+			translate: this.translate
+		}), this.panelHost);
 	}
 	unmountPanel() {
 		if (!this.panelHost) return;
@@ -31508,6 +31213,26 @@ var camunda_default = {
 		}
 	],
 	emumerations: []
+};
+// ../../packages/dmn-modeler/src/panelGroupLabels.ts
+var AFTER_DMN_PROVIDERS = 100;
+var PanelGroupLabels = class {
+	constructor(propertiesPanel, translate) {
+		_defineProperty$3(this, "translate", void 0);
+		this.translate = translate;
+		propertiesPanel.registerProvider(AFTER_DMN_PROVIDERS, this);
+	}
+	getGroups() {
+		return (groups) => groups.map((group) => group.label === void 0 ? group : {
+			...group,
+			label: this.translate(group.label)
+		});
+	}
+};
+_defineProperty$3(PanelGroupLabels, "$inject", ["propertiesPanel", "translate"]);
+var PanelGroupLabelsModule = {
+	__init__: ["panelGroupLabels"],
+	panelGroupLabels: ["type", PanelGroupLabels]
 };
 // ../../packages/dmn-modeler/src/modeler.ts
 var DEFAULT_EXPRESSION_LANGUAGES = {
@@ -31585,6 +31310,7 @@ var DmnModeler = class {
 					index$3,
 					index$2,
 					index$1,
+					PanelGroupLabelsModule,
 					DmnSimulationModule.decisionRequirementsDiagram,
 					debounceInputModule(this.propertiesPanelInput),
 					...additionalModules.drd ?? []
@@ -31868,5 +31594,3 @@ async function startDmnEditor(root) {
 }
 // src/dmn.ts
 startDmnEditor(document.getElementById("app"));
-
-//# sourceMappingURL=main.js.map
